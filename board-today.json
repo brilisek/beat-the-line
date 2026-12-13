@@ -1,8 +1,8 @@
 {
 "season": 2026,
 "week": 14,
-"source": "Spreads and totals: consensus via SportsBettingDime (Dec 11\u201312). Props: lines quoted Dec 12\u201313 by Action Network, CBS Sports, FantraxHQ, WagerTalk, Sports Gambling Podcast, Sportsbook Review",
-"made": "Sun Dec 13, 8:16 AM ET",
+"source": "Spreads and totals: consensus via SportsBettingDime (Dec 11\u201312). Props: lines quoted Dec 12\u201313 by Action Network, CBS Sports, FantraxHQ, WagerTalk, Sports Gambling Podcast, Sportsbook Review. Inactives: NBC Sports, Yahoo (Dec 13, 11:30 a.m.)",
+"made": "Sun Dec 13, 11:45 AM ET",
 "rows": [
 {
 "market": "Receiving yards",
@@ -198,7 +198,8 @@
 "proj": "CHI by 12.0",
 "gap": 3.5,
 "z": 0.26,
-"prob": 60.7
+"prob": 60.7,
+"note": "D\u2019Andre Swift is inactive (knee); Kyle Monangai starts. Miami still starts Kyle McCord"
 },
 {
 "market": "Passing yards",
@@ -254,7 +255,8 @@
 "proj": "DET by 12.7",
 "gap": 3.2,
 "z": 0.24,
-"prob": 58.8
+"prob": 58.8,
+"note": "Jahmyr Gibbs is inactive (ankle); Penei Sewell is out for the season"
 },
 {
 "market": "Receptions",
@@ -342,7 +344,8 @@
 "gap": 7.9,
 "z": 0.2,
 "prob": 57.8,
-"games": 7
+"games": 7,
+"note": "Starting with Swift inactive, so expect more carries than his season average suggests"
 },
 {
 "market": "Receiving yards",
@@ -449,7 +452,8 @@
 "gap": 6.6,
 "z": 0.14,
 "prob": 55.6,
-"games": 12
+"games": 12,
+"note": "Gibbs is inactive, which could mean more targets for Detroit receivers"
 },
 {
 "market": "Spread",
@@ -637,10 +641,10 @@
 "HOU @ WAS": "Two five-win teams clinging to long-shot wild-card hopes (Houston is about 11% to make the playoffs). Jayden Daniels left last week's game early with an ankle injury but expects to play. Houston is missing both starting tackles.",
 "ATL @ CLE": "Kevin Stefanski returns to Cleveland as Atlanta's coach. Andy Dalton starts for the injured Michael Penix Jr., and Shedeur Sanders makes his second straight start for the 7-5 Browns, who hold the AFC's last playoff spot. A loss eliminates Atlanta from the NFC South race. Rain and gusty wind; at 36.5, this is the lowest total of the week.",
 "DEN @ NYJ": "Denver (9-3) is tied with Kansas City atop the AFC West, holds the tiebreaker, and is the AFC's No. 2 seed; its pass rush leads the league in pressures. The 4-8 Jets are out of the race but come off a bye, a week of extra rest.",
-"CHI @ MIA": "The NFC North-leading Bears (10-2) go for an eighth straight win and their best start since 2006. Miami is eliminated and starts Kyle McCord with Malik Willis out. At around two touchdowns, this is the biggest spread of the week. Warm and breezy in Miami.",
+"CHI @ MIA": "The NFC North-leading Bears (10-2) go for an eighth straight win and their best start since 2006. Miami is eliminated and starts Kyle McCord with Malik Willis out. At around two touchdowns, this is the biggest spread of the week. Leading rusher D\u2019Andre Swift is inactive with a knee injury, so Kyle Monangai starts at running back. Warm and breezy in Miami.",
 "IND @ PHI": "Two teams out of the race, with draft position at stake. Anthony Richardson starts for Indianapolis and Joe Milton III for Philadelphia; Jonathan Taylor vs. Saquon Barkley is the matchup to watch. The Eagles are missing three cornerbacks; the Colts come off a bye.",
 "NO @ CAR": "Carolina (6-6) leads the NFC South and is about 82% to win it. Spencer Rattler starts for New Orleans with Tyler Shough out; the Saints have averaged 14.8 points in Rattler's 15 career starts. Panthers left tackle Ikem Ekwonu is out.",
-"TEN @ DET": "Detroit (9-3) is fighting for position in a crowded NFC North, where Chicago is 10-2 and Minnesota 10-3. Tennessee is eliminated, has gone over the total in seven straight games and allows the most yards in the league. The Lions lose right tackle Penei Sewell for the season, and Jahmyr Gibbs is questionable. Indoors.",
+"TEN @ DET": "Detroit (9-3) is fighting for position in a crowded NFC North, where Chicago is 10-2 and Minnesota 10-3. Tennessee is eliminated, has gone over the total in seven straight games and allows the most yards in the league. The Lions lose right tackle Penei Sewell for the season, and Jahmyr Gibbs is inactive with an ankle injury. Indoors.",
 "LAC @ LV": "The 1-11 Chargers are eliminated and just fired offensive coordinator Mike McDaniel. Rookie Fernando Mendoza leads the 5-7 Raiders, who are coming off a bye but sit two games out of the last AFC spot. Tight end Brock Bowers is questionable. Indoors.",
 "LA @ SF": "A 49ers win clinches the NFC West, and San Francisco (11-1) is chasing the NFC's No. 1 seed. The 7-5 Rams sit ninth, just outside the field, so they need this one too. Myles Garrett expects to play for LA; 49ers receivers Mike Evans and Deebo Samuel are questionable.",
 "NYG @ SEA": "A real NFC playoff game: the 7-4-1 Giants (NFC East leaders, No. 3 seed) visit 7-5 Seattle, which sits eighth, just outside the field. J.J. McCarthy vs. Sam Darnold. Seattle is on a short week after Monday night, and rain is forecast.",
