@@ -43,6 +43,7 @@ header p{margin:6px 0 18px;max-width:62ch;opacity:.9}
     <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h1>Beat the line</h1></div>
     <p>Every game on the slate, sorted by how far our projection sits from the betting line: your 10 biggest gaps, the biggest line swings and what they mean, then each game with its storyline. Tap a game to open its full calculator.</p>
     <div class="chips" id="frWhich" style="margin:0"></div>
+    <p style="margin:14px 0 0"><a href="cfp.html" style="color:var(--chalk);font-weight:600">College Football Playoff board →</a></p>
   </div>
 </header>
 
@@ -58,6 +59,14 @@ header .chips button[aria-pressed=true]{background:var(--chalk);color:var(--fiel
 .p10 .rk{font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:700;color:var(--acc2);line-height:1}
 .p10 .t{font-weight:600;font-size:17px}
 .p10 .ctx{font-size:13px;color:var(--mute)}
+.p10 .plain{grid-column:2/-1;font-size:14px;color:var(--mute)}
+.p10 .conf{display:table;margin-bottom:4px;font-size:11px;font-weight:700;border-radius:4px;padding:2px 7px;margin-inline-end:6px;vertical-align:2px}
+.conf.c3{background:var(--field);color:var(--chalk)}.conf.c2{background:#7fb99a;color:#08200f}.conf.c1{background:var(--field2);color:var(--ink)}
+.p10 dl{grid-column:1/-1;display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:6px 10px;margin:8px 0 0;font-size:14px;border-top:1px solid var(--line);padding-top:8px}
+.p10 dt{font-weight:600}
+.p10 dd{margin:0}
+.p10 dd.warn{color:var(--acc2)}
+@media(max-width:420px){.p10 dl{grid-template-columns:minmax(0,1fr)}.p10 dd{margin-bottom:4px}}
 .p10 .why{grid-column:2/-1;font-size:14px;margin-top:4px}
 .p10 .g{text-align:end;font-family:"Barlow Condensed",sans-serif;font-size:26px;font-weight:700;line-height:1}
 .p10 .g small{display:block;font-family:Inter,sans-serif;font-size:11px;font-weight:500;color:var(--mute)}
@@ -97,7 +106,7 @@ header .chips button[aria-pressed=true]{background:var(--chalk);color:var(--fiel
 <section class="picks" id="picks">
   <div class="wrap">
     <h2>My 10 picks<small id="frMade" style="font-family:Inter,sans-serif;font-size:14px;font-weight:500;color:var(--mute);display:block;margin-top:4px"></small></h2>
-    <p class="lede">The 10 lines furthest from our projection, measured in each market's own typical swing so a spread, a total and a yardage prop can be ranked together. Each one says why.</p>
+    <p class="lede">The 10 bets where our projection disagrees most with the line. Each one says exactly what wins the bet, our number, the main reason, and what could make it wrong. The tag shows how big the disagreement is; totals are marked low confidence because big total gaps have lost money historically.</p>
     <div class="pk10" id="pk10"></div>
   </div>
 </section>
@@ -687,6 +696,41 @@ const NAMES={ARI:'Cardinals',ATL:'Falcons',BAL:'Ravens',BUF:'Bills',CAR:'Panther
 const nm=t=>NAMES[t]||t;
 let which='today',f='All';
 const board=()=>which==='today'?BT:BN;
+
+const FULL={ARI:'Arizona Cardinals',ATL:'Atlanta Falcons',BAL:'Baltimore Ravens',BUF:'Buffalo Bills',CAR:'Carolina Panthers',CHI:'Chicago Bears',CIN:'Cincinnati Bengals',CLE:'Cleveland Browns',DAL:'Dallas Cowboys',DEN:'Denver Broncos',DET:'Detroit Lions',GB:'Green Bay Packers',HOU:'Houston Texans',IND:'Indianapolis Colts',JAX:'Jacksonville Jaguars',KC:'Kansas City Chiefs',LA:'Los Angeles Rams',LAC:'Los Angeles Chargers',LV:'Las Vegas Raiders',MIA:'Miami Dolphins',MIN:'Minnesota Vikings',NE:'New England Patriots',NO:'New Orleans Saints',NYG:'New York Giants',NYJ:'New York Jets',PHI:'Philadelphia Eagles',PIT:'Pittsburgh Steelers',SEA:'Seattle Seahawks',SF:'San Francisco 49ers',TB:'Tampa Bay Buccaneers',TEN:'Tennessee Titans',WAS:'Washington Commanders'};
+const UNIT={'Passing yards':'passing yards','Rushing yards':'rushing yards','Receiving yards':'receiving yards','Receptions':'catches'};
+function explain(r){
+  const h=histOf(r),o={};let m;
+  if(r.market==='Spread'&&(m=r.pick.match(/^(\w+) ([+-][\d.]+)$/))){
+    const t=m[1],L=+m[2],need=L>0?Math.ceil(L)-1:Math.floor(-L)+1;
+    o.bet=`${FULL[t]||t} ${L>0?'+':''}${L}`;
+    o.plain=L>0?(need>0?`Wins if the ${nm(t)} win outright or lose by ${need} or fewer.`:`Wins if the ${nm(t)} win.`):`Wins if the ${nm(t)} win by ${need} or more.`;
+    const pm=String(r.proj).match(/^(\w+) by ([\d.]+)/);
+    o.num=pm?`We project the ${nm(pm[1])} by ${pm[2]}; the line says ${nm(t)} ${L>0?'+':''}${L}. That is ${(+r.gap).toFixed(1)} points of cushion on this side.`:`Projection ${r.proj} vs. ${r.pick}.`;
+    o.reason=r.qbs?`Team strength from this season's results plus the quarterback matchup (${r.qbs})${r.qb_adj?`, worth ${Math.abs(r.qb_adj)} points to the ${r.qb_adj>0?'home':'road'} side`:''}.`:'Team strength from this season’s results.';
+  }else if(r.market==='Total'&&(m=r.pick.match(/^(Over|Under) ([\d.]+)$/))){
+    const L=+m[2],need=m[1]==='Over'?Math.floor(L)+1:Math.ceil(L)-1;
+    o.bet=`${m[1]} ${L} total points (${r.game.replace(' @ ',' at ')})`;
+    o.plain=m[1]==='Over'?`Wins if the two teams combine for ${need} or more points.`:`Wins if the two teams combine for ${need} or fewer points.`;
+    o.num=`We project ${r.proj}, ${(+r.gap).toFixed(1)} ${m[1]==='Over'?'above':'below'} the line of ${L}.`;
+    o.reason='Each offense’s scoring this season against the opposing defense’s points allowed.';
+  }else if((m=r.pick.match(/^(Over|Under) ([\d.]+)$/))){
+    const L=+m[2],need=m[1]==='Over'?Math.floor(L)+1:Math.ceil(L)-1,u=UNIT[r.market]||r.market.toLowerCase(),who=r.game.replace(/\s*\(.*\)$/,'');
+    o.bet=`${who}: ${m[1]} ${L} ${u}`;
+    o.plain=m[1]==='Over'?`Wins if he has ${need} or more ${u}.`:`Wins if he has ${need} or fewer ${u}.`;
+    o.num=`We project ${r.proj} ${u}, ${(+r.gap).toFixed(1)} ${m[1]==='Over'?'above':'below'} the line.`;
+    o.reason=`His average over ${r.games||'his'} games this season, weighted toward recent games and adjusted for this opponent’s defense.`;
+  }else{o.bet=r.pick;o.plain='';o.num=`Projection ${r.proj}.`;o.reason=''}
+  const warn=[];
+  if(r.note&&!/^no news/i.test(r.note))warn.push(r.note.replace(/\.$/,'')+'.');
+  if(r.market==='Total')warn.push(`Big total gaps have gone the wrong way: ${h}% since 2020.`);
+  else if(h)warn.push(`Spread gaps this size hit ${h}% against the closing line since 2020.`);
+  else warn.push('Player props are untested against real lines, and averages run high when a role is shrinking.');
+  o.warn=warn.join(' ');
+  const z=+r.z||0;o.conf=r.market==='Total'?['c1','Low confidence']:z>=.5?['c3','Strongest gap']:z>=.35?['c2','Solid gap']:['c1','Modest gap'];
+  o.prob=r.prob;
+  return o;
+}
 function why(r){
   const h=histOf(r);let s;
   if(r.market==='Spread'){
@@ -733,7 +777,7 @@ function draw(){
   $('frMade').textContent=`Week ${B.week} · updated ${B.made||''}`;
   const top=[...rows].sort((x,y)=>y.z-x.z).slice(0,10),star=new Set(top);
   drawSwings(B);
-  $('pk10').innerHTML=top.length?top.map((r,i)=>`<div class="p10"><span class="rk">${i+1}</span><div><div class="t"><span class="mk">${esc(r.market)}</span>${esc(r.pick)}</div><div class="ctx">${esc(r.game)}</div></div><div class="g">${(+r.gap).toFixed(1)}<small>gap</small></div><div class="why">${esc(why(r))}</div></div>`).join(''):'<p class="empty">No lines posted yet.</p>';
+  $('pk10').innerHTML=top.length?top.map((r,i)=>{const x=explain(r);return `<div class="p10"><span class="rk">${i+1}</span><div><div class="t"><span class="conf ${x.conf[0]}">${x.conf[1]}</span>${esc(x.bet)}</div><div class="ctx">${esc(r.market)} \u00b7 ${esc(r.game)}</div></div><div class="g">${(+r.gap).toFixed(1)}<small>gap</small></div>${x.plain?`<div class="plain">${esc(x.plain)}</div>`:''}<dl><dt>Our number</dt><dd>${esc(x.num)}</dd><dt>Why</dt><dd>${esc(x.reason)}</dd><dt>Watch out</dt><dd class="warn">${esc(x.warn)}</dd></dl></div>`}).join(''):'<p class="empty">No lines posted yet.</p>';
   $('frChips').innerHTML=['All','Spread','Total','Props'].map(c=>`<button data-fc="${c}" aria-pressed="${c===f}">${c==='Spread'?'Spreads':c==='Total'?'Totals':c}</button>`).join('');
   const keep=r=>f==='All'||(f==='Props'?isProp(r):r.market===f);
   const mx=Math.max(.01,...rows.map(r=>+r.z||0));
