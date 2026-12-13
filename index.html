@@ -158,7 +158,7 @@ header .chips button[aria-pressed=true]{background:var(--chalk);color:var(--fiel
 <section class="picks" id="sure" style="border-top:1px solid var(--line)">
   <div class="wrap">
     <h2>Top 3 “sure things”</h2>
-    <p class="lede">The three bets of any kind (moneylines, spreads, totals or player props) most likely to win, among games that haven’t kicked off. Late on game days, when fewer than three are left, the list fills in from next week’s early lines. Moneyline chances blend what the line implies with our projection; spreads, totals and props use how often gaps that size have really hit. The catch: the surer the bet, the less it pays.</p>
+    <p class="lede">The three bets of any kind (moneylines, spreads, totals or player props) most likely to win, among today’s games that haven’t kicked off. A bet must be better than a coin flip to make the list, so late in the day it can be shorter than three. Moneyline chances blend what the line implies with our projection; spreads, totals and props use how often gaps that size have really hit. The catch: the surer the bet, the less it pays.</p>
     <div class="sure" id="sureList"></div>
     <div class="sbox" id="sureCombo"></div>
   </div>
@@ -877,7 +877,8 @@ const pWin=m=>{const sd=13.4;return Math.min(.995,Math.max(.005,(1-nc((0.5-m)/sd
 const ml=p=>p>=.5?`−${Math.round(p/(1-p)*100).toLocaleString()}`:`+${Math.round((1-p)/p*100)}`;
 function drawSure(B){
   const el=$('sureList'),now=Date.now(),c=[];
-  const add=(BB,later)=>{(BB.rows||[]).forEach(r=>{const k=later?null:koOf(r);if(!later&&(!k||k<=now))return;
+  const dkey=t=>new Date(t).toDateString(),td=dkey(now);
+  const add=(BB,later)=>{(BB.rows||[]).forEach(r=>{const k=later?null:koOf(r);if(!later&&(!k||k<=now||dkey(k)!==td))return;
     if(r.market==='Spread'){const[a,h]=r.game.split(' @ ');
       const mv=(BB.moves||{})[r.game];const m=String(r.pick).match(/^(\w+) ([+-][\d.]+)$/);if(!m)return;
       const sh=mv?mv.sn:(m[1]===h?+m[2]:-m[2]);const mkt=-sh;
@@ -888,12 +889,9 @@ function drawSure(B){
   add(BT,false);
   const today=new Set(c.map(x=>x.r.game.replace(/^.*\((\w+)\)$/,'$1'))).size;
   const gamesLeft=new Set(c.filter(x=>x.kind==='ml').map(x=>x.r.game)).size;
-  let top=c.sort((x,y)=>y.p-x.p).slice(0,3);
-  if(gamesLeft<3&&BN&&BN.rows){const keep=top.filter(x=>x.p>=.6);const n0=c.length;add(BN,true);
-    top=keep.concat(c.slice(n0).sort((x,y)=>y.p-x.p).slice(0,3-keep.length))}
-  if(!top.length){el.innerHTML='<p class="empty">No games left to pick from yet.</p>';$('sureCombo').innerHTML='';return}
-  const nl=top.filter(x=>x.later).length;
-  const note=nl?`<p class="pkq" style="margin:0 0 10px">Only ${gamesLeft} game${gamesLeft===1?'':'s'} from this week ${gamesLeft===1?'hasn’t':'haven’t'} kicked off, so ${nl===1?'one pick comes':nl+' picks come'} from next week’s early lines (Week ${BN.week}), which can still move a lot.${3-nl<gamesLeft?' The rest of this week\u2019s options are too close to a coin flip (under 60%) to count as sure things.':''}</p>`:'';
+  let top=c.filter(x=>x.p>.505).sort((x,y)=>y.p-x.p).slice(0,3);
+  if(!top.length){el.innerHTML=gamesLeft?'<p class="empty">None of today\u2019s remaining bets is better than a coin flip, so there are no sure things left today.</p>':'<p class="empty">No games left today. Sure things come back on the next game day, once those games\u2019 lines are in.</p>';$('sureCombo').innerHTML='';$('sureCombo').style.display='none';return}
+  const note=top.length<3?`<p class="pkq" style="margin:0 0 10px">Only ${gamesLeft} game${gamesLeft===1?' is':'s are'} left today, and only ${top.length===1?'one bet is':top.length+' bets are'} better than a coin flip, so ${top.length===1?'that\u2019s the only pick':'that\u2019s the list'}.${new Set(top.map(x=>x.r.game)).size<top.length?' Some share a game, so they tend to win or lose together.':''}</p>`:'';
   const when=x=>x.later?`Next week (Week ${x.wk})`:esc(new Date(x.k).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'}));
   el.innerHTML=note+top.map((x,i)=>{const BB=x.BB,r=x.r,win=Math.round(100*(1-x.p)/x.p);
     if(x.kind==='ml'){const st=(BB.stories||{})[r.game]||'',mv=(BB.moves||{})[r.game],agree=x.mdl>=0;
@@ -905,8 +903,8 @@ function drawSure(B){
     const e=explain(r);
     return `<div class="sc"><div class="sch"><span class="n">${i+1}</span><div><h3>${esc(e.bet)}</h3><span class="k">${when(x)} · ${esc(r.market)}${isProp(r)?'':' · '+esc(r.game.split(' @ ').map(nm).join(' at '))}</span></div><div class="p"><b>${Math.round(x.p*100)}%</b><span>chance</span></div></div>
       <dl><dt>The bet</dt><dd>${esc(e.plain)}</dd><dt>The numbers</dt><dd>The line is set to be a coin flip (about 50%). ${esc(e.num)} Our model alone says ${Math.round(x.pMd*100)}%, but ${x.hist?`gaps this size have actually hit ${x.hist}% against the closing line since 2020, so that is the chance shown`:'props are untested against real lines, so the chance shown is pulled most of the way back toward 50%'}.</dd><dt>Why</dt><dd>${esc(e.reason)}</dd><dt>What could go wrong</dt><dd class="warn">${esc(e.warn)}</dd><dt>What it pays</dt><dd>About even money: $100 wins about $91 at standard −110 odds.</dd></dl></div>`}).join('');
-  const all=top.reduce((a,x)=>a*x.p,1);
-  $('sureCombo').innerHTML=`<b>All ${top.length} together:</b> about a ${Math.round(all*100)}% chance, ${all>=.55?'better than':all>=.45?'about':'worse than'} a coin flip, paying around ${ml(all)} at fair prices. Moneylines usually top this list: spreads, totals and props are priced as coin flips, so even our strongest edge there barely moves the chance off 50%, while a big favorite to win outright can be 75–90%.`;
+  const all=top.reduce((a,x)=>a*x.p,1),same=new Set(top.map(x=>x.r.game)).size<top.length;
+  $('sureCombo').style.display=top.length<2?'none':'';$('sureCombo').innerHTML=top.length<2?'':(same?`<b>Together:</b> these share a game, so their chances can\u2019t simply be multiplied; if the game goes against us, they likely all lose. `:`<b>All ${top.length} together:</b> about a ${Math.round(all*100)}% chance, ${all>=.55?'better than':all>=.45?'about':'worse than'} a coin flip, paying around ${ml(all)} at fair prices. `)+`Moneylines usually top this list: spreads, totals and props are priced as coin flips, so even our strongest edge there barely moves the chance off 50%, while a big favorite to win outright can be 75–90%.`;
 }
 function draw(){
   const B=board(),rows=B.rows||[];
