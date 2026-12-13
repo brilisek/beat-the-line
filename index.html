@@ -111,7 +111,10 @@ header .chips button[aria-pressed=true]{background:var(--chalk);color:var(--fiel
   <div class="wrap">
     <h2>My 10 picks<small id="frMade" style="font-family:Inter,sans-serif;font-size:14px;font-weight:500;color:var(--mute);display:block;margin-top:4px"></small></h2>
     <p class="lede">The 10 bets where our projection disagrees most with the line, from the bet types you choose. Each one says exactly what wins the bet, our number, the main reason, and what could make it wrong. The tag shows how big the disagreement is; totals are marked low confidence because big total gaps have lost money historically.</p>
-    <p class="pkq" id="pkHint">Choose which bets count. The top 10 recalculates from only the types you pick.</p>
+    <p class="pkq" id="pkHint">Choose the games and bet types that count. The top 10 recalculates from only what you pick, and games that have kicked off drop out.</p>
+    <p class="pkq" style="margin-top:10px;font-weight:600;color:var(--ink)">Games</p>
+    <div class="chips" id="pkWin" role="group" aria-label="Games to include" style="margin:6px 0 0"></div>
+    <p class="pkq" style="margin-top:12px;font-weight:600;color:var(--ink)">Bet types</p>
     <div class="chips" id="pkChips" role="group" aria-label="Bet types to include"></div>
     <div class="pk10" id="pk10"></div>
   </div>
@@ -785,14 +788,30 @@ function pkChips(rows){
   const n=k=>rows.filter(r=>r.market===k).length;
   $('pkChips').innerHTML=PKT.map(([k,l])=>`<button data-pk="${k}" aria-pressed="${PK.has(k)}"${n(k)?'':' disabled title="None posted yet"'}>${l} <small style="opacity:.7">${n(k)}</small></button>`).join('')+`<button class="all" data-pk="__all">${PK.size===PKT.length?'Clear all':'Select all'}</button>`;
 }
+
+let WIN=null;
+function koOf(r){const G=window.BTL_G||[];let g=null;
+  if(r.market==='Spread'||r.market==='Total'){const[a,h]=r.game.split(' @ ');g=G.find(x=>x.h===h&&x.a===a)}
+  else{const t=(r.game.match(/\(([A-Z]{2,3})\)$/)||[])[1];g=G.find(x=>x.h===t||x.a===t)}
+  return g?Date.parse(g.ko):null}
+function windows(rows){const now=Date.now(),ts=[...new Set(rows.map(koOf).filter(t=>t&&t>now))].sort((a,b)=>a-b),w=[];
+  ts.forEach(t=>{const last=w[w.length-1];if(last&&t-last.s<=45*6e4)last.e=t;else w.push({s:t,e:t})});return w}
+function winLabel(w){const f=t=>new Date(t).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'});return w.s===w.e?f(w.s):`${f(w.s)}–${new Date(w.e).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})}`}
+function pkWin(rows){const el=$('pkWin');if(which!=='today'){el.innerHTML='';return null}
+  const ws=windows(rows);if(!ws.length){el.innerHTML='<span class="pkq">Every game today has kicked off.</span>';return null}
+  if(WIN===null||(WIN!=='all'&&!ws.some(w=>w.s===WIN)))WIN=ws[0].s;
+  const n=w=>(window.BTL_G||[]).filter(g=>{const k=Date.parse(g.ko);return k>=w.s&&k<=w.e}).length;
+  el.innerHTML=ws.map((w,i)=>`<button data-win="${w.s}" aria-pressed="${WIN===w.s}">${i===0?'Next up: ':''}${winLabel(w)} <small style="opacity:.7">${n(w)} game${n(w)>1?'s':''}</small></button>`).join('')+`<button data-win="all" aria-pressed="${WIN==='all'}">All upcoming</button>`;
+  return WIN==='all'?{s:Date.now(),e:Infinity}:ws.find(w=>w.s===WIN)}
 function draw(){
   const B=board(),rows=B.rows||[];
   $('frWhich').innerHTML=[['today',`Today · Week ${BT.week}`],['next',`Next week · Week ${BN.week}`]].map(([k,l])=>`<button data-fw="${k}" aria-pressed="${k===which}">${l}</button>`).join('');
   $('frMade').textContent=`Week ${B.week} · updated ${B.made||''}`;
   pkChips(rows);
-  const top=[...rows].filter(r=>PK.has(r.market)).sort((x,y)=>y.z-x.z).slice(0,10),star=new Set(top);
+  const W=pkWin(rows);
+  const top=[...rows].filter(r=>PK.has(r.market)&&(!W||((k=>k&&k>=W.s&&k<=W.e)(koOf(r))))).sort((x,y)=>y.z-x.z).slice(0,10),star=new Set(top);
   drawSwings(B);
-  $('pk10').innerHTML=top.length?top.map((r,i)=>{const x=explain(r);return `<div class="p10"><span class="rk">${i+1}</span><div><div class="t"><span class="conf ${x.conf[0]}">${x.conf[1]}</span>${esc(x.bet)}</div><div class="ctx">${esc(r.market)} \u00b7 ${esc(r.game)}</div></div><div class="g">${(+r.gap).toFixed(1)}<small>gap</small></div>${x.plain?`<div class="plain">${esc(x.plain)}</div>`:''}<dl><dt>Our number</dt><dd>${esc(x.num)}</dd><dt>Why</dt><dd>${esc(x.reason)}</dd><dt>Watch out</dt><dd class="warn">${esc(x.warn)}</dd></dl></div>`}).join(''):(PK.size?'<p class="empty">No lines of the types you picked are posted yet.</p>':'<p class="empty">Pick at least one bet type above.</p>');
+  $('pk10').innerHTML=top.length?top.map((r,i)=>{const x=explain(r);return `<div class="p10"><span class="rk">${i+1}</span><div><div class="t"><span class="conf ${x.conf[0]}">${x.conf[1]}</span>${esc(x.bet)}</div><div class="ctx">${esc(isProp(r)?r.game:r.game.split(' @ ').map(nm).join(' at '))}${(k=>k?` \u00b7 <b style="color:var(--ink)">${esc(new Date(k).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'}))}</b>`:'')(koOf(r))} \u00b7 ${esc(r.market)}</div></div><div class="g">${(+r.gap).toFixed(1)}<small>gap</small></div>${x.plain?`<div class="plain">${esc(x.plain)}</div>`:''}<dl><dt>Our number</dt><dd>${esc(x.num)}</dd><dt>Why</dt><dd>${esc(x.reason)}</dd><dt>Watch out</dt><dd class="warn">${esc(x.warn)}</dd></dl></div>`}).join(''):(PK.size?'<p class="empty">No lines of the types you picked for these games.</p>':'<p class="empty">Pick at least one bet type above.</p>');
   $('frChips').innerHTML=['All','Spread','Total','Props'].map(c=>`<button data-fc="${c}" aria-pressed="${c===f}">${c==='Spread'?'Spreads':c==='Total'?'Totals':c}</button>`).join('');
   const keep=r=>f==='All'||(f==='Props'?isProp(r):r.market===f);
   const mx=Math.max(.01,...rows.map(r=>+r.z||0));
@@ -802,6 +821,7 @@ function draw(){
   $('frSrc').textContent=(B.source?`Lines: ${B.source}. `:'')+'Projections use nflverse results through the last completed game, plus each team’s expected starting quarterback. Other injuries are covered only by the news notes.';
 }
 document.addEventListener('click',e=>{
+  const wn=e.target.closest('[data-win]');if(wn){WIN=wn.dataset.win==='all'?'all':+wn.dataset.win;draw();return}
   const pk=e.target.closest('[data-pk]');if(pk){const k=pk.dataset.pk;if(k==='__all'){PK=PK.size===PKT.length?new Set():new Set(PKT.map(x=>x[0]))}else{PK.has(k)?PK.delete(k):PK.add(k)}savePK();draw();return}
   const c=e.target.closest('[data-fc]');if(c){f=c.dataset.fc;draw();return}
   const w=e.target.closest('[data-fw]');if(w){which=w.dataset.fw;draw();return}
@@ -810,6 +830,7 @@ document.addEventListener('click',e=>{
   if(e.target.id==='dClose'){const det=$('detail'),card=det.previousElementSibling;det.hidden=true;document.querySelectorAll('[data-open]').forEach(b=>b.textContent='Open calculator');if(card)card.scrollIntoView({block:'start'})}
 });
 draw();
+setInterval(()=>draw(),60000);
 fetch('board.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.rows){BN=j;draw()}}).catch(()=>{});
 fetch('board-today.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.rows){BT=j;draw()}}).catch(()=>{});
 }
