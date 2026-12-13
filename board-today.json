@@ -1,8 +1,8 @@
 {
 "season": 2026,
 "week": 14,
-"source": "Spreads and totals: consensus via SportsBettingDime (Dec 11\u201312). Props: lines quoted Dec 12\u201313 by Action Network, CBS Sports, FantraxHQ, WagerTalk, Sports Gambling Podcast, Sportsbook Review. Inactives: NBC Sports, Yahoo (Dec 13, 11:30 a.m.)",
-"made": "Sun Dec 13, 11:45 AM ET",
+"source": "Spreads and totals: consensus via SportsBettingDime (Dec 11\u201312); afternoon and night games updated Dec 13, 1:30 p.m. from CBS Sports, Sharp Football Analysis, Covers and SI/DraftKings. Props: lines quoted Dec 12\u201313 by Action Network, CBS Sports, FantraxHQ, WagerTalk, Sports Gambling Podcast, Sportsbook Review. Inactives: NBC Sports, Yahoo (Dec 13, 11:30 a.m.)",
+"made": "Sun Dec 13, 1:30 PM ET",
 "rows": [
 {
 "market": "Receiving yards",
@@ -79,13 +79,13 @@
 {
 "market": "Total",
 "game": "PIT @ JAX",
-"pick": "Over 38.5",
-"line": 38.5,
+"pick": "Over 37.5",
+"line": 37.5,
 "proj": "43.4 points",
-"gap": 4.9,
-"z": 0.36,
-"prob": 64.2,
-"note": "Total dropped 2 points since midweek; thunderstorms and 13 mph wind forecast in Jacksonville, which the model ignores"
+"gap": 5.9,
+"z": 0.44,
+"prob": 66.9,
+"note": "Total fell again to 37.5 with thunderstorms and wind forecast in Jacksonville, which the model ignores"
 },
 {
 "market": "Receiving yards",
@@ -148,12 +148,13 @@
 "game": "NYG @ SEA",
 "qbs": "J.J. McCarthy vs Sam Darnold",
 "qb_adj": 1.5,
-"pick": "SEA -7.5",
-"line": -7.5,
+"pick": "SEA -9.5",
+"line": -9.5,
 "proj": "SEA by 11.4",
-"gap": 3.9,
-"z": 0.29,
-"prob": 60.2
+"gap": 1.9,
+"z": 0.14,
+"prob": 54.9,
+"note": "Line moved from Seattle \u22127.5 to \u22129.5 this morning, toward our projection, so most of the gap is gone"
 },
 {
 "market": "Receptions",
@@ -322,7 +323,8 @@
 "proj": "LV by 0.3",
 "gap": 2.7,
 "z": 0.2,
-"prob": 57.2
+"prob": 57.2,
+"note": "Brock Bowers is expected to play for Las Vegas; the line has bounced between \u22122.5 and \u22123.5 on sharp Chargers money"
 },
 {
 "market": "Receiving yards",
@@ -383,12 +385,13 @@
 {
 "market": "Total",
 "game": "BUF @ GB",
-"pick": "Under 50.5",
-"line": 50.5,
+"pick": "Under 50",
+"line": 50.0,
 "proj": "48.1 points",
-"gap": 2.4,
-"z": 0.17,
-"prob": 56.9
+"gap": 1.9,
+"z": 0.14,
+"prob": 55.5,
+"note": "Total ticked down to 50; sources disagree slightly (49.5 to 50.5)"
 },
 {
 "market": "Spread",
@@ -477,7 +480,8 @@
 "proj": "SF by 3.8",
 "gap": 1.7,
 "z": 0.13,
-"prob": 54.7
+"prob": 54.7,
+"note": "Myles Garrett is active for the Rams; 49ers WRs Mike Evans and Deebo Samuel are expected to play"
 },
 {
 "market": "Total",
@@ -720,7 +724,7 @@
 "sn": -3,
 "to": 43.5,
 "tn": 43.5,
-"read": "Las Vegas fell from \u22124 to \u22123 even though nearly all early bets were on the Raiders. A line moving against lopsided betting is the classic sign of sharp money, here on the Chargers."
+"read": "Las Vegas fell from \u22124 to \u22123 even though roughly 85% of bets were on the Raiders, and some books have dipped to \u22122.5. A line moving against lopsided betting is the classic sign of sharp money, here on the Chargers."
 },
 "LA @ SF": {
 "so": -4,
@@ -731,24 +735,24 @@
 },
 "NYG @ SEA": {
 "so": -7,
-"sn": -7.5,
+"sn": -9.5,
 "to": 41,
 "tn": 40,
-"read": "Seattle moved just off the key number 7, which changes the cover odds more than a normal half-point. Rain helped take a point off the total."
+"read": "Seattle jumped from \u22127.5 to \u22129.5 this morning with bets split close to evenly, which usually points to bigger bettors behind it. It moved toward our projection (Seattle by 11.4), so most of the value on Seattle is gone. It is now past the key number 7."
 },
 "BUF @ GB": {
 "so": 2.5,
 "sn": 2.5,
 "to": 49.5,
-"tn": 50.5,
-"read": "The spread hasn't moved. The total went up a point with a dry, calm (if cold) forecast."
+"tn": 50,
+"read": "The spread is holding at Bills \u22122.5 even though most bets are on Buffalo, after it opened at \u22123 at some books: a small sign of sharp support for Green Bay. The total slipped to about 50."
 },
 "PIT @ JAX": {
 "so": -6.5,
 "sn": -6.5,
 "to": 40.5,
-"tn": 38.5,
-"read": "The biggest swing of the week came before this line even opened. The early lookahead line was Jaguars \u22123 before Pittsburgh lost Aaron Rodgers, and it reopened at \u22126.5 with Mason Rudolph. The total dropped 2 for Jacksonville's offensive injuries and possible thunderstorms.",
+"tn": 37.5,
+"read": "The biggest swing of the week came before this line even opened. The early lookahead line was Jaguars \u22123 before Pittsburgh lost Aaron Rodgers, and it reopened at \u22126.5 with Mason Rudolph. The total has dropped 3 (to 37.5) for Jacksonville's offensive injuries and possible thunderstorms.",
 "early": -3
 }
 }
