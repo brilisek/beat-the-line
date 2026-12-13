@@ -5,3 +5,5 @@ A public copy of an NFL spread, total and player-prop board: each game's storyli
 Live site: https://brilisek.github.io/beat-the-line/
 
 Updated automatically several times a day. Gaps are leads to check, not bets.
+
+Last published: Sun Dec 13, 2026.
