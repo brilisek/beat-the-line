@@ -119,6 +119,32 @@ header .chips button[aria-pressed=true]{background:var(--chalk);color:var(--fiel
     <div class="pk10" id="pk10"></div>
   </div>
 </section>
+<style>
+.par{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pbig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--field);color:var(--chalk)}
+@media(max-width:600px){.pbig{grid-template-columns:minmax(0,1fr)}}
+.pbig div{padding:14px 16px;border-inline-end:1px solid rgba(255,255,255,.15)}
+.pbig small{display:block;font-size:12px;opacity:.85}
+.pbig b{font-family:"Barlow Condensed",sans-serif;font-size:clamp(34px,6vw,46px);line-height:1.05;display:block}
+.pbig span{font-size:13px;opacity:.9}
+.leg{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:10px 14px;border-top:1px solid var(--line)}
+.leg input{width:22px;height:22px;accent-color:var(--field)}
+.leg .lt{font-weight:600;font-size:15px}
+.leg .ls{font-size:12.5px;color:var(--mute)}
+.leg .lp{text-align:end;font-size:13px;font-variant-numeric:tabular-nums}
+.leg .lp b{display:block;font-size:15px}
+.leg.off{opacity:.45}
+.leg .same{color:var(--acc2);font-weight:600}
+.pnote{padding:12px 14px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute)}
+.pnote b{color:var(--ink)}
+</style>
+<section class="picks" id="parlay" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2>10-leg parlay</h2>
+    <p class="lede">Your current top 10 strung together, using the same games and bet types you picked above. Untick any leg to drop it and the odds recalculate.</p>
+    <div class="par" id="parBox"></div>
+  </div>
+</section>
 <section class="picks" id="swings" style="border-top:1px solid var(--line)">
   <div class="wrap">
     <h2>Biggest line swings</h2>
@@ -803,6 +829,21 @@ function pkWin(rows){const el=$('pkWin');if(which!=='today'){el.innerHTML='';ret
   const n=w=>(window.BTL_G||[]).filter(g=>{const k=Date.parse(g.ko);return k>=w.s&&k<=w.e}).length;
   el.innerHTML=ws.map((w,i)=>`<button data-win="${w.s}" aria-pressed="${WIN===w.s}">${i===0?'Next up: ':''}${winLabel(w)} <small style="opacity:.7">${n(w)} game${n(w)>1?'s':''}</small></button>`).join('')+`<button data-win="all" aria-pressed="${WIN==='all'}">All upcoming</button>`;
   return WIN==='all'?{s:Date.now(),e:Infinity}:ws.find(w=>w.s===WIN)}
+
+let PX=new Set();
+const legId=r=>r.market+'|'+r.game+'|'+r.pick;
+function realP(r){const h=histOf(r);return (h?h:50)/100}
+function drawParlay(top){
+  const box=$('parBox');if(!top.length){box.innerHTML='<p class="pnote">No legs yet: pick some games and bet types above.</p>';return}
+  const gid=r=>{const t=(r.game.match(/\(([A-Z]{2,3})\)$/)||[])[1];if(t){const g=(window.BTL_G||[]).find(x=>x.h===t||x.a===t);return g?g.id:r.game}const[a,h]=r.game.split(' @ ');const g=(window.BTL_G||[]).find(x=>x.h===h&&x.a===a);return g?g.id:r.game};
+  const on=top.filter(r=>!PX.has(legId(r))),cnt={};on.forEach(r=>{const k=gid(r);cnt[k]=(cnt[k]||0)+1});
+  const pm=on.reduce((a,r)=>a*(r.prob/100),1),pr=on.reduce((a,r)=>a*realP(r),1),dec=Math.pow(100/110+1,on.length),pay=Math.round((dec-1)*100);
+  const one=p=>p>0?`1 in ${Math.round(1/p).toLocaleString()}`:'–';const pc=p=>p>=.01?(p*100).toFixed(1)+'%':(p*100).toFixed(2)+'%';
+  const ev=pr*dec-1,same=Object.values(cnt).filter(n=>n>1).length;
+  box.innerHTML=`<div class="pbig"><div><small>Model's chance it hits</small><b>${pc(pm)}</b><span>${one(pm)}</span></div><div><small>Realistic chance</small><b>${pc(pr)}</b><span>${one(pr)}, using how gaps this size have really done</span></div><div><small>Payout at −110 a leg</small><b>+${pay.toLocaleString()}</b><span>$10 returns $${(10*dec).toLocaleString(undefined,{maximumFractionDigits:0})} · ${on.length} leg${on.length===1?'':'s'}</span></div></div>`+
+  top.map(r=>{const id=legId(r),off=PX.has(id),k=koOf(r),sm=!off&&cnt[gid(r)]>1;return `<label class="leg${off?' off':''}"><input type="checkbox" data-leg="${esc(id)}" ${off?'':'checked'}><div><div class="lt">${esc(explain(r).bet)}</div><div class="ls">${k?esc(new Date(k).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'}))+' · ':''}${esc(r.market)}${sm?' · <span class="same">same game as another leg</span>':''}</div></div><div class="lp"><b>${Math.round(r.prob)}%</b>realistic ${Math.round(realP(r)*100)}%</div></label>`}).join('')+
+  `<p class="pnote"><b>How to read this.</b> The model's chance multiplies each leg's model probability. The realistic chance swaps in what gaps this size have actually hit against the closing line since 2020 (spreads and totals), and 50% for player props, which have no line history to test. At realistic odds this parlay is worth about ${ev>=0?'+':'−'}$${Math.abs(ev*10).toFixed(2)} per $10 bet. ${same?`<b>${same} game${same>1?'s have':' has'} more than one leg.</b> Legs from the same game tend to win or lose together, so treat the odds as rougher there. `:''}Ten-leg parlays are long shots by design: even at 52.4% a leg, the break-even rate for −110 bets, all ten hit about 1 time in 640.</p>`;
+}
 function draw(){
   const B=board(),rows=B.rows||[];
   $('frWhich').innerHTML=[['today',`Today · Week ${BT.week}`],['next',`Next week · Week ${BN.week}`]].map(([k,l])=>`<button data-fw="${k}" aria-pressed="${k===which}">${l}</button>`).join('');
@@ -811,6 +852,7 @@ function draw(){
   const W=pkWin(rows);
   const top=[...rows].filter(r=>PK.has(r.market)&&(!W||((k=>k&&k>=W.s&&k<=W.e)(koOf(r))))).sort((x,y)=>y.z-x.z).slice(0,10),star=new Set(top);
   drawSwings(B);
+  drawParlay(top);
   $('pk10').innerHTML=top.length?top.map((r,i)=>{const x=explain(r);return `<div class="p10"><span class="rk">${i+1}</span><div><div class="t"><span class="conf ${x.conf[0]}">${x.conf[1]}</span>${esc(x.bet)}</div><div class="ctx">${esc(isProp(r)?r.game:r.game.split(' @ ').map(nm).join(' at '))}${(k=>k?` \u00b7 <b style="color:var(--ink)">${esc(new Date(k).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'}))}</b>`:'')(koOf(r))} \u00b7 ${esc(r.market)}</div></div><div class="g">${(+r.gap).toFixed(1)}<small>gap</small></div>${x.plain?`<div class="plain">${esc(x.plain)}</div>`:''}<dl><dt>Our number</dt><dd>${esc(x.num)}</dd><dt>Why</dt><dd>${esc(x.reason)}</dd><dt>Watch out</dt><dd class="warn">${esc(x.warn)}</dd></dl></div>`}).join(''):(PK.size?'<p class="empty">No lines of the types you picked for these games.</p>':'<p class="empty">Pick at least one bet type above.</p>');
   $('frChips').innerHTML=['All','Spread','Total','Props'].map(c=>`<button data-fc="${c}" aria-pressed="${c===f}">${c==='Spread'?'Spreads':c==='Total'?'Totals':c}</button>`).join('');
   const keep=r=>f==='All'||(f==='Props'?isProp(r):r.market===f);
@@ -820,6 +862,7 @@ function draw(){
     return `<div class="gc" data-game="${esc(g.k)}"><div class="gh"><div><h3>${esc(title)}</h3><span class="k">${kk?esc(kk.t)+' · ':''}${rs.length} line${rs.length>1?'s':''}</span></div><div class="top"><b>${(+g.rs[0].gap).toFixed(1)}</b>biggest gap</div></div>${(B.stories||{})[g.k]?`<p class="gs">${esc(B.stories[g.k])}</p>`:''}${mvHTML(B,g.k,false)}${rs.map(r=>`<div class="gr${star.has(r)?' star':''}"><div><div class="pk"><span class="mk">${esc(r.market)}</span>${esc(r.pick)}</div><div class="sub">${isProp(r)?esc(r.game)+' · ':''}projection ${esc(r.proj)}${r.note?' · '+esc(r.note):''}</div></div><div class="v">${(+r.gap).toFixed(1)}</div><div class="bar"><i style="width:${(+r.z||0)/mx*100}%"></i></div></div>`).join('')}${kk?`<div class="gf"><span>Cover chance, lineup, weather and live score</span><button data-open="${kk.id}">Open calculator</button></div>`:''}</div>`}).join('')||'<p class="empty">Nothing in this group yet. Player props usually post midweek.</p>';
   $('frSrc').textContent=(B.source?`Lines: ${B.source}. `:'')+'Projections use nflverse results through the last completed game, plus each team’s expected starting quarterback. Other injuries are covered only by the news notes.';
 }
+document.addEventListener('change',e=>{const l=e.target.dataset&&e.target.dataset.leg;if(l!==undefined){e.target.checked?PX.delete(l):PX.add(l);draw()}});
 document.addEventListener('click',e=>{
   const wn=e.target.closest('[data-win]');if(wn){WIN=wn.dataset.win==='all'?'all':+wn.dataset.win;draw();return}
   const pk=e.target.closest('[data-pk]');if(pk){const k=pk.dataset.pk;if(k==='__all'){PK=PK.size===PKT.length?new Set():new Set(PKT.map(x=>x[0]))}else{PK.has(k)?PK.delete(k):PK.add(k)}savePK();draw();return}
