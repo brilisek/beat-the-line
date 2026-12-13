@@ -59,6 +59,10 @@ header .chips button[aria-pressed=true]{background:var(--chalk);color:var(--fiel
 .p10 .rk{font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:700;color:var(--acc2);line-height:1}
 .p10 .t{font-weight:600;font-size:17px}
 .p10 .ctx{font-size:13px;color:var(--mute)}
+.pkq{font-size:14px;color:var(--mute);margin:0 0 4px}
+#pkChips{margin:6px 0 14px}
+#pkChips button[aria-pressed=true]::before{content:"\2713  "}
+#pkChips .all{background:transparent}
 .p10 .plain{grid-column:2/-1;font-size:14px;color:var(--mute)}
 .p10 .conf{display:table;margin-bottom:4px;font-size:11px;font-weight:700;border-radius:4px;padding:2px 7px;margin-inline-end:6px;vertical-align:2px}
 .conf.c3{background:var(--field);color:var(--chalk)}.conf.c2{background:#7fb99a;color:#08200f}.conf.c1{background:var(--field2);color:var(--ink)}
@@ -106,7 +110,9 @@ header .chips button[aria-pressed=true]{background:var(--chalk);color:var(--fiel
 <section class="picks" id="picks">
   <div class="wrap">
     <h2>My 10 picks<small id="frMade" style="font-family:Inter,sans-serif;font-size:14px;font-weight:500;color:var(--mute);display:block;margin-top:4px"></small></h2>
-    <p class="lede">The 10 bets where our projection disagrees most with the line. Each one says exactly what wins the bet, our number, the main reason, and what could make it wrong. The tag shows how big the disagreement is; totals are marked low confidence because big total gaps have lost money historically.</p>
+    <p class="lede">The 10 bets where our projection disagrees most with the line, from the bet types you choose. Each one says exactly what wins the bet, our number, the main reason, and what could make it wrong. The tag shows how big the disagreement is; totals are marked low confidence because big total gaps have lost money historically.</p>
+    <p class="pkq" id="pkHint">Choose which bets count. The top 10 recalculates from only the types you pick.</p>
+    <div class="chips" id="pkChips" role="group" aria-label="Bet types to include"></div>
     <div class="pk10" id="pk10"></div>
   </div>
 </section>
@@ -771,13 +777,22 @@ function mvHTML(B,k,withTitle){const x=mvInfo(B,k);if(!x)return '';const m=x.m;
   return `${withTitle?'':'<div class="mv">'}<div class="ml">${sp}</div>${tags?`<div>${tags}</div>`:''}<p>${esc(m.read)}</p>${withTitle?'':'</div>'}`}
 function drawSwings(B){const ks=Object.keys(B.moves||{}).map(k=>[k,mvInfo(B,k)]).filter(([,x])=>x&&x.score>0).sort((a,b)=>b[1].score-a[1].score).slice(0,5);
   $('swList').innerHTML=ks.length?ks.map(([k])=>{const[a,h]=k.split(' @ ');return `<div class="swi"><h3>${esc(nm(a))} at ${esc(nm(h))}</h3>${mvHTML(B,k,true)}</div>`}).join(''):'<p class="empty">No line moves tracked yet. Opening lines are recorded when they post; moves show up as they change.</p>'}
+
+const PKT=[['Spread','Spreads'],['Total','Over/unders'],['Passing yards','Passing yards'],['Rushing yards','Rushing yards'],['Receiving yards','Receiving yards'],['Receptions','Receptions']];
+let PK;try{PK=new Set(JSON.parse(localStorage.getItem('btl-pk')||'null')||PKT.map(x=>x[0]))}catch(e){PK=new Set(PKT.map(x=>x[0]))}
+const savePK=()=>{try{localStorage.setItem('btl-pk',JSON.stringify([...PK]))}catch(e){}};
+function pkChips(rows){
+  const n=k=>rows.filter(r=>r.market===k).length;
+  $('pkChips').innerHTML=PKT.map(([k,l])=>`<button data-pk="${k}" aria-pressed="${PK.has(k)}"${n(k)?'':' disabled title="None posted yet"'}>${l} <small style="opacity:.7">${n(k)}</small></button>`).join('')+`<button class="all" data-pk="__all">${PK.size===PKT.length?'Clear all':'Select all'}</button>`;
+}
 function draw(){
   const B=board(),rows=B.rows||[];
   $('frWhich').innerHTML=[['today',`Today · Week ${BT.week}`],['next',`Next week · Week ${BN.week}`]].map(([k,l])=>`<button data-fw="${k}" aria-pressed="${k===which}">${l}</button>`).join('');
   $('frMade').textContent=`Week ${B.week} · updated ${B.made||''}`;
-  const top=[...rows].sort((x,y)=>y.z-x.z).slice(0,10),star=new Set(top);
+  pkChips(rows);
+  const top=[...rows].filter(r=>PK.has(r.market)).sort((x,y)=>y.z-x.z).slice(0,10),star=new Set(top);
   drawSwings(B);
-  $('pk10').innerHTML=top.length?top.map((r,i)=>{const x=explain(r);return `<div class="p10"><span class="rk">${i+1}</span><div><div class="t"><span class="conf ${x.conf[0]}">${x.conf[1]}</span>${esc(x.bet)}</div><div class="ctx">${esc(r.market)} \u00b7 ${esc(r.game)}</div></div><div class="g">${(+r.gap).toFixed(1)}<small>gap</small></div>${x.plain?`<div class="plain">${esc(x.plain)}</div>`:''}<dl><dt>Our number</dt><dd>${esc(x.num)}</dd><dt>Why</dt><dd>${esc(x.reason)}</dd><dt>Watch out</dt><dd class="warn">${esc(x.warn)}</dd></dl></div>`}).join(''):'<p class="empty">No lines posted yet.</p>';
+  $('pk10').innerHTML=top.length?top.map((r,i)=>{const x=explain(r);return `<div class="p10"><span class="rk">${i+1}</span><div><div class="t"><span class="conf ${x.conf[0]}">${x.conf[1]}</span>${esc(x.bet)}</div><div class="ctx">${esc(r.market)} \u00b7 ${esc(r.game)}</div></div><div class="g">${(+r.gap).toFixed(1)}<small>gap</small></div>${x.plain?`<div class="plain">${esc(x.plain)}</div>`:''}<dl><dt>Our number</dt><dd>${esc(x.num)}</dd><dt>Why</dt><dd>${esc(x.reason)}</dd><dt>Watch out</dt><dd class="warn">${esc(x.warn)}</dd></dl></div>`}).join(''):(PK.size?'<p class="empty">No lines of the types you picked are posted yet.</p>':'<p class="empty">Pick at least one bet type above.</p>');
   $('frChips').innerHTML=['All','Spread','Total','Props'].map(c=>`<button data-fc="${c}" aria-pressed="${c===f}">${c==='Spread'?'Spreads':c==='Total'?'Totals':c}</button>`).join('');
   const keep=r=>f==='All'||(f==='Props'?isProp(r):r.market===f);
   const mx=Math.max(.01,...rows.map(r=>+r.z||0));
@@ -787,6 +802,7 @@ function draw(){
   $('frSrc').textContent=(B.source?`Lines: ${B.source}. `:'')+'Projections use nflverse results through the last completed game, plus each team’s expected starting quarterback. Other injuries are covered only by the news notes.';
 }
 document.addEventListener('click',e=>{
+  const pk=e.target.closest('[data-pk]');if(pk){const k=pk.dataset.pk;if(k==='__all'){PK=PK.size===PKT.length?new Set():new Set(PKT.map(x=>x[0]))}else{PK.has(k)?PK.delete(k):PK.add(k)}savePK();draw();return}
   const c=e.target.closest('[data-fc]');if(c){f=c.dataset.fc;draw();return}
   const w=e.target.closest('[data-fw]');if(w){which=w.dataset.fw;draw();return}
   const o=e.target.closest('[data-open]');if(o){const det=$('detail'),card=o.closest('.gc');if(!det.hidden&&card.nextElementSibling===det){det.hidden=true;o.textContent='Open calculator';return}
