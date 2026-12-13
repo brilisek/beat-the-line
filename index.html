@@ -138,6 +138,31 @@ header .chips button[aria-pressed=true]{background:var(--chalk);color:var(--fiel
 .pnote{padding:12px 14px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute)}
 .pnote b{color:var(--ink)}
 </style>
+<style>
+.sure{display:grid;gap:12px}
+.sc{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.sch{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:14px;background:var(--field);color:var(--chalk)}
+.sch .n{font-family:"Barlow Condensed",sans-serif;font-size:36px;font-weight:700;line-height:1}
+.sch h3{font-size:clamp(22px,4vw,28px)}
+.sch .k{font-size:13px;opacity:.85}
+.sch .p{text-align:end}
+.sch .p b{font-family:"Barlow Condensed",sans-serif;font-size:38px;line-height:1;display:block}
+.sch .p span{font-size:12px;opacity:.85}
+.sc dl{display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px 12px;margin:0;padding:12px 14px;font-size:14.5px}
+@media(max-width:480px){.sc dl{grid-template-columns:minmax(0,1fr)}.sc dd{margin-bottom:6px}}
+.sc dt{font-weight:600}
+.sc dd{margin:0}
+.sc dd.warn{color:var(--acc2)}
+.sbox{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:14px;background:var(--field2)}
+</style>
+<section class="picks" id="sure" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2>Top 3 “sure things”</h2>
+    <p class="lede">There’s no such thing as a sure thing against the spread, so these are the three teams most likely to simply <b>win the game</b> (a moneyline bet) among games that haven’t kicked off. Each chance blends what the betting line implies with our own projection. The catch: the surer the bet, the less it pays.</p>
+    <div class="sure" id="sureList"></div>
+    <div class="sbox" id="sureCombo"></div>
+  </div>
+</section>
 <section class="picks" id="parlay" style="border-top:1px solid var(--line)">
   <div class="wrap">
     <h2>10-leg parlay</h2>
@@ -844,6 +869,31 @@ function drawParlay(top){
   top.map(r=>{const id=legId(r),off=PX.has(id),k=koOf(r),sm=!off&&cnt[gid(r)]>1;return `<label class="leg${off?' off':''}"><input type="checkbox" data-leg="${esc(id)}" ${off?'':'checked'}><div><div class="lt">${esc(explain(r).bet)}</div><div class="ls">${k?esc(new Date(k).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'}))+' · ':''}${esc(r.market)}${sm?' · <span class="same">same game as another leg</span>':''}</div></div><div class="lp"><b>${Math.round(r.prob)}%</b>realistic ${Math.round(realP(r)*100)}%</div></label>`}).join('')+
   `<p class="pnote"><b>How to read this.</b> The model's chance multiplies each leg's model probability. The realistic chance swaps in what gaps this size have actually hit against the closing line since 2020 (spreads and totals), and 50% for player props, which have no line history to test. At realistic odds this parlay is worth about ${ev>=0?'+':'−'}$${Math.abs(ev*10).toFixed(2)} per $10 bet. ${same?`<b>${same} game${same>1?'s have':' has'} more than one leg.</b> Legs from the same game tend to win or lose together, so treat the odds as rougher there. `:''}Ten-leg parlays are long shots by design: even at 52.4% a leg, the break-even rate for −110 bets, all ten hit about 1 time in 640.</p>`;
 }
+
+const nc=x=>{const t=1/(1+.2316419*Math.abs(x)),d=.3989423*Math.exp(-x*x/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p};
+const pWin=m=>{const sd=13.4;return Math.min(.995,Math.max(.005,(1-nc((0.5-m)/sd))+.5*(nc((0.5-m)/sd)-nc((-0.5-m)/sd))))};
+const ml=p=>p>=.5?`−${Math.round(p/(1-p)*100).toLocaleString()}`:`+${Math.round((1-p)/p*100)}`;
+function drawSure(B){
+  const el=$('sureList');if(which!=='today'){el.innerHTML='<p class="empty">Sure things are picked from today’s games. Switch to Today above.</p>';$('sureCombo').innerHTML='';return}
+  const now=Date.now(),c=[];
+  (B.rows||[]).filter(r=>r.market==='Spread').forEach(r=>{const k=koOf(r);if(!k||k<=now)return;const[a,h]=r.game.split(' @ ');
+    const mv=(B.moves||{})[r.game];const m=String(r.pick).match(/^(\w+) ([+-][\d.]+)$/);if(!m)return;
+    const sh=mv?mv.sn:(m[1]===h?+m[2]:-m[2]);const mkt=-sh;
+    const pm=String(r.proj).match(/^(\w+) by ([\d.]+)/);const mdl=pm?(pm[1]===h?+pm[2]:-pm[2]):mkt;
+    const fav=mkt>=0?h:a,sgn=fav===h?1:-1;const pMk=pWin(sgn*mkt),pMd=pWin(sgn*mdl),p=(pMk+pMd)/2;
+    c.push({r,k,a,h,fav,dog:fav===h?a:h,p,pMk,pMd,line:Math.abs(mkt),mdl:sgn*mdl})});
+  const top=c.sort((x,y)=>y.p-x.p).slice(0,3);
+  if(!top.length){el.innerHTML='<p class="empty">Every game today has kicked off.</p>';$('sureCombo').innerHTML='';return}
+  el.innerHTML=top.map((x,i)=>{const st=(B.stories||{})[x.r.game]||'',mv=(B.moves||{})[x.r.game],agree=x.mdl>=0;
+    const fair=ml(x.p),win=Math.round(100*(1-x.p)/x.p);
+    return `<div class="sc"><div class="sch"><span class="n">${i+1}</span><div><h3>${esc(FULL[x.fav]||x.fav)} beat the ${esc(nm(x.dog))}</h3><span class="k">${esc(new Date(x.k).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'}))} · moneyline, fair price about ${fair}</span></div><div class="p"><b>${Math.round(x.p*100)}%</b><span>chance</span></div></div>
+    <dl><dt>The numbers</dt><dd>The line (${esc(nm(x.fav))} −${x.line}) implies ${/^(8|11|18)/.test(String(Math.round(x.pMk*100)))?'an':'a'} ${Math.round(x.pMk*100)}% chance they win; our projection (${agree?esc(nm(x.fav))+' by '+x.mdl.toFixed(1):esc(nm(x.dog))+' by '+(-x.mdl).toFixed(1)}) says ${Math.round(x.pMd*100)}%. ${Math.abs(x.pMk-x.pMd)<.06?'Both agree.':x.pMd>x.pMk?'We’re even more confident than the market.':'The market is more confident than we are.'}</dd>
+    <dt>Why</dt><dd>${esc(st)}</dd>
+    <dt>What could go wrong</dt><dd class="warn">Roughly ${Math.round((1-x.p)*10)} times in 10 this loses outright. ${mv&&mv.sn!==mv.so?esc('The line has moved: '+mv.read.split('. ')[0]+'.'):''}</dd>
+    <dt>What it pays</dt><dd>At a fair price, $100 wins about $${win}. Sportsbooks build in their cut, so expect a little less.</dd></dl></div>`}).join('');
+  const all=top.reduce((a,x)=>a*x.p,1);
+  $('sureCombo').innerHTML=`<b>All three together:</b> about a ${Math.round(all*100)}% chance, ${all>=.5?'a little better than':'about'} a coin flip, paying around ${ml(all)} at fair prices. That’s the honest math of “sure things”: each one is likely on its own, but stacking them adds risk fast.`;
+}
 function draw(){
   const B=board(),rows=B.rows||[];
   $('frWhich').innerHTML=[['today',`Today · Week ${BT.week}`],['next',`Next week · Week ${BN.week}`]].map(([k,l])=>`<button data-fw="${k}" aria-pressed="${k===which}">${l}</button>`).join('');
@@ -853,6 +903,7 @@ function draw(){
   const top=[...rows].filter(r=>PK.has(r.market)&&(!W||((k=>k&&k>=W.s&&k<=W.e)(koOf(r))))).sort((x,y)=>y.z-x.z).slice(0,10),star=new Set(top);
   drawSwings(B);
   drawParlay(top);
+  drawSure(B);
   $('pk10').innerHTML=top.length?top.map((r,i)=>{const x=explain(r);return `<div class="p10"><span class="rk">${i+1}</span><div><div class="t"><span class="conf ${x.conf[0]}">${x.conf[1]}</span>${esc(x.bet)}</div><div class="ctx">${esc(isProp(r)?r.game:r.game.split(' @ ').map(nm).join(' at '))}${(k=>k?` \u00b7 <b style="color:var(--ink)">${esc(new Date(k).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'}))}</b>`:'')(koOf(r))} \u00b7 ${esc(r.market)}</div></div><div class="g">${(+r.gap).toFixed(1)}<small>gap</small></div>${x.plain?`<div class="plain">${esc(x.plain)}</div>`:''}<dl><dt>Our number</dt><dd>${esc(x.num)}</dd><dt>Why</dt><dd>${esc(x.reason)}</dd><dt>Watch out</dt><dd class="warn">${esc(x.warn)}</dd></dl></div>`}).join(''):(PK.size?'<p class="empty">No lines of the types you picked for these games.</p>':'<p class="empty">Pick at least one bet type above.</p>');
   $('frChips').innerHTML=['All','Spread','Total','Props'].map(c=>`<button data-fc="${c}" aria-pressed="${c===f}">${c==='Spread'?'Spreads':c==='Total'?'Totals':c}</button>`).join('');
   const keep=r=>f==='All'||(f==='Props'?isProp(r):r.market===f);
