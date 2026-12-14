@@ -1,8 +1,8 @@
 {
 "season": 2026,
 "week": 14,
-"source": "Spread and total: DraftKings via RG.org and CBS Sports, Mon Dec 14 morning (Jaguars −6, 37.5; several books −6.5); nflverse. Props: FanDuel (Lawrence), VSiN (Meyers), DraftKings (Warren).",
-"made": "Mon Dec 14, 8:58 AM ET",
+"source": "Spread and total: DraftKings, Circa and BookMaker via Bleacher Nation and VSiN, Mon Dec 14 midday (Jaguars −6, 37.5; FanDuel and Pinnacle −6.5); nflverse. Props: FanDuel (Lawrence), VSiN (Meyers), DraftKings (Warren).",
+"made": "Mon Dec 14, 11:51 AM ET",
 "rows": [
 {
 "market": "Total",
@@ -13,7 +13,7 @@
 "gap": 5.9,
 "z": 0.44,
 "prob": 66.9,
-"note": "Total fell from a 42.5 lookahead to 37.5: rain likely (about 85%), gusts near 23 mph and a chance of thunderstorms Monday night, plus Jacksonville's tackle injuries (Anton Harrison and Walker Little out for the season). The model ignores weather."
+"note": "Total fell from a 40.5 opener (42.5 lookahead) to 37.5 at every major book: rain likely (about 85%), gusts near 23 mph and a chance of thunderstorms at kickoff, plus Jacksonville's season-ending tackle injuries (Anton Harrison, Walker Little). The model ignores weather."
 },
 {
 "market": "Passing yards",
@@ -25,7 +25,7 @@
 "z": 0.28,
 "prob": 61.2,
 "games": 12,
-"note": "Rain and gusty wind are forecast; Lawrence threw three interceptions last week and top WR Parker Washington (shoulder) is out."
+"note": "Rain and gusty wind are forecast; Lawrence threw three interceptions last week, top WR Parker Washington (shoulder) is out and both starting tackles are on injured reserve."
 },
 {
 "market": "Receptions",
@@ -37,7 +37,7 @@
 "z": 0.17,
 "prob": 56.6,
 "games": 12,
-"note": "Rico Dowdle is questionable for Pittsburgh, which could add to Warren's workload."
+"note": "Rico Dowdle (illness) is questionable but has cleared the concussion protocol; if he sits, Warren's workload likely grows."
 },
 {
 "market": "Receiving yards",
@@ -62,11 +62,11 @@
 "gap": 1.6,
 "z": 0.12,
 "prob": 55.2,
-"note": "Mason Rudolph starts for Pittsburgh (2-0 since Aaron Rodgers left). DraftKings dipped to Jaguars −6 this morning; several books still hang −6.5."
+"note": "Mason Rudolph makes his first road start of the year for Pittsburgh. DraftKings, Circa and BookMaker sit at Jaguars −6; FanDuel and Pinnacle still −6.5. New signing J.K. Dobbins is expected to debut for Jacksonville with Bhayshul Tuten questionable."
 }
 ],
 "stories": {
-"PIT @ JAX": "Monday night: two 8-4 AFC teams with seeding on the line. A Pittsburgh win would retake the AFC North lead from Cincinnati (9-4); Jacksonville leads the AFC South comfortably over Houston (5-8). Mason Rudolph starts for the Steelers, who are 1-4 on the road, while the Jaguars are without WR Parker Washington and both starting tackles. Jacksonville has scored 34+ points in eight straight home regular-season games, an NFL record, but rain and possible thunderstorms are forecast."
+"PIT @ JAX": "Monday night: two 8-4 AFC teams with seeding on the line. A Pittsburgh win would retake the AFC North lead from Cincinnati (9-4); Jacksonville leads the AFC South comfortably over Houston (5-8). Mason Rudolph (2-0 as the starter) makes his first road start for the Steelers, who are 1-4 away from home, while the Jaguars are without WR Parker Washington and both starting tackles, and newly signed RB J.K. Dobbins is expected to debut. Jacksonville has scored 34+ points in eight straight home regular-season games, an NFL record, but rain and possible thunderstorms are forecast."
 },
 "moves": {
 "PIT @ JAX": {
@@ -75,7 +75,7 @@
 "to": 40.5,
 "tn": 37.5,
 "early": -3,
-"read": "The biggest swing came before the opener: the lookahead was Jaguars −3 before Pittsburgh lost Aaron Rodgers, and it reopened at −6.5 with Mason Rudolph. It has since slipped half a point to −6 at DraftKings (other books still −6.5), a small move toward the Steelers that stays under the key number 7 and edges away from our projection (Jaguars by 7.6). The total has dropped 3 to 37.5 for Jacksonville's line injuries and the rainy, windy forecast, away from our projection (43.4)."
+"read": "The big swing came before the opener: the lookahead was Jaguars −3 before Pittsburgh lost Aaron Rodgers, and it reopened at −6.5 with Mason Rudolph. Since then it has slipped to −6 at DraftKings, Circa and BookMaker even though about 80% of DraftKings spread money is on Jacksonville, a move against the public that usually points to sharper money on the Steelers; it stays under the key number 7 and edges away from our projection (Jaguars by 7.6). The total has dropped 3 to 37.5 on the rainy, windy forecast and Jacksonville's line injuries, away from our projection (43.4)."
 }
 }
 }
