@@ -1,8 +1,8 @@
 {
 "season": 2026,
 "week": 14,
-"source": "Spread and total: DraftKings via VSiN betting splits and SportsBettingDime, Mon Dec 14 afternoon (Jaguars −6, 37.5); nflverse. Props: FanDuel (Lawrence), VSiN (Meyers), DraftKings (Warren), midday.",
-"made": "Mon Dec 14, 2:52 PM ET",
+"source": "Spread and total: TheSpread consensus, Mon Dec 14 6:33 PM ET (Jaguars −5.5, 37.5; DraftKings had −6 most of the day); nflverse. Props: FanDuel (Lawrence), VSiN (Meyers), DraftKings (Warren), midday.",
+"made": "Mon Dec 14, 6:51 PM ET",
 "rows": [
 {
 "market": "Total",
@@ -13,7 +13,7 @@
 "gap": 5.9,
 "z": 0.44,
 "prob": 66.9,
-"note": "Still 37.5 everywhere after falling from a 40.5 opener (42.5 lookahead). Latest forecasts: a flood watch through Tuesday morning, 1–2 inches of rain during the day and steady rain (60–100%) at kickoff with possible thunderstorms; wind has eased to about 6–10 mph. Jacksonville is also without both starting tackles. The model ignores weather."
+"note": "Still 37.5 after falling from a 40.5 opener (42.5 lookahead). Rain is expected at kickoff (about 66°F, wind around 7 mph) under a flood watch, and Jacksonville is without both starting tackles. The model ignores weather."
 },
 {
 "market": "Passing yards",
@@ -25,7 +25,7 @@
 "z": 0.28,
 "prob": 61.2,
 "games": 12,
-"note": "Steady rain is forecast at kickoff (wind lighter than earlier forecasts); Lawrence threw three interceptions last week, top WR Parker Washington (shoulder) is out and both starting tackles are on injured reserve."
+"note": "Rain is forecast at kickoff with light wind; Lawrence threw three interceptions last week, top WR Parker Washington (shoulder) is out and both starting tackles are on injured reserve."
 },
 {
 "market": "Receptions",
@@ -37,7 +37,20 @@
 "z": 0.17,
 "prob": 56.6,
 "games": 12,
-"note": "Rico Dowdle (illness) is still questionable after missing Saturday's practice; if he sits, Warren's workload likely grows. Inactives post about 6:45 p.m. ET."
+"note": "Rico Dowdle (illness; cleared concussion protocol) was still listed questionable in the latest reports found; official inactives were not yet in searchable reports at 6:55 p.m. ET. If Dowdle sits, Warren's workload likely grows."
+},
+{
+"market": "Spread",
+"game": "PIT @ JAX",
+"qbs": "Mason Rudolph vs Trevor Lawrence",
+"qb_adj": -0.2,
+"pick": "JAX -5.5",
+"line": -5.5,
+"proj": "JAX by 7.6",
+"gap": 2.1,
+"z": 0.16,
+"prob": 56.7,
+"note": "Consensus has ticked from Jaguars −6 to −5.5 (TheSpread, 6:33 p.m. ET) even though 58% of spread bets and 85% of moneyline bets are on Jacksonville. Mason Rudolph makes his first road start of the year; J.K. Dobbins is expected to debut and Bhayshul Tuten is questionable for Jacksonville."
 },
 {
 "market": "Receiving yards",
@@ -49,33 +62,20 @@
 "z": 0.16,
 "prob": 56.5,
 "games": 12,
-"note": "Parker Washington is out, which leaves more targets for Meyers; steady rain is forecast."
-},
-{
-"market": "Spread",
-"game": "PIT @ JAX",
-"qbs": "Mason Rudolph vs Trevor Lawrence",
-"qb_adj": -0.2,
-"pick": "JAX -6",
-"line": -6.0,
-"proj": "JAX by 7.6",
-"gap": 1.6,
-"z": 0.12,
-"prob": 55.2,
-"note": "Mason Rudolph makes his first road start of the year for Pittsburgh. DraftKings holds Jaguars −6 with about 75% of spread money and 62% of bets on Jacksonville. J.K. Dobbins is expected to debut for Jacksonville; Bhayshul Tuten is questionable."
+"note": "Parker Washington is out, which leaves more targets for Meyers; rain is forecast."
 }
 ],
 "stories": {
-"PIT @ JAX": "Monday night: two 8-4 AFC teams with seeding on the line. A Pittsburgh win would retake the AFC North lead from Cincinnati (9-4); Jacksonville leads the AFC South comfortably over Houston (5-8). Mason Rudolph (2-0 as the starter) makes his first road start for the Steelers, who are 1-4 away from home, while the Jaguars are without WR Parker Washington and both starting tackles, newly signed RB J.K. Dobbins is expected to debut, and Pittsburgh RB Rico Dowdle (illness) is questionable. Jacksonville has scored 34+ points in eight straight home regular-season games, an NFL record, but a flood watch is in effect and steady rain, possibly with thunderstorms, is expected at kickoff."
+"PIT @ JAX": "Monday night: two 8-4 AFC teams with seeding on the line. A Pittsburgh win would retake the AFC North lead from Cincinnati (9-4); Jacksonville leads the AFC South comfortably over Houston (5-8). Mason Rudolph (2-0 as the starter) makes his first road start for the Steelers, who are 1-4 away from home and are without LB Jack Sawyer and CBs Brandin Echols and Donte Kent, with RB Rico Dowdle (illness) questionable; the Jaguars are without WR Parker Washington and both starting tackles, and newly signed RB J.K. Dobbins is expected to debut. Jacksonville has scored 34+ points in eight straight home regular-season games, an NFL record, but rain is expected at kickoff under a flood watch."
 },
 "moves": {
 "PIT @ JAX": {
 "so": -6.5,
-"sn": -6,
+"sn": -5.5,
 "to": 40.5,
 "tn": 37.5,
 "early": -3,
-"read": "The big swing came before the opener: the lookahead was Jaguars −3 before Pittsburgh lost Aaron Rodgers, and it reopened at −6.5 with Mason Rudolph. It has held at −6 at DraftKings through the afternoon even though about 75% of spread money there is on Jacksonville, a move against the public that usually points to sharper money on the Steelers; it stays under the key number 7 and edges away from our projection (Jaguars by 7.6). The total sits 3 points below the opener at 37.5 on the heavy-rain forecast and Jacksonville's line injuries, away from our projection (43.4); wind has eased since earlier forecasts, so a little support for the over late would not be surprising."
+"read": "The big swing came before the opener: the lookahead was Jaguars −3 before Pittsburgh lost Aaron Rodgers, and it reopened at −6.5 with Mason Rudolph. Late Monday the consensus slipped from −6 to −5.5 even though most spread bets (58%) and nearly all moneyline bets are on Jacksonville, a move against the public that usually points to sharper money on the Steelers; it stays below the key number 7 and moves away from our projection (Jaguars by 7.6). The total has held at 37.5, 3 points under the opener, on the rain forecast and Jacksonville's line injuries, away from our projection (43.4)."
 }
 }
 }
