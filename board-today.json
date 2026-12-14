@@ -1,8 +1,8 @@
 {
 "season": 2026,
 "week": 14,
-"source": "Spreads and totals: SNF/MNF rechecked Dec 13, 6:55 p.m. ET (SportsBettingDime/Novig closing, BetMGM via Yahoo, CBS Sports, Covers, nflverse); late-afternoon games (in progress at snapshot) keep their kickoff lines from DraftKings, FanDuel, Caesars and Pinnacle. Props: earlier Dec 12–13 quotes (Action Network, CBS Sports, FantraxHQ, WagerTalk, Sportsbook Review) plus Predictem (Love, Golden, Allen). Inactives: Packers.com (SNF).",
-"made": "Sun Dec 13, 6:58 PM ET",
+"source": "Spread and total: DraftKings via RG.org and CBS Sports, Mon Dec 14 morning (Jaguars −6, 37.5; several books −6.5); nflverse. Props: FanDuel (Lawrence), VSiN (Meyers), DraftKings (Warren).",
+"made": "Mon Dec 14, 8:58 AM ET",
 "rows": [
 {
 "market": "Total",
@@ -13,260 +13,69 @@
 "gap": 5.9,
 "z": 0.44,
 "prob": 66.9,
-"note": "Total has fallen from a 42.5 lookahead to 37.5 with rain, gusts near 23 mph and possible thunderstorms forecast for Monday night, which the model ignores"
+"note": "Total fell from a 42.5 lookahead to 37.5: rain likely (about 85%), gusts near 23 mph and a chance of thunderstorms Monday night, plus Jacksonville's tackle injuries (Anton Harrison and Walker Little out for the season). The model ignores weather."
 },
 {
 "market": "Passing yards",
-"game": "J.J. McCarthy (NYG)",
-"pick": "Under 211.5",
-"line": 211.5,
-"proj": "180.7",
-"gap": 30.8,
-"z": 0.42,
-"prob": 66.1,
-"games": 8,
-"note": "Game in progress at snapshot; drizzle was forecast in Seattle"
-},
-{
-"market": "Receptions",
-"game": "Christian McCaffrey (SF)",
-"pick": "Over 3.5",
-"line": 3.5,
-"proj": "4.2",
-"gap": 0.7,
+"game": "Trevor Lawrence (JAX)",
+"pick": "Over 229.5",
+"line": 229.5,
+"proj": "254.9",
+"gap": 25.4,
 "z": 0.28,
-"prob": 61.0,
+"prob": 61.2,
 "games": 12,
-"note": "Game in progress at snapshot; no injury news on McCaffrey"
-},
-{
-"market": "Total",
-"game": "NYG @ SEA",
-"pick": "Over 40",
-"line": 40.0,
-"proj": "43.4 points",
-"gap": 3.4,
-"z": 0.25,
-"prob": 59.8,
-"note": "Game in progress at snapshot; drizzle and rain were forecast in Seattle"
-},
-{
-"market": "Total",
-"game": "BUF @ GB",
-"pick": "Under 51.5",
-"line": 51.5,
-"proj": "48.1 points",
-"gap": 3.4,
-"z": 0.25,
-"prob": 59.8,
-"note": "Total rose from 50 to about 51.5 today despite cold (about 30°F) but calm, dry weather; Packers G Aaron Banks is inactive"
-},
-{
-"market": "Receiving yards",
-"game": "Brock Bowers (LV)",
-"pick": "Over 63.5",
-"line": 63.5,
-"proj": "74.8",
-"gap": 11.3,
-"z": 0.22,
-"prob": 58.9,
-"games": 8,
-"note": "Bowers returned from his ankle injury and was active; game in progress at snapshot"
-},
-{
-"market": "Receiving yards",
-"game": "Christian McCaffrey (SF)",
-"pick": "Over 34.5",
-"line": 34.5,
-"proj": "42.0",
-"gap": 7.5,
-"z": 0.22,
-"prob": 58.7,
-"games": 12,
-"note": "No news found"
-},
-{
-"market": "Spread",
-"game": "LAC @ LV",
-"qbs": "Justin Herbert vs Fernando Mendoza",
-"qb_adj": -1.9,
-"pick": "LAC +3",
-"line": 3.0,
-"proj": "LV by 0.3",
-"gap": 2.7,
-"z": 0.2,
-"prob": 57.2,
-"note": "Game in progress at snapshot; line bounced between −2.5 and −3.5 on Chargers money before kickoff"
-},
-{
-"market": "Rushing yards",
-"game": "Josh Allen (BUF)",
-"pick": "Over 31.5",
-"line": 31.5,
-"proj": "37.9",
-"gap": 6.4,
-"z": 0.19,
-"prob": 57.7,
-"games": 12,
-"note": "Bills edge Greg Rousseau is the only Buffalo inactive; calm wind at Lambeau"
-},
-{
-"market": "Total",
-"game": "LA @ SF",
-"pick": "Over 46.5",
-"line": 46.5,
-"proj": "48.7 points",
-"gap": 2.2,
-"z": 0.16,
-"prob": 56.5,
-"note": "Game in progress at snapshot; Myles Garrett was expected to play for the Rams"
-},
-{
-"market": "Passing yards",
-"game": "Jordan Love (GB)",
-"pick": "Over 263.5",
-"line": 263.5,
-"proj": "278.8",
-"gap": 15.3,
-"z": 0.16,
-"prob": 56.5,
-"games": 12
-},
-{
-"market": "Passing yards",
-"game": "Justin Herbert (LAC)",
-"pick": "Under 202.5",
-"line": 202.5,
-"proj": "191.3",
-"gap": 11.2,
-"z": 0.15,
-"prob": 55.8,
-"games": 11
-},
-{
-"market": "Spread",
-"game": "NYG @ SEA",
-"qbs": "J.J. McCarthy vs Sam Darnold",
-"qb_adj": 1.5,
-"pick": "SEA -9.5",
-"line": -9.5,
-"proj": "SEA by 11.4",
-"gap": 1.9,
-"z": 0.14,
-"prob": 54.9
-},
-{
-"market": "Spread",
-"game": "LA @ SF",
-"qbs": "Matthew Stafford vs Brock Purdy",
-"qb_adj": 1.5,
-"pick": "LA +5.5",
-"line": 5.5,
-"proj": "SF by 3.8",
-"gap": 1.7,
-"z": 0.13,
-"prob": 54.7
-},
-{
-"market": "Total",
-"game": "LAC @ LV",
-"pick": "Over 43.5",
-"line": 43.5,
-"proj": "45.1 points",
-"gap": 1.6,
-"z": 0.12,
-"prob": 54.6
+"note": "Rain and gusty wind are forecast; Lawrence threw three interceptions last week and top WR Parker Washington (shoulder) is out."
 },
 {
 "market": "Receptions",
-"game": "Matthew Golden (GB)",
-"pick": "Under 5.5",
-"line": 5.5,
-"proj": "5.2",
+"game": "Jaylen Warren (PIT)",
+"pick": "Over 2.5",
+"line": 2.5,
+"proj": "2.8",
 "gap": 0.3,
-"z": 0.11,
-"prob": 54.5,
-"games": 12
+"z": 0.17,
+"prob": 56.6,
+"games": 12,
+"note": "Rico Dowdle is questionable for Pittsburgh, which could add to Warren's workload."
+},
+{
+"market": "Receiving yards",
+"game": "Jakobi Meyers (JAX)",
+"pick": "Over 52.5",
+"line": 52.5,
+"proj": "59.5",
+"gap": 7.0,
+"z": 0.16,
+"prob": 56.5,
+"games": 12,
+"note": "Parker Washington is out, which leaves more targets for Meyers; rain is forecast."
 },
 {
 "market": "Spread",
 "game": "PIT @ JAX",
 "qbs": "Mason Rudolph vs Trevor Lawrence",
 "qb_adj": -0.2,
-"pick": "JAX -6.5",
-"line": -6.5,
+"pick": "JAX -6",
+"line": -6.0,
 "proj": "JAX by 7.6",
-"gap": 1.1,
-"z": 0.08,
-"prob": 53.4
-},
-{
-"market": "Rushing yards",
-"game": "Omarion Hampton (LAC)",
-"pick": "Over 70.5",
-"line": 70.5,
-"proj": "73.4",
-"gap": 2.9,
-"z": 0.06,
-"prob": 52.4,
-"games": 12
-},
-{
-"market": "Spread",
-"game": "BUF @ GB",
-"qbs": "Josh Allen vs Jordan Love",
-"qb_adj": 0.1,
-"pick": "BUF -2.5",
-"line": -2.5,
-"proj": "BUF by 2.0",
-"gap": 0.5,
-"z": 0.03,
-"prob": 50.9
+"gap": 1.6,
+"z": 0.12,
+"prob": 55.2,
+"note": "Mason Rudolph starts for Pittsburgh (2-0 since Aaron Rodgers left). DraftKings dipped to Jaguars −6 this morning; several books still hang −6.5."
 }
 ],
 "stories": {
-"LAC @ LV": "The 1-11 Chargers are eliminated and just fired offensive coordinator Mike McDaniel. Rookie Fernando Mendoza leads the 5-7 Raiders, who are coming off a bye but sit two games out of the last AFC spot. Tight end Brock Bowers is questionable. Indoors. In progress at this snapshot.",
-"NYG @ SEA": "A real NFC playoff game: the 7-4-1 Giants (NFC East leaders, No. 3 seed) visit 7-5 Seattle, which sits eighth, just outside the field. J.J. McCarthy vs. Sam Darnold. Seattle is on a short week after Monday night, and rain is forecast. Seattle guard Quenton Nelson is expected to play; the Giants get Cam Skattebo and Tyrone Tracy Jr. back at running back. In progress at this snapshot.",
-"LA @ SF": "A 49ers win clinches the NFC West, and San Francisco (11-1) is chasing the NFC's No. 1 seed. The 7-5 Rams sit ninth, just outside the field, so they need this one too. Myles Garrett (hamstring) is expected to play for LA, and 49ers receivers Mike Evans and Deebo Samuel are expected to play despite questionable tags. Vederian Lowe starts at right tackle for the injured Colton McKivitz. In progress at this snapshot.",
-"BUF @ GB": "The 10-2 Bills, the AFC's No. 1 seed, clinch a playoff berth with a win plus losses by Cincinnati and Cleveland; both of those teams won Sunday afternoon (the Bengals beat Kansas City, the Browns beat Atlanta), so a playoff berth cannot be clinched tonight. Green Bay (7-5) holds the NFC's last spot. Josh Jacobs is active for the Packers despite finger and ankle injuries, while guard Aaron Banks is inactive; Buffalo is without edge rusher Greg Rousseau. Cold (about 30°F) but dry and calm at kickoff.",
-"PIT @ JAX": "Monday night: two 8-4 AFC teams with seeding on the line. Mason Rudolph starts for Pittsburgh, which is 1-4 on the road. Jacksonville has scored 34+ points in eight straight home regular-season games, an NFL record. Thunderstorms are possible."
+"PIT @ JAX": "Monday night: two 8-4 AFC teams with seeding on the line. A Pittsburgh win would retake the AFC North lead from Cincinnati (9-4); Jacksonville leads the AFC South comfortably over Houston (5-8). Mason Rudolph starts for the Steelers, who are 1-4 on the road, while the Jaguars are without WR Parker Washington and both starting tackles. Jacksonville has scored 34+ points in eight straight home regular-season games, an NFL record, but rain and possible thunderstorms are forecast."
 },
 "moves": {
-"LAC @ LV": {
-"so": -4,
-"sn": -3,
-"to": 43.5,
-"tn": 43.5,
-"read": "Las Vegas fell from −4 to −3 even though roughly 85% of bets were on the Raiders, and some books have dipped to −2.5. A line moving against lopsided betting is the classic sign of sharp money, here on the Chargers."
-},
-"NYG @ SEA": {
-"so": -7,
-"sn": -9.5,
-"to": 41,
-"tn": 40,
-"read": "Seattle jumped from −7.5 to −9.5 this morning with bets split close to evenly, which usually points to bigger bettors behind it. It moved toward our projection (Seattle by 11.4), so most of the value on Seattle is gone. It is now past the key number 7."
-},
-"LA @ SF": {
-"so": -4,
-"sn": -5.5,
-"to": 47.5,
-"tn": 46.5,
-"read": "Heavy 49ers money moved this from −4 to −5.5 as San Francisco plays to clinch the division. Myles Garrett is expected to play, so the line held at −5.5 into kickoff."
-},
-"BUF @ GB": {
-"so": 2.5,
-"sn": 2.5,
-"to": 49.5,
-"tn": 51.5,
-"read": "The spread is still Bills −2.5, just under the key number 3, with bets split close to evenly. The total has climbed from 49.5 to about 51.5 even with cold weather, which usually means money on the over; our projection (48.1) sits below it, so the total has moved away from us."
-},
 "PIT @ JAX": {
 "so": -6.5,
-"sn": -6.5,
+"sn": -6,
 "to": 40.5,
 "tn": 37.5,
-"read": "The biggest swing of the week came before this line even opened: the lookahead was Jaguars −3 before Pittsburgh lost Aaron Rodgers, and it reopened at −6.5 with Mason Rudolph, just under the key number 7. The total has dropped 3 (to 37.5) for Jacksonville's offensive-line injuries and a rainy, windy Monday forecast; our projection (43.4) is well above it, so that drop moved away from us.",
-"early": -3
+"early": -3,
+"read": "The biggest swing came before the opener: the lookahead was Jaguars −3 before Pittsburgh lost Aaron Rodgers, and it reopened at −6.5 with Mason Rudolph. It has since slipped half a point to −6 at DraftKings (other books still −6.5), a small move toward the Steelers that stays under the key number 7 and edges away from our projection (Jaguars by 7.6). The total has dropped 3 to 37.5 for Jacksonville's line injuries and the rainy, windy forecast, away from our projection (43.4)."
 }
 }
 }
