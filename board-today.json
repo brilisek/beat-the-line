@@ -1,8 +1,8 @@
 {
 "season": 2026,
 "week": 15,
-"source": "Spreads and totals: nflverse games.csv lines pulled Tue Dec 15 ~9 AM ET, cross-checked with bet365 (Fox Sports, Dec 14 1:25 PM ET) and DraftKings (ESPN, Dec 14); JAX-HOU uses the bet365/Covers number (Jaguars -2.5, 47.5). No player-prop lines posted yet. Weather: NFLWeather.com early forecasts.",
-"made": "Tue Dec 15, 8:58 AM ET",
+"source": "Spreads and totals: nflverse games.csv lines pulled Tue Dec 15 ~11:50 AM ET, cross-checked with VegasInsider (Dec 15), bet365 (Fox Sports, Dec 14) and Covers (Dec 14); JAX-HOU uses the bet365/Covers number (Jaguars -2.5, 47.5). No player-prop lines posted yet. Weather: NFLWeather.com early forecasts.",
+"made": "Tue Dec 15, 11:58 AM ET",
 "rows": [
 {
 "market": "Total",
@@ -77,17 +77,15 @@
 "note": "Jets moved from −3 to −3.5, off the key number. Arizona's starting QB is undecided (Slovis or Beck), and the engine assumes Slovis."
 },
 {
-"market": "Spread",
+"market": "Total",
 "game": "SF @ LAC",
-"qbs": "Brock Purdy vs Justin Herbert",
-"qb_adj": -1.2,
-"pick": "LAC +11.5",
-"line": 11.5,
-"proj": "SF by 7.6",
-"gap": 3.9,
-"z": 0.29,
-"prob": 62.4,
-"note": "Opened 49ers −12.5 and has come down to −11.5 at most books (Covers showed −13.5 early Monday). San Francisco has clinched the NFC West but is chasing the No. 1 seed; no new injury news found."
+"pick": "Under 50.5",
+"line": 50.5,
+"proj": "46.5 points",
+"gap": 4.0,
+"z": 0.3,
+"prob": 61.7,
+"note": "Total is up 3 from the 47.5 opener to 50.5 this morning, away from our projection. Indoor game; no new injury news found for either team."
 },
 {
 "market": "Total",
@@ -98,18 +96,20 @@
 "gap": 3.3,
 "z": 0.24,
 "prob": 59.7,
-"note": "Steady at 47.5. Jacksonville plays on six days' rest after Monday night; WR Parker Washington (shoulder) is expected back. Houston's roof is usually closed."
+"note": "Steady at 47.5 at bet365/Covers (one feed shows a lower number we couldn't confirm). Jacksonville plays on six days' rest after Monday night; WR Parker Washington (shoulder) is expected back. Houston's roof is usually closed."
 },
 {
-"market": "Total",
+"market": "Spread",
 "game": "SF @ LAC",
-"pick": "Under 49.5",
-"line": 49.5,
-"proj": "46.5 points",
-"gap": 3.0,
+"qbs": "Brock Purdy vs Justin Herbert",
+"qb_adj": -1.2,
+"pick": "LAC +10.5",
+"line": 10.5,
+"proj": "SF by 7.6",
+"gap": 2.9,
 "z": 0.22,
-"prob": 58.8,
-"note": "Total has risen 2 points from the opener to 49.5, away from our projection. Indoor game; no injury news found."
+"prob": 59.9,
+"note": "49ers drifted from −12.5 (−13.5 early Monday) to −10.5 this morning, toward our projection. San Francisco has clinched the NFC West but is chasing the No. 1 seed; no new injury news found."
 },
 {
 "market": "Total",
@@ -195,6 +195,16 @@
 "prob": 57.1
 },
 {
+"market": "Total",
+"game": "DEN @ LV",
+"pick": "Over 44.5",
+"line": 44.5,
+"proj": "46.7 points",
+"gap": 2.2,
+"z": 0.16,
+"prob": 56.6
+},
+{
 "market": "Spread",
 "game": "NE @ KC",
 "qbs": "Tommy DeVito vs Patrick Mahomes",
@@ -205,16 +215,6 @@
 "gap": 1.8,
 "z": 0.14,
 "prob": 56.8
-},
-{
-"market": "Total",
-"game": "IND @ TEN",
-"pick": "Over 47.5",
-"line": 47.5,
-"proj": "49.3 points",
-"gap": 1.8,
-"z": 0.13,
-"prob": 55.3
 },
 {
 "market": "Spread",
@@ -241,6 +241,16 @@
 "prob": 54.5
 },
 {
+"market": "Total",
+"game": "MIA @ GB",
+"pick": "Over 42.5",
+"line": 42.5,
+"proj": "44.2 points",
+"gap": 1.7,
+"z": 0.12,
+"prob": 54.9
+},
+{
 "market": "Spread",
 "game": "JAX @ HOU",
 "qbs": "Trevor Lawrence vs C.J. Stroud",
@@ -253,14 +263,16 @@
 "prob": 52.7
 },
 {
-"market": "Total",
-"game": "DEN @ LV",
-"pick": "Over 45.5",
-"line": 45.5,
-"proj": "46.7 points",
-"gap": 1.2,
-"z": 0.09,
-"prob": 53.6
+"market": "Spread",
+"game": "CLE @ NYG",
+"qbs": "Shedeur Sanders vs J.J. McCarthy",
+"qb_adj": -1.2,
+"pick": "CLE +3",
+"line": 3.0,
+"proj": "NYG by 1.5",
+"gap": 1.5,
+"z": 0.11,
+"prob": 53.3
 },
 {
 "market": "Total",
@@ -286,18 +298,6 @@
 },
 {
 "market": "Spread",
-"game": "CLE @ NYG",
-"qbs": "Shedeur Sanders vs J.J. McCarthy",
-"qb_adj": -1.2,
-"pick": "CLE +2.5",
-"line": 2.5,
-"proj": "NYG by 1.5",
-"gap": 1.0,
-"z": 0.07,
-"prob": 50.6
-},
-{
-"market": "Spread",
 "game": "DEN @ LV",
 "qbs": "Bo Nix vs Fernando Mendoza",
 "qb_adj": -1.7,
@@ -310,13 +310,13 @@
 },
 {
 "market": "Total",
-"game": "MIA @ GB",
-"pick": "Over 43.5",
-"line": 43.5,
-"proj": "44.2 points",
-"gap": 0.7,
-"z": 0.05,
-"prob": 52.0
+"game": "IND @ TEN",
+"pick": "Over 48.5",
+"line": 48.5,
+"proj": "49.3 points",
+"gap": 0.8,
+"z": 0.06,
+"prob": 52.4
 },
 {
 "market": "Spread",
@@ -388,11 +388,11 @@
 "moves": {
 "SF @ LAC": {
 "so": 12.5,
-"sn": 11.5,
+"sn": 10.5,
 "to": 47.5,
-"tn": 49.5,
+"tn": 50.5,
 "early": 13.5,
-"read": "Opened 49ers −12.5 and has drifted to −11.5 at most books after an early move up to −13.5, so the money since has come on the Chargers; it moved toward our projection (SF by 7.6). The total is up 2 to 49.5, away from our projection (46.5). No injury news explains either move."
+"read": "Opened 49ers −12.5, touched −13.5 early Monday, and has now slid to −10.5, so the money since Monday has come on the Chargers; that's toward our projection (SF by 7.6). The total is up 3 to 50.5, away from our projection (46.5). No injury news explains either move."
 },
 "SEA @ PHI": {
 "so": 8.5,
@@ -422,9 +422,9 @@
 "so": -14.0,
 "sn": -13.5,
 "to": 43.5,
-"tn": 43.5,
+"tn": 42.5,
 "early": -14.5,
-"read": "Small move from Packers −14 to −13.5, likely tied to Tucker Kraft's season-ending MCL tear; toward our projection (GB by 13.2). Total unchanged."
+"read": "Small move from Packers −14 to −13.5, likely tied to Tucker Kraft's season-ending MCL tear; toward our projection (GB by 13.2). The total slipped a point to 42.5 this morning with a breezy, cold early forecast in Green Bay."
 },
 "JAX @ HOU": {
 "so": 1.5,
@@ -436,11 +436,11 @@
 },
 "CLE @ NYG": {
 "so": -3.0,
-"sn": -2.5,
+"sn": -3.0,
 "to": 37.5,
 "tn": 39.5,
 "early": -3.0,
-"read": "Giants slipped off the key number 3 to −2.5, likely on Browns money after Cleveland beat Atlanta; toward our projection (NYG by 1.5). The total rose 2 to 39.5, toward our projection (41.8), though both Browns RB Judkins and WR Boston are in the concussion protocol."
+"read": "Giants dipped to −2.5 on early Cleveland money, then went back to −3 this morning, landing on the key number 3; the return to 3 is away from our projection (NYG by 1.5). The total rose 2 to 39.5, toward our projection (41.8), though Browns RB Judkins and WR Boston are both in the concussion protocol."
 },
 "BAL @ PIT": {
 "so": -3.0,
@@ -462,9 +462,9 @@
 "so": -1.5,
 "sn": 1.5,
 "to": 46.5,
-"tn": 47.5,
+"tn": 48.5,
 "early": -2.5,
-"read": "The line flipped from Titans −1.5 to Colts −1.5, likely on the strength of Indianapolis' 27-0 shutout; it moved toward our projection (IND by 1.6). Total up a point."
+"read": "The line flipped from Titans −1.5 to Colts −1.5, likely on the strength of Indianapolis' 27-0 shutout; it moved toward our projection (IND by 1.6). The total is up 2 to 48.5, toward our projection (49.3)."
 },
 "ATL @ WAS": {
 "so": -5.5,
@@ -494,9 +494,9 @@
 "so": 4.5,
 "sn": 6.5,
 "to": 44.5,
-"tn": 45.5,
+"tn": 44.5,
 "early": 4.5,
-"read": "Broncos rose from −4.5 to −6 or −6.5, likely reflecting the Raiders' 41-18 loss to the Chargers; toward our projection (DEN by 7.4). Total up a point."
+"read": "Broncos rose from −4.5 to −6.5, likely reflecting the Raiders' 41-18 loss to the Chargers; toward our projection (DEN by 7.4). The total went up a point and is back to the 44.5 opener this morning."
 },
 "DET @ MIN": {
 "so": -2.5,
