@@ -1,8 +1,8 @@
 {
 "season": 2026,
 "week": 15,
-"source": "Spreads and totals: nflverse games.csv lines pulled Tue Dec 15 ~3:00 PM ET; Jaguars\u2013Texans moved to Texans \u22123.5, 42.5 after Trevor Lawrence entered the concussion protocol (DraftKings via SI). No player-prop lines posted yet. Weather: NFLWeather.com early forecasts.",
-"made": "Tue Dec 15, 2:57 PM ET",
+"source": "Spreads and totals: nflverse games.csv lines pulled Tue Dec 15 ~6:10 PM ET; Jaguars\u2013Texans moved to Texans \u22123.5, 42.5 after Trevor Lawrence entered the concussion protocol (DraftKings via SI). No player-prop lines posted yet. Weather: NFLWeather.com early forecasts.",
+"made": "Tue Dec 15, 6:11 PM ET",
 "rows": [
 {
 "market": "Total",
@@ -280,16 +280,6 @@
 },
 {
 "market": "Total",
-"game": "CLE @ NYG",
-"pick": "Over 40.5",
-"line": 40.5,
-"proj": "41.8 points",
-"gap": 1.3,
-"z": 0.1,
-"prob": 53.8
-},
-{
-"market": "Total",
 "game": "SEA @ PHI",
 "pick": "Over 39.5",
 "line": 39.5,
@@ -334,6 +324,18 @@
 },
 {
 "market": "Spread",
+"game": "DET @ MIN",
+"qbs": "Jared Goff vs Kirk Cousins",
+"qb_adj": 2.3,
+"pick": "DET +4.5",
+"line": 4.5,
+"proj": "MIN by 3.8",
+"gap": 0.7,
+"z": 0.05,
+"prob": 51.9
+},
+{
+"market": "Spread",
 "game": "ATL @ WAS",
 "qbs": "Andy Dalton vs Jayden Daniels",
 "qb_adj": 1.9,
@@ -346,18 +348,6 @@
 },
 {
 "market": "Spread",
-"game": "DET @ MIN",
-"qbs": "Jared Goff vs Kirk Cousins",
-"qb_adj": 2.3,
-"pick": "MIN -3.5",
-"line": -3.5,
-"proj": "MIN by 3.8",
-"gap": 0.3,
-"z": 0.03,
-"prob": 51.2
-},
-{
-"market": "Spread",
 "game": "MIA @ GB",
 "qbs": "Kyle McCord vs Jordan Love",
 "qb_adj": 3.8,
@@ -367,6 +357,16 @@
 "gap": 0.3,
 "z": 0.02,
 "prob": 51.1
+},
+{
+"market": "Total",
+"game": "CLE @ NYG",
+"pick": "Over 41.5",
+"line": 41.5,
+"proj": "41.8 points",
+"gap": 0.3,
+"z": 0.02,
+"prob": 50.9
 }
 ],
 "stories": {
@@ -384,7 +384,7 @@
 "NYJ @ ARI": "The Jets (4-9) lost 24-22 to Denver with Geno Smith. Arizona (4-9) is eliminated and coming off its bye; it hasn't named a starter between Kedon Slovis, who won his first start, and rookie Carson Beck (back spasms). RB Jeremiah Love is expected back.",
 "DAL @ LA": "Dallas (5-8) is coming off its bye and is a long shot. The Rams (7-6) lost 27-12 at San Francisco and sit eighth in the NFC, a game out of the last wild-card spot. Matthew Stafford is playing through a UCL sprain in his throwing elbow and is expected to start against Dak Prescott.",
 "DEN @ LV": "Denver (10-3) leads the AFC West and holds the AFC's No. 2 seed after a 24-22 win over the Jets. Las Vegas (5-8) was routed 41-18 by the Chargers and is all but eliminated; rookie Fernando Mendoza starts.",
-"DET @ MIN": "Sunday night, NFC North showdown between two 10-3 teams chasing Chicago (11-2). Detroit beat Tennessee 31-24 without RB Jahmyr Gibbs (ankle), whose practice participation this week will decide his status. Minnesota has won with Kirk Cousins, including a 10-9 win at New England. Jared Goff vs. Cousins indoors.",
+"DET @ MIN": "Sunday night, NFC North showdown between two 10-3 teams chasing Chicago (11-2). Dan Campbell expects RB Jahmyr Gibbs (ankle) to return, but Detroit's offensive line is thin: LT Penei Sewell is on injured reserve, RT Blake Miller is out for weeks and backup Devin Cochran is likely out for the season. S Chuck Clark faces a one-game suspension. Minnesota leads the NFL with 47 sacks and has 10 days of rest. Jared Goff vs. Kirk Cousins indoors.",
 "NE @ KC": "Monday night. Kansas City (9-4) lost 30-20 at Cincinnati and trails Denver in the AFC West; Patrick Mahomes pulled his left hamstring but says he'll be ready. New England (7-6) sits just outside the AFC field with Drake Maye out; Mike Vrabel said Tuesday that Tommy DeVito is sore (ribs) but expected to keep going, with rookie Behren Morton behind him. WR DeMario Douglas and rookie OT Caleb Lomu are hurt."
 },
 "moves": {
@@ -440,9 +440,9 @@
 "so": -3.0,
 "sn": -3.0,
 "to": 37.5,
-"tn": 40.5,
+"tn": 41.5,
 "early": -3.0,
-"read": "Giants dipped to \u22122.5 on early Cleveland money, then returned to \u22123, the key number; that's away from our projection (NYG by 1.5). The total has now risen 3 from the 37.5 opener to 40.5, toward our projection (41.8); no new injury news, though Browns RB Judkins and WR Boston are in the concussion protocol."
+"read": "Giants dipped to \u22122.5 on early Cleveland money, then returned to \u22123, the key number; that's away from our projection (NYG by 1.5). The total has now risen 4 from the 37.5 opener to 41.5, reaching our projection (41.8); no injury news explains it, though Browns RB Judkins and WR Boston are in the concussion protocol."
 },
 "BAL @ PIT": {
 "so": -3.0,
@@ -502,11 +502,11 @@
 },
 "DET @ MIN": {
 "so": -2.5,
-"sn": -3.5,
+"sn": -4.5,
 "to": 46.5,
 "tn": 45.5,
 "early": -2.5,
-"read": "Vikings went from \u22122.5 to \u22123.5, crossing the key number 3, with Jahmyr Gibbs' ankle in question for Detroit. That's toward our projection (MIN by 3.8). The total dipped a point, toward our projection (42.8)."
+"read": "Vikings went from \u22122.5 to \u22123.5 and now \u22124.5, past the key number 3 and away from our projection (MIN by 3.8). Detroit's offensive line is the likely reason: LT Penei Sewell is on injured reserve, RT Blake Miller is out for weeks and his replacement Devin Cochran is likely done for the season. Jahmyr Gibbs is expected to return, which hasn't stopped the move. The total dipped a point, toward our projection (42.8)."
 },
 "NE @ KC": {
 "so": -10.5,
