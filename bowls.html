@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d4d2b">
+<title>Beat the line: Bowl games</title>
+<meta name="claude:search" content="A college football bowl game board for every non-playoff bowl of the 2026-27 season: the betting line and total, a projection from 2026 SP+ ratings adjusted for quarterbacks and players who are out or opted out, cover and over chances you can recheck at any line, and each game's key absences. Also called a bowl betting preview or bowl picks model.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08120c);--ink:light-dark(#0c1810,#ecf3ee);--mute:light-dark(#4f6157,#9fb3a7);--field:#0d4d2b;--field2:light-dark(#e7f1ea,#10241a);--line:light-dark(#d5e2d9,#1f3a2b);--acc:#ff6a13;--acc2:light-dark(#c24a00,#ff8a45);--chalk:#f6fbf7}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+section{padding:30px 0;border-top:1px solid var(--line)}
+p.lede{color:var(--mute);margin:0 0 18px;max-width:70ch}
+input,button{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--field2);padding:0 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--field);color:var(--chalk);border-color:var(--field)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{background:var(--field);color:var(--chalk);padding:22px 0 26px;background-image:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),rgba(255,255,255,.09) calc(10% - 2px) 10%)}
+header nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin-bottom:12px}
+header nav a{color:var(--chalk);opacity:.9}
+header h1{font-size:clamp(38px,7vw,56px)}
+header p{margin:8px 0 0;max-width:66ch;opacity:.92}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
+.bar span{font-size:14px;color:var(--mute);margin-inline-end:4px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
+.mc{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.mh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 14px;background:var(--field2)}
+.mh .bw{font-size:13px;font-weight:600;color:var(--acc2);text-transform:uppercase;letter-spacing:.04em}
+.mh h3{font-size:clamp(22px,3.4vw,27px)}
+.mh .k{font-size:13px;color:var(--mute)}
+.mh .gap{text-align:end;font-size:12px;color:var(--mute)}
+.mh .gap b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:28px;color:var(--acc2);line-height:1}
+.num{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.num div{padding:9px 14px;border-inline-end:1px solid var(--line);border-bottom:1px solid var(--line)}.num div:nth-child(2n){border-inline-end:0}.num div:nth-child(n+3){border-bottom:0}
+.num small{display:block;font-size:12px;color:var(--mute)}
+.num b{font-family:"Barlow Condensed",sans-serif;font-size:21px;line-height:1.15}
+.cmp{width:100%;border-collapse:collapse;font-size:14px}
+.cmp th,.cmp td{padding:6px 14px;border-top:1px solid var(--line);text-align:end;font-variant-numeric:tabular-nums}
+.cmp th:first-child,.cmp td:first-child{text-align:start;color:var(--mute);font-weight:500}
+.cmp thead th{font-family:"Barlow Condensed",sans-serif;font-size:17px;color:var(--ink)}
+.cmp td.best{font-weight:700}
+.nw{margin:0;padding:8px 14px 10px 32px;font-size:14px;border-top:1px solid var(--line)}
+.nw li{margin:2px 0}.nw .out{color:var(--acc2)}
+.calc{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 14px;border-top:1px solid var(--line);font-size:14px;margin-top:auto}
+.calc input{width:5.5em;min-height:40px;border:1px solid var(--line);border-radius:8px;padding:6px 8px;text-align:center;background:var(--bg)}
+.calc b{font-family:"Barlow Condensed",sans-serif;font-size:20px}
+.fin{padding:9px 14px;border-top:1px solid var(--line);font-size:14px;font-weight:600}
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
+.how h3{font-size:22px;margin:0 0 4px}
+.how p{margin:0 0 14px;font-size:15px}
+footer{padding:20px 0 40px;font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav><a href="index.html">← NFL board</a><a href="cfp.html">College Football Playoff →</a></nav>
+    <h1>Bowl games</h1>
+    <p>Every non-playoff bowl of the 2026-27 season, from the Salute to Veterans Bowl on Dec. 15 to the Liberty Bowl on Jan. 2. Projections come from 2026 SP+ ratings, adjusted for quarterbacks and starters who are out, opted out or in the transfer portal.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>All bowls</h2>
+    <p class="lede">Gap is how far our projection sits from the betting line, in points. Bowl rosters change fast with opt-outs and coaching moves, so check the news list under each game. Change the line in any game to see the cover chance there.</p>
+    <div class="bar" role="group" aria-label="Sort games"><span>Sort by</span><button type="button" data-s="gap" aria-pressed="true">Biggest gap</button><button type="button" data-s="date" aria-pressed="false">Date</button></div>
+    <div class="grid" id="games"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="how">
+      <div>
+        <h3>Ratings</h3>
+        <p>Team strength is Bill Connelly's 2026 SP+ after championship weekend: points better or worse than an average FBS team, split into offense and defense. Bowls are on neutral fields except Florida Atlantic, which plays the Boca Raton Bowl in its own stadium (3 points), and North Texas, about 30 miles from Frisco (1.5 points).</p>
+        <h3>Who is actually playing</h3>
+        <p>Each team's rating is lowered for absences we could confirm: about 3 points for a starting quarterback who is out, opted out or transferring (2 if he was hurt late in the season), 1 for a quarterback whose status is open, and a few tenths for other starters, opt-outs and interim coaches. These are judgment calls, listed under each game with the exact number.</p>
+      </div>
+      <div>
+        <h3>From rating to cover chance</h3>
+        <p>Final margins are spread around the projection with a 15.5-point standard deviation; totals use 15 points. Projected totals add each offense to the opposing defense. Across this slate they run about 2 points above the market on average, likely because opt-outs and bowl layoffs tend to slow offenses, so lean on totals less.</p>
+        <h3>Read the gaps with care</h3>
+        <p>This model has not been backtested on bowl games, and it catches only the absences reported so far. Big gaps usually mean the market knows about opt-outs, motivation or depth-chart changes we don't. Treat them as questions to look into, not bets.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap" id="src"></div></footer>
+
+<script>
+{
+const D={
+"made": "Tue Dec 15, 2026, 1:30 p.m. ET",
+"P": {
+"SDM": 15.5,
+"SDT": 15.0
+},
+"games": [
+{
+"bowl": "Salute to Veterans Bowl",
+"ko": "2026-12-15T22:30:00Z",
+"v": "Cramton Bowl, Montgomery, AL",
+"tv": "ESPN",
+"a": "Kennesaw State",
+"h": "Tulsa",
+"sp": -6.5,
+"tot": 53.5,
+"src": "Consensus per VSiN (Dec 14); FanDuel showed Tulsa −4.5 to −7.5",
+"mg": 7.0,
+"tt": 56.4,
+"pcov": 51.3,
+"pover": 57.7,
+"final": null
+},
+{
+"bowl": "Frisco Football Classic",
+"ko": "2026-12-16T02:00:00Z",
+"v": "Ford Center at The Star, Frisco, TX",
+"tv": "ESPN",
+"a": "Buffalo",
+"h": "North Texas",
+"sp": -10.5,
+"tot": 58.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 7.3,
+"tt": 57.5,
+"pcov": 41.8,
+"pover": 47.5,
+"final": null
+},
+{
+"bowl": "San Juan Bowl",
+"ko": "2026-12-17T00:30:00Z",
+"v": "Hiram Bithorn Stadium, San Juan, PR",
+"tv": "CBS Sports Network",
+"a": "South Alabama",
+"h": "Fresno State",
+"sp": -6.5,
+"tot": 55.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 9.9,
+"tt": 65.4,
+"pcov": 58.7,
+"pover": 74.5,
+"final": null
+},
+{
+"bowl": "Boca Raton Bowl",
+"ko": "2026-12-18T16:00:00Z",
+"v": "Flagler Credit Union Stadium, Boca Raton, FL",
+"tv": "ESPN",
+"a": "UConn",
+"h": "Florida Atlantic",
+"sp": 6.5,
+"tot": 65.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 6.4,
+"tt": 72.1,
+"pcov": 79.7,
+"pover": 67.1,
+"final": null
+},
+{
+"bowl": "Gasparilla Bowl",
+"ko": "2026-12-18T19:30:00Z",
+"v": "Raymond James Stadium, Tampa, FL",
+"tv": "ESPN",
+"a": "Alabama",
+"h": "Cincinnati",
+"sp": 15.5,
+"tot": 55.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": -26.3,
+"tt": 64.4,
+"pcov": 24.3,
+"pover": 72.5,
+"final": null
+},
+{
+"bowl": "Myrtle Beach Bowl",
+"ko": "2026-12-21T16:00:00Z",
+"v": "Brooks Stadium, Conway, SC",
+"tv": "ESPN",
+"a": "Appalachian State",
+"h": "Middle Tennessee",
+"sp": 3.5,
+"tot": 52.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": -7.6,
+"tt": 53.4,
+"pcov": 39.6,
+"pover": 52.4,
+"final": null
+},
+{
+"bowl": "Famous Idaho Potato Bowl",
+"ko": "2026-12-21T19:30:00Z",
+"v": "Albertsons Stadium, Boise, ID",
+"tv": "ESPN",
+"a": "Western Michigan",
+"h": "Texas State",
+"sp": -7.5,
+"tot": 55.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 5.3,
+"tt": 64.2,
+"pcov": 44.4,
+"pover": 71.8,
+"final": null
+},
+{
+"bowl": "Puerto Rico Bowl",
+"ko": "2026-12-22T18:30:00Z",
+"v": "Juan Ramon Loubriel Stadium, Bayamon, PR",
+"tv": "ESPN",
+"a": "Miami (Ohio)",
+"h": "Delaware",
+"sp": 2.5,
+"tot": 54.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC; FanDuel lists Delaware vs. Miami (Ohio), Miami -2.5",
+"mg": -5.8,
+"tt": 60.4,
+"pcov": 41.6,
+"pover": 65.3,
+"final": null
+},
+{
+"bowl": "Cure Bowl",
+"ko": "2026-12-22T22:00:00Z",
+"v": "Acrisure Bounce House, Orlando, FL",
+"tv": "ESPN",
+"a": "Toledo",
+"h": "Georgia Southern",
+"sp": -7.5,
+"tot": 51.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 5.0,
+"tt": 48.4,
+"pcov": 43.6,
+"pover": 41.8,
+"final": null
+},
+{
+"bowl": "Independence Bowl",
+"ko": "2026-12-23T01:30:00Z",
+"v": "Independence Stadium, Shreveport, LA",
+"tv": "ESPN",
+"a": "Arizona State",
+"h": "Washington",
+"sp": -3.5,
+"tot": 50.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 10.7,
+"tt": 46.4,
+"pcov": 67.9,
+"pover": 39.4,
+"final": null
+},
+{
+"bowl": "New Orleans Bowl",
+"ko": "2026-12-23T19:00:00Z",
+"v": "Caesars Superdome, New Orleans, LA",
+"tv": "ESPN",
+"a": "Jacksonville State",
+"h": "Louisiana",
+"sp": -1.5,
+"tot": 53.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 0.4,
+"tt": 59.0,
+"pcov": 47.2,
+"pover": 64.4,
+"final": null
+},
+{
+"bowl": "Armed Forces Bowl",
+"ko": "2026-12-23T22:30:00Z",
+"v": "Amon G. Carter Stadium, Fort Worth, TX",
+"tv": "ESPN",
+"a": "UTSA",
+"h": "Air Force",
+"sp": -6.5,
+"tot": 53.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": -0.2,
+"tt": 60.9,
+"pcov": 33.3,
+"pover": 68.8,
+"final": null
+},
+{
+"bowl": "Poinsettia Bowl",
+"ko": "2026-12-24T00:30:00Z",
+"v": "Snapdragon Stadium, San Diego, CA",
+"tv": "The CW",
+"a": "Stanford",
+"h": "Oregon State",
+"sp": -1.5,
+"tot": 65.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 13.8,
+"tt": 67.5,
+"pcov": 78.6,
+"pover": 55.4,
+"final": null
+},
+{
+"bowl": "Frisco Bowl",
+"ko": "2026-12-24T02:00:00Z",
+"v": "Ford Center at The Star, Frisco, TX",
+"tv": "ESPN",
+"a": "Liberty",
+"h": "New Mexico",
+"sp": 2.5,
+"tot": 41.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC; FanDuel odds table showed total 42.5 vs details 41.5",
+"mg": -4.6,
+"tt": 42.7,
+"pcov": 44.6,
+"pover": 53.3,
+"final": null
+},
+{
+"bowl": "New Mexico Bowl",
+"ko": "2026-12-24T19:30:00Z",
+"v": "University Stadium, Albuquerque, NM",
+"tv": "ESPN",
+"a": "Wyoming",
+"h": "Tulane",
+"sp": 3.5,
+"tot": 44.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": -5.0,
+"tt": 42.3,
+"pcov": 46.1,
+"pover": 44.2,
+"final": null
+},
+{
+"bowl": "Hawai'i Bowl",
+"ko": "2026-12-25T00:00:00Z",
+"v": "Clarence T.C. Ching Athletics Complex, Honolulu, HI",
+"tv": "ESPN",
+"a": "San Diego State",
+"h": "UNLV",
+"sp": -3.5,
+"tot": 52.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 6.2,
+"tt": 51.1,
+"pcov": 56.9,
+"pover": 46.4,
+"final": null
+},
+{
+"bowl": "Pinstripe Bowl",
+"ko": "2026-12-26T17:00:00Z",
+"v": "Yankee Stadium, Bronx, NY",
+"tv": "ABC",
+"a": "Virginia",
+"h": "Northwestern",
+"sp": 1.5,
+"tot": 41.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 1.7,
+"tt": 49.2,
+"pcov": 58.2,
+"pover": 69.6,
+"final": null
+},
+{
+"bowl": "Fenway Bowl",
+"ko": "2026-12-26T19:00:00Z",
+"v": "Fenway Park, Boston, MA",
+"tv": "ESPN",
+"a": "James Madison",
+"h": "Pittsburgh",
+"sp": 3.5,
+"tot": 55.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": -12.5,
+"tt": 49.2,
+"pcov": 28.1,
+"pover": 33.7,
+"final": null
+},
+{
+"bowl": "Duke's Mayo Bowl",
+"ko": "2026-12-26T20:30:00Z",
+"v": "Bank of America Stadium, Charlotte, NC",
+"tv": "ABC",
+"a": "Illinois",
+"h": "North Carolina",
+"sp": -3.5,
+"tot": 49.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 3.3,
+"tt": 51.2,
+"pcov": 49.5,
+"pover": 54.6,
+"final": null
+},
+{
+"bowl": "68 Ventures Bowl",
+"ko": "2026-12-26T22:30:00Z",
+"v": "Hancock Whitney Stadium, Mobile, AL",
+"tv": "ESPN",
+"a": "Marshall",
+"h": "Central Michigan",
+"sp": 2.5,
+"tot": 50.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": -2.4,
+"tt": 48.3,
+"pcov": 50.3,
+"pover": 44.2,
+"final": null
+},
+{
+"bowl": "Cactus Bowl",
+"ko": "2026-12-27T00:30:00Z",
+"v": "Mountain America Stadium, Tempe, AZ",
+"tv": "ABC",
+"a": "Minnesota",
+"h": "UCF",
+"sp": -1.5,
+"tot": 42.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 6.5,
+"tt": 44.3,
+"pcov": 62.6,
+"pover": 54.8,
+"final": null
+},
+{
+"bowl": "Military Bowl",
+"ko": "2026-12-28T19:00:00Z",
+"v": "Navy-Marine Corps Memorial Stadium, Annapolis, MD",
+"tv": "ESPN",
+"a": "Army",
+"h": "Virginia Tech",
+"sp": -6.5,
+"tot": 52.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 1.4,
+"tt": 60.8,
+"pcov": 37.1,
+"pover": 71.0,
+"final": null
+},
+{
+"bowl": "Holiday Bowl",
+"ko": "2026-12-28T22:00:00Z",
+"v": "Snapdragon Stadium, San Diego, CA",
+"tv": "The CW",
+"a": "Duke",
+"h": "Arizona",
+"sp": -6.5,
+"tot": 50.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 11.2,
+"tt": 56.9,
+"pcov": 61.9,
+"pover": 66.5,
+"final": null
+},
+{
+"bowl": "Birmingham Bowl",
+"ko": "2026-12-29T19:00:00Z",
+"v": "Protective Stadium, Birmingham, AL",
+"tv": "ESPN",
+"a": "East Carolina",
+"h": "South Carolina",
+"sp": -12.5,
+"tot": 44.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 12.3,
+"tt": 41.2,
+"pcov": 49.5,
+"pover": 41.4,
+"final": null
+},
+{
+"bowl": "Pop-Tarts Bowl",
+"ko": "2026-12-29T22:30:00Z",
+"v": "Camping World Stadium, Orlando, FL",
+"tv": "ESPN",
+"a": "Clemson",
+"h": "Oklahoma State",
+"sp": -1.5,
+"tot": 49.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 9.5,
+"tt": 50.7,
+"pcov": 69.7,
+"pover": 53.2,
+"final": null
+},
+{
+"bowl": "Alamo Bowl",
+"ko": "2026-12-30T02:00:00Z",
+"v": "Alamodome, San Antonio, TX",
+"tv": "ESPN",
+"a": "Houston",
+"h": "Oregon",
+"sp": -3.5,
+"tot": 55.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 3.6,
+"tt": 61.1,
+"pcov": 50.3,
+"pover": 64.4,
+"final": null
+},
+{
+"bowl": "Gator Bowl",
+"ko": "2026-12-30T16:30:00Z",
+"v": "EverBank Stadium, Jacksonville, FL",
+"tv": "ESPN",
+"a": "Louisville",
+"h": "Auburn",
+"sp": -7.5,
+"tot": 49.5,
+"src": "FanDuel game page",
+"mg": -2.1,
+"tt": 54.3,
+"pcov": 26.8,
+"pover": 62.7,
+"final": null
+},
+{
+"bowl": "Music City Bowl",
+"ko": "2026-12-30T20:00:00Z",
+"v": "Nissan Stadium, Nashville, TN",
+"tv": "ESPN",
+"a": "Penn State",
+"h": "Kentucky",
+"sp": -3.5,
+"tot": 46.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": -4.0,
+"tt": 49.5,
+"pcov": 31.4,
+"pover": 57.8,
+"final": null
+},
+{
+"bowl": "ReliaQuest Bowl",
+"ko": "2026-12-31T17:00:00Z",
+"v": "Raymond James Stadium, Tampa, FL",
+"tv": "ESPN",
+"a": "Florida",
+"h": "Nebraska",
+"sp": 3.5,
+"tot": 46.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 2.1,
+"tt": 45.6,
+"pcov": 64.1,
+"pover": 47.6,
+"final": null
+},
+{
+"bowl": "Sun Bowl",
+"ko": "2026-12-31T19:00:00Z",
+"v": "Sun Bowl, El Paso, TX",
+"tv": "CBS",
+"a": "SMU",
+"h": "UCLA",
+"sp": -4.5,
+"tot": 48.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 5.8,
+"tt": 47.0,
+"pcov": 53.3,
+"pover": 46.0,
+"final": null
+},
+{
+"bowl": "Las Vegas Bowl",
+"ko": "2026-12-31T20:45:00Z",
+"v": "Allegiant Stadium, Las Vegas, NV",
+"tv": "ESPN",
+"a": "USC",
+"h": "Ole Miss",
+"sp": 2.5,
+"tot": 57.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": -0.1,
+"tt": 63.5,
+"pcov": 56.2,
+"pover": 65.5,
+"final": null
+},
+{
+"bowl": "Texas Bowl",
+"ko": "2027-01-01T00:30:00Z",
+"v": "NRG Stadium, Houston, TX",
+"tv": "ESPN",
+"a": "Baylor",
+"h": "Missouri",
+"sp": -7.5,
+"tot": 47.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 3.1,
+"tt": 42.4,
+"pcov": 38.8,
+"pover": 36.6,
+"final": null
+},
+{
+"bowl": "Citrus Bowl",
+"ko": "2027-01-02T17:00:00Z",
+"v": "Camping World Stadium, Orlando, FL",
+"tv": "ABC",
+"a": "Oklahoma",
+"h": "Wisconsin",
+"sp": 4.5,
+"tot": 37.5,
+"src": "Books range from Oklahoma −3.5 to −5.5",
+"mg": 3.3,
+"tt": 28.1,
+"pcov": 69.3,
+"pover": 26.5,
+"final": null
+},
+{
+"bowl": "First Responder Bowl",
+"ko": "2027-01-02T20:30:00Z",
+"v": "Gerald J. Ford Stadium, Dallas, TX",
+"tv": "ABC",
+"a": "Memphis",
+"h": "Louisiana Tech",
+"sp": -2.5,
+"tot": 58.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": -8.2,
+"tt": 68.2,
+"pcov": 24.5,
+"pover": 74.2,
+"final": null
+},
+{
+"bowl": "Arizona Bowl",
+"ko": "2027-01-02T21:30:00Z",
+"v": "Casino del Sol Stadium, Tucson, AZ",
+"tv": "The CW",
+"a": "Ohio",
+"h": "North Dakota State",
+"sp": -10.5,
+"tot": 43.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 11.9,
+"tt": 44.8,
+"pcov": 53.6,
+"pover": 53.5,
+"final": null
+},
+{
+"bowl": "Liberty Bowl",
+"ko": "2027-01-03T00:30:00Z",
+"v": "Simmons Bank Liberty Stadium, Memphis, TN",
+"tv": "ABC",
+"a": "Iowa State",
+"h": "LSU",
+"sp": -6.5,
+"tot": 51.5,
+"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"mg": 20.7,
+"tt": 52.9,
+"pcov": 82.0,
+"pover": 53.9,
+"final": null
+}
+],
+"T": {
+"Kennesaw State": {
+"rec": "6-6",
+"rk": null,
+"r": -5.9,
+"o": 24.4,
+"d": 29.6,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Tulsa": {
+"rec": "7-5",
+"rk": null,
+"r": 4.1,
+"o": 30.1,
+"d": 25.0,
+"news": "QB Baylor Hayes out; Dexter Williams II starts",
+"adj": [
+-3.0,
+"Starting QB Baylor Hayes entered the transfer portal; backup Dexter Williams II starts"
+],
+"hfa": null
+},
+"Buffalo": {
+"rec": "9-4",
+"rk": null,
+"r": -5.7,
+"o": 19.2,
+"d": 25.2,
+"news": "C Nino Francavilla out; RB Messiah Burch questionable",
+"adj": [
+-0.4,
+"C Nino Francavilla out; RB Messiah Burch questionable"
+],
+"hfa": null
+},
+"North Texas": {
+"rec": "8-5",
+"rk": null,
+"r": 3.0,
+"o": 34.8,
+"d": 31.4,
+"news": "QB Chaston Ditta out, Tayven Jackson game-time decision; DC Matt Powledge coaching after accepting head job",
+"adj": [
+-3.3,
+"QB Chaston Ditta out (Tayven Jackson a game-time decision); defensive coordinator coaching after the head coach left"
+],
+"hfa": [
+1.5,
+"Frisco is about 30 miles from the North Texas campus"
+]
+},
+"South Alabama": {
+"rec": "7-5",
+"rk": null,
+"r": -9.0,
+"o": 26.4,
+"d": 34.9,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Fresno State": {
+"rec": "6-6",
+"rk": null,
+"r": 0.9,
+"o": 28.1,
+"d": 27.2,
+"news": "OC Josh Davis leaving",
+"adj": null,
+"hfa": null
+},
+"UConn": {
+"rec": "7-5",
+"rk": null,
+"r": -0.4,
+"o": 30.0,
+"d": 29.5,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Florida Atlantic": {
+"rec": "8-4",
+"rk": null,
+"r": 3.5,
+"o": 33.3,
+"d": 30.8,
+"news": "Interim coach Brett Dewhurst after Zach Kittley left for UTSA",
+"adj": [
+-0.5,
+"Interim coach Brett Dewhurst after Zach Kittley left for UTSA"
+],
+"hfa": [
+3.0,
+"FAU plays in its own stadium"
+]
+},
+"Alabama": {
+"rec": "9-3",
+"rk": 13,
+"r": 23.8,
+"o": 36.7,
+"d": 14.4,
+"news": "OC Ryan Grubb departing; TE Josh Ford out for season",
+"adj": [
+-0.5,
+"Offensive coordinator Ryan Grubb leaving; TE Josh Ford out for the season"
+],
+"hfa": null
+},
+"Cincinnati": {
+"rec": "6-6",
+"rk": null,
+"r": -2.2,
+"o": 31.5,
+"d": 33.7,
+"news": "Interim coach Nic Cardwell; WR Malachi Henry out",
+"adj": [
+-0.8,
+"Interim coach Nic Cardwell; WR Malachi Henry out"
+],
+"hfa": null
+},
+"Appalachian State": {
+"rec": "7-5",
+"rk": null,
+"r": -4.8,
+"o": 20.9,
+"d": 25.6,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Middle Tennessee": {
+"rec": "7-5",
+"rk": null,
+"r": -9.4,
+"o": 24.6,
+"d": 35.0,
+"news": "QB Roman Gagliano opted out, entering portal",
+"adj": [
+-3.0,
+"QB Roman Gagliano opted out and is entering the portal"
+],
+"hfa": null
+},
+"Western Michigan": {
+"rec": "8-4",
+"rk": null,
+"r": 2.7,
+"o": 25.2,
+"d": 24.0,
+"news": "Interim coach Walt Bell after Lance Taylor left for Maryland",
+"adj": [
+-0.5,
+"Interim coach Walt Bell after Lance Taylor left for Maryland"
+],
+"hfa": null
+},
+"Texas State": {
+"rec": "7-5",
+"rk": null,
+"r": 7.5,
+"o": 37.8,
+"d": 28.6,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Miami (Ohio)": {
+"rec": "8-4",
+"rk": null,
+"r": -1.8,
+"o": 24.6,
+"d": 25.6,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Delaware": {
+"rec": "6-6",
+"rk": null,
+"r": -7.6,
+"o": 27.5,
+"d": 33.9,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Toledo": {
+"rec": "11-2",
+"rk": null,
+"r": 4.7,
+"o": 26.0,
+"d": 21.0,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Georgia Southern": {
+"rec": "9-4",
+"rk": null,
+"r": 9.7,
+"o": 31.6,
+"d": 21.0,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Arizona State": {
+"rec": "6-6",
+"rk": null,
+"r": -0.3,
+"o": 24.9,
+"d": 25.3,
+"news": "OC Marcus Arroyo departing; WR Omarion Miller, CB Rodney Bimage Jr. out",
+"adj": [
+-0.8,
+"WR Omarion Miller and CB Rodney Bimage Jr. out; offensive coordinator leaving"
+],
+"hfa": null
+},
+"Washington": {
+"rec": "8-4",
+"rk": 22,
+"r": 10.1,
+"o": 29.0,
+"d": 19.1,
+"news": "RB Julian McMahan out, RB Quaid Carr uncertain",
+"adj": [
+-0.5,
+"RB Julian McMahan out; RB Quaid Carr uncertain"
+],
+"hfa": null
+},
+"Jacksonville State": {
+"rec": "10-3",
+"rk": null,
+"r": 5.5,
+"o": 28.4,
+"d": 23.9,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Louisiana": {
+"rec": "9-3",
+"rk": null,
+"r": 6.2,
+"o": 32.3,
+"d": 25.8,
+"news": "DC Jim Salgado and LB coach Scott Stoker coaching (Stoker named Northwestern State HC)",
+"adj": [
+-0.3,
+"Position coaches running the defense after staff departures"
+],
+"hfa": null
+},
+"UTSA": {
+"rec": "11-2",
+"rk": null,
+"r": 3.1,
+"o": 30.7,
+"d": 27.3,
+"news": "Interim coach Jess Loepp",
+"adj": [
+-0.5,
+"Interim coach Jess Loepp"
+],
+"hfa": null
+},
+"Air Force": {
+"rec": "9-3",
+"rk": null,
+"r": 3.4,
+"o": 28.8,
+"d": 26.0,
+"news": "QB Kemper Hodges and LB Blake Fletcher uncertain; RB Rocco Conti projected starter",
+"adj": [
+-1.0,
+"QB Kemper Hodges and LB Blake Fletcher uncertain"
+],
+"hfa": null
+},
+"Stanford": {
+"rec": "7-5",
+"rk": null,
+"r": -7.1,
+"o": 25.8,
+"d": 31.9,
+"news": "DC Kris Richard parted ways; Andy Thompson and Kodi Whitfield share DC duties",
+"adj": [
+-0.3,
+"Defensive coordinator Kris Richard gone; co-coordinators call the defense"
+],
+"hfa": null
+},
+"Oregon State": {
+"rec": "7-5",
+"rk": null,
+"r": 7.4,
+"o": 34.7,
+"d": 27.0,
+"news": "QB Braden Atkinson uncertain (hand)",
+"adj": [
+-1.0,
+"QB Braden Atkinson (hand) uncertain"
+],
+"hfa": null
+},
+"Liberty": {
+"rec": "11-2",
+"rk": null,
+"r": 18.6,
+"o": 35.0,
+"d": 17.2,
+"news": "Lost Conference USA title game (per B/R)",
+"adj": null,
+"hfa": null
+},
+"New Mexico": {
+"rec": "11-2",
+"rk": null,
+"r": 14.5,
+"o": 28.2,
+"d": 13.8,
+"news": "Interim coach Spence Nowinsky; Jason Eck left for TCU",
+"adj": [
+-0.5,
+"Interim coach Spence Nowinsky after Jason Eck left for TCU"
+],
+"hfa": null
+},
+"Wyoming": {
+"rec": "7-5",
+"rk": null,
+"r": -4.1,
+"o": 19.5,
+"d": 24.9,
+"news": "QB Tyler Hughes on track to return",
+"adj": null,
+"hfa": null
+},
+"Tulane": {
+"rec": "6-6",
+"rk": null,
+"r": -9.1,
+"o": 19.6,
+"d": 29.5,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"San Diego State": {
+"rec": "6-7",
+"rk": null,
+"r": -5.5,
+"o": 21.6,
+"d": 28.6,
+"news": "WR/KR Jaylon Hawkins out (portal), S Josh Hunter out",
+"adj": [
+-0.4,
+"WR/KR Jaylon Hawkins (portal) and S Josh Hunter out"
+],
+"hfa": null
+},
+"UNLV": {
+"rec": "8-4",
+"rk": null,
+"r": 0.6,
+"o": 26.0,
+"d": 26.5,
+"news": "LB Elias Rudolph opted out, plans to transfer",
+"adj": [
+-0.3,
+"LB Elias Rudolph opted out"
+],
+"hfa": null
+},
+"Virginia": {
+"rec": "7-5",
+"rk": null,
+"r": 8.8,
+"o": 28.3,
+"d": 20.4,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Northwestern": {
+"rec": "7-5",
+"rk": null,
+"r": 10.5,
+"o": 31.3,
+"d": 20.4,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"James Madison": {
+"rec": "9-3",
+"rk": null,
+"r": 14.1,
+"o": 34.1,
+"d": 20.9,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Pittsburgh": {
+"rec": "6-6",
+"rk": null,
+"r": 3.6,
+"o": 24.6,
+"d": 21.8,
+"news": "QB Mason Heintschel out for season (torn ACL)",
+"adj": [
+-2.0,
+"QB Mason Heintschel out for the season (torn ACL)"
+],
+"hfa": null
+},
+"Illinois": {
+"rec": "6-6",
+"rk": null,
+"r": 3.7,
+"o": 27.3,
+"d": 24.7,
+"news": "QB Katin Houser out (hand); WR Hudson Clement out for season; DB Matthew Bailey, TE Kaden Feagin, DB Xavier Scott out",
+"adj": [
+-3.5,
+"QB Katin Houser out (hand); WR Hudson Clement, DB Matthew Bailey, TE Kaden Feagin and DB Xavier Scott out"
+],
+"hfa": null
+},
+"North Carolina": {
+"rec": "6-6",
+"rk": null,
+"r": 3.5,
+"o": 28.7,
+"d": 23.5,
+"news": "LB Derek McDonald and WR Jordan Shipp plan to play",
+"adj": null,
+"hfa": null
+},
+"Marshall": {
+"rec": "7-5",
+"rk": null,
+"r": -9.8,
+"o": 22.5,
+"d": 32.5,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Central Michigan": {
+"rec": "6-6",
+"rk": null,
+"r": -12.2,
+"o": 16.9,
+"d": 27.6,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Minnesota": {
+"rec": "6-6",
+"rk": null,
+"r": -3.0,
+"o": 19.0,
+"d": 23.4,
+"news": "QB Drake Lindsey entering portal",
+"adj": [
+-3.0,
+"QB Drake Lindsey entering the transfer portal"
+],
+"hfa": null
+},
+"UCF": {
+"rec": "6-6",
+"rk": null,
+"r": 0.5,
+"o": 27.4,
+"d": 27.2,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Army": {
+"rec": "6-5",
+"rk": null,
+"r": -1.8,
+"o": 28.3,
+"d": 30.4,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Virginia Tech": {
+"rec": "6-6",
+"rk": null,
+"r": -0.4,
+"o": 26.3,
+"d": 27.0,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Duke": {
+"rec": "7-5",
+"rk": null,
+"r": 6.6,
+"o": 28.1,
+"d": 21.0,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Arizona": {
+"rec": "9-3",
+"rk": 16,
+"r": 17.8,
+"o": 37.9,
+"d": 21.1,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"East Carolina": {
+"rec": "7-5",
+"rk": null,
+"r": -4.7,
+"o": 18.5,
+"d": 23.9,
+"news": "OC Jordan Davis fired; TE coach Hunter MacKay calls plays",
+"adj": [
+-0.3,
+"Offensive coordinator fired; TE coach calls plays"
+],
+"hfa": null
+},
+"South Carolina": {
+"rec": "6-6",
+"rk": null,
+"r": 8.5,
+"o": 29.1,
+"d": 21.7,
+"news": "EDGE Dylan Stewart opted out (NFL); WR Nyck Harbor out; RB Matt Fuller unlikely; QB LaNorris Sellers plans to play",
+"adj": [
+-1.2,
+"EDGE Dylan Stewart opted out for the NFL draft; WR Nyck Harbor out; RB Matt Fuller unlikely"
+],
+"hfa": null
+},
+"Clemson": {
+"rec": "8-4",
+"rk": null,
+"r": 2.6,
+"o": 19.3,
+"d": 17.9,
+"news": "QB Tait Reynolds out for season; CB Corian Gipson, DT Champ Thompson out; several WRs and CB Donovan Starr uncertain",
+"adj": [
+-1.5,
+"QB Tait Reynolds out for the season; CB Corian Gipson and DT Champ Thompson out"
+],
+"hfa": null
+},
+"Oklahoma State": {
+"rec": "8-4",
+"rk": null,
+"r": 14.1,
+"o": 40.2,
+"d": 27.0,
+"news": "QB Drew Mestemaker opted out (NFL Draft); Eric Morris serving as OC after Sean Brophy left for Arizona State",
+"adj": [
+-3.5,
+"QB Drew Mestemaker opted out for the NFL draft; new offensive coordinator"
+],
+"hfa": null
+},
+"Houston": {
+"rec": "9-3",
+"rk": 18,
+"r": 13.2,
+"o": 37.4,
+"d": 25.6,
+"news": "QB Conner Weigman status open (shoulder)",
+"adj": [
+-1.0,
+"QB Conner Weigman (shoulder) uncertain"
+],
+"hfa": null
+},
+"Oregon": {
+"rec": "8-4",
+"rk": 17,
+"r": 19.3,
+"o": 35.0,
+"d": 16.5,
+"news": "QB Dante Moore out (concussion); OL Trent Ferguson, OLB Teitum Tuioti out",
+"adj": [
+-3.5,
+"QB Dante Moore out (concussion); OL Trent Ferguson and OLB Teitum Tuioti out"
+],
+"hfa": null
+},
+"Louisville": {
+"rec": "8-4",
+"rk": null,
+"r": 17.2,
+"o": 38.9,
+"d": 20.7,
+"news": "QB Lincoln Kienholz out (injury); RB Isaac Brown, WR Tre Richardson, TE Jaleel Skinner out; OG Eryx Daugherty, DB Tayon Holloway, DE Clev Lubin, LB Ben Perry opted out",
+"adj": [
+-4.5,
+"QB Lincoln Kienholz out; RB Isaac Brown, WR Tre Richardson and TE Jaleel Skinner out; four starters opted out"
+],
+"hfa": null
+},
+"Auburn": {
+"rec": "8-4",
+"rk": 23,
+"r": 10.6,
+"o": 28.8,
+"d": 19.4,
+"news": "Auburn says everyone plans to play",
+"adj": null,
+"hfa": null
+},
+"Penn State": {
+"rec": "7-5",
+"rk": null,
+"r": 11.1,
+"o": 29.6,
+"d": 18.2,
+"news": "QB Rocco Becht plans to play; TE Andrew Rappleyea opted out",
+"adj": [
+-0.3,
+"TE Andrew Rappleyea opted out"
+],
+"hfa": null
+},
+"Kentucky": {
+"rec": "8-4",
+"rk": 24,
+"r": 6.8,
+"o": 30.0,
+"d": 23.0,
+"news": "Will Stein expects key players to play, some still deciding",
+"adj": null,
+"hfa": null
+},
+"Florida": {
+"rec": "8-4",
+"rk": 19,
+"r": 10.0,
+"o": 29.7,
+"d": 21.4,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Nebraska": {
+"rec": "7-5",
+"rk": null,
+"r": 12.9,
+"o": 29.9,
+"d": 16.2,
+"news": "DL Dylan Berymon suspended indefinitely; CB Andrew Marshall, DT Jahsear Whittington out",
+"adj": [
+-0.8,
+"DL Dylan Berymon suspended; CB Andrew Marshall and DT Jahsear Whittington out"
+],
+"hfa": null
+},
+"SMU": {
+"rec": "7-5",
+"rk": null,
+"r": 7.7,
+"o": 32.5,
+"d": 24.6,
+"news": "QB Kevin Jennings undecided (ankle)",
+"adj": [
+-1.0,
+"QB Kevin Jennings (ankle) undecided"
+],
+"hfa": null
+},
+"UCLA": {
+"rec": "10-3",
+"rk": 15,
+"r": 15.5,
+"o": 29.1,
+"d": 14.0,
+"news": "QB Nico Iamaleava out (knee); WR Mikey Matthews out",
+"adj": [
+-3.0,
+"QB Nico Iamaleava out (knee); WR Mikey Matthews out"
+],
+"hfa": null
+},
+"USC": {
+"rec": "9-3",
+"rk": 12,
+"r": 17.7,
+"o": 37.4,
+"d": 19.7,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Ole Miss": {
+"rec": "8-4",
+"rk": 21,
+"r": 17.6,
+"o": 36.9,
+"d": 20.7,
+"news": "QB Trinidad Chambliss and WR Deuce Alexander plan to play",
+"adj": null,
+"hfa": null
+},
+"Baylor": {
+"rec": "6-6",
+"rk": null,
+"r": 8.7,
+"o": 27.6,
+"d": 19.1,
+"news": "Interim coach Joe Klanderman; QB DJ Lagway transferring; Jeff Traylor hired as coach",
+"adj": [
+-3.5,
+"QB DJ Lagway transferring; interim coach Joe Klanderman"
+],
+"hfa": null
+},
+"Missouri": {
+"rec": "7-5",
+"rk": null,
+"r": 10.3,
+"o": 30.3,
+"d": 19.3,
+"news": "QB Austin Simmons opted out (NFL Draft); Matt Zollers starts",
+"adj": [
+-2.0,
+"QB Austin Simmons opted out for the NFL draft; Matt Zollers starts"
+],
+"hfa": null
+},
+"Oklahoma": {
+"rec": "8-4",
+"rk": 14,
+"r": 10.0,
+"o": 24.3,
+"d": 15.4,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Wisconsin": {
+"rec": "8-4",
+"rk": 25,
+"r": 13.9,
+"o": 26.3,
+"d": 13.6,
+"news": "LT Kevin Heywood and S Matt Jung out",
+"adj": [
+-0.6,
+"LT Kevin Heywood and S Matt Jung out"
+],
+"hfa": null
+},
+"Memphis": {
+"rec": "8-4",
+"rk": null,
+"r": 8.8,
+"o": 37.3,
+"d": 28.3,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Louisiana Tech": {
+"rec": "9-4",
+"rk": null,
+"r": 1.1,
+"o": 28.2,
+"d": 25.9,
+"news": "Interim coach Dan Sharp after Sonny Cumbie left for New Mexico",
+"adj": [
+-0.5,
+"Interim coach Dan Sharp after Sonny Cumbie left for New Mexico"
+],
+"hfa": null
+},
+"Ohio": {
+"rec": "8-4",
+"rk": null,
+"r": -1.6,
+"o": 25.6,
+"d": 27.3,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"North Dakota State": {
+"rec": "10-3",
+"rk": null,
+"r": 10.3,
+"o": 26.5,
+"d": 16.6,
+"news": null,
+"adj": null,
+"hfa": null
+},
+"Iowa State": {
+"rec": "6-6",
+"rk": null,
+"r": -1.0,
+"o": 28.6,
+"d": 29.5,
+"news": "WRs Cody Jackson and Dominic Overby out",
+"adj": [
+-0.5,
+"WRs Cody Jackson and Dominic Overby out"
+],
+"hfa": null
+},
+"LSU": {
+"rec": "7-5",
+"rk": null,
+"r": 20.0,
+"o": 34.1,
+"d": 12.6,
+"news": "CB Aidan Anding, LB Charles Ross, WR Phillip Wright III out",
+"adj": [
+-0.8,
+"CB Aidan Anding, LB Charles Ross and WR Phillip Wright III out"
+],
+"hfa": null
+}
+}
+};
+const SRC='Data as of '+D.made+'. Lines: FanDuel Research bowl odds (Dec 15), VSiN for the Salute to Veterans Bowl. Schedule, TV and rankings: NCAA.com. Ratings and records: ESPN SP+ (Dec 6). Absences: SportsBettingDime bowl opt-out tracker and game previews. Your line changes are not saved.';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ncdf=x=>{const t=1/(1+.2316419*Math.abs(x)),d=.3989423*Math.exp(-x*x/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p};
+const pct=x=>(x*100).toFixed(1)+'%';
+const T=D.T,SDM=D.P.SDM;
+const nm=t=>(T[t].rk?'No. '+T[t].rk+' ':'')+t;
+const fs=(n,v)=>v===0?'Pick ’em':`${n} −${Math.abs(v)}`;
+$('src').textContent=SRC;
+function card(g,i){
+  const H=T[g.h],A=T[g.a],gap=g.mg+g.sp;
+  const fav=g.sp<=0?g.h:g.a,lean=g.pcov>=50?g.h:g.a;
+  const ko=new Date(g.ko).toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  const rows=[['Record',H.rec,A.rec,0],['SP+ rating',H.r.toFixed(1),A.r.toFixed(1),1],['Offense',H.o.toFixed(1),A.o.toFixed(1),1],['Defense (lower is better)',H.d.toFixed(1),A.d.toFixed(1),-1],['Availability adjustment',(H.adj?H.adj[0]:0).toFixed(1),(A.adj?A.adj[0]:0).toFixed(1),0]];
+  const best=(r)=>{if(!r[3])return[0,0];const a=+r[1],b=+r[2];if(a===b)return[0,0];return (r[3]>0?a>b:a<b)?[1,0]:[0,1]};
+  const news=[];[[g.a,A],[g.h,H]].forEach(([n,t])=>{if(t.adj)news.push(`<li class="out">${esc(n)} (${t.adj[0]}): ${esc(t.adj[1])}</li>`);else if(t.news)news.push(`<li>${esc(n)}: ${esc(t.news)}</li>`);if(t.hfa)news.push(`<li>${esc(n)} (+${t.hfa[0]}): ${esc(t.hfa[1])}</li>`)});
+  if(!news.length)news.push('<li>No absences reported for either team yet.</li>');
+  const fin=g.final?`<div class="fin">Final: ${esc(g.final)}</div>`:'';
+  return `<article class="mc"><div class="mh"><div><div class="bw">${esc(g.bowl)}</div><h3>${esc(nm(g.a))} vs. ${esc(nm(g.h))}</h3><span class="k">${esc(ko)} · ${esc(g.tv)} · ${esc(g.v)}</span></div><div class="gap"><b>${Math.abs(gap).toFixed(1)}</b>pt gap</div></div>
+  <div class="num"><div><small>Line</small><b>${esc(fs(fav,-Math.abs(g.sp)))}</b></div><div><small>Our projection</small><b>${esc(g.mg>=0?g.h:g.a)} by ${Math.abs(g.mg).toFixed(1)}</b></div><div><small>Lean at the line</small><b>${esc(lean)} ${pct(Math.max(g.pcov,100-g.pcov)/100)}</b></div><div><small>Total ${g.tot}: projected</small><b>${g.tt.toFixed(1)} · ${g.pover>=50?'Over':'Under'} ${pct(Math.max(g.pover,100-g.pover)/100)}</b></div></div>
+  <table class="cmp"><thead><tr><th></th><th>${esc(g.h)}</th><th>${esc(g.a)}</th></tr></thead><tbody>${rows.map(r=>{const b=best(r);return `<tr><td>${r[0]}</td><td class="${b[0]?'best':''}">${esc(r[1])}</td><td class="${b[1]?'best':''}">${esc(r[2])}</td></tr>`}).join('')}</tbody></table>
+  <ul class="nw">${news.join('')}</ul>${fin}
+  <div class="calc"><label for="ln${i}">Your line on ${esc(g.h)}</label><input id="ln${i}" type="number" step="0.5" inputmode="decimal" value="${g.sp}" data-i="${i}"><span id="cv${i}"></span></div></article>`;
+}
+let G=[];
+function draw(by){
+  G=D.games.slice().sort(by==='date'?(a,b)=>a.ko.localeCompare(b.ko):(a,b)=>Math.abs(b.mg+b.sp)-Math.abs(a.mg+a.sp));
+  $('games').innerHTML=G.map(card).join('');G.forEach((g,i)=>upd(i));
+}
+function upd(i){const g=G[i],L=parseFloat($('ln'+i).value);if(isNaN(L))return;const p=1-ncdf((-L-g.mg)/SDM);$('cv'+i).innerHTML=`${esc(g.h)} cover <b>${pct(p)}</b> · ${esc(g.a)} <b>${pct(1-p)}</b>`}
+document.addEventListener('input',e=>{if(e.target.dataset.i!==undefined)upd(+e.target.dataset.i)});
+document.querySelectorAll('[data-s]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.s)}));
+draw('gap');
+}
+</script>
+</body>
+</html>
