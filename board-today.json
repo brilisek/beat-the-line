@@ -1,8 +1,8 @@
 {
 "season": 2026,
 "week": 15,
-"source": "Spreads and totals: nflverse games.csv lines pulled Tue Dec 15 ~6:10 PM ET; Jaguars\u2013Texans moved to Texans \u22123.5, 42.5 after Trevor Lawrence entered the concussion protocol (DraftKings via SI). No player-prop lines posted yet. Weather: NFLWeather.com early forecasts.",
-"made": "Tue Dec 15, 6:11 PM ET",
+"source": "Spreads and totals: nflverse games.csv lines pulled Tue Dec 15 ~6:55 PM ET (Broncos\u2013Raiders total up to 45.5); Jaguars\u2013Texans at Texans \u22123.5, 42.5 after Trevor Lawrence entered the concussion protocol. No player-prop lines posted yet. Weather: NFLWeather.com early forecasts.",
+"made": "Tue Dec 15, 6:51 PM ET",
 "rows": [
 {
 "market": "Total",
@@ -187,16 +187,6 @@
 "prob": 57.1
 },
 {
-"market": "Total",
-"game": "DEN @ LV",
-"pick": "Over 44.5",
-"line": 44.5,
-"proj": "46.7 points",
-"gap": 2.2,
-"z": 0.16,
-"prob": 56.6
-},
-{
 "market": "Spread",
 "game": "NE @ KC",
 "qbs": "Tommy DeVito vs Patrick Mahomes",
@@ -250,8 +240,7 @@
 "proj": "44.2 points",
 "gap": 1.7,
 "z": 0.12,
-"prob": 54.9,
-"note": "Total crashed 5 points, from 47.5 to 42.5, on Trevor Lawrence's concussion; the engine (with Ewers starting) now sits 1.7 points above the new number. Houston's roof is usually closed."
+"prob": 54.9
 },
 {
 "market": "Spread",
@@ -263,8 +252,7 @@
 "proj": "HOU by 2.0",
 "gap": 1.5,
 "z": 0.11,
-"prob": 54.4,
-"note": "Trevor Lawrence entered the concussion protocol after self-reporting symptoms following Monday's win and is considered a long shot to play; Quinn Ewers would start. The engine now assumes Ewers, and the market flipped from Jaguars \u22122.5 to Texans \u22123.5."
+"prob": 54.4
 },
 {
 "market": "Spread",
@@ -277,6 +265,16 @@
 "gap": 1.5,
 "z": 0.11,
 "prob": 53.3
+},
+{
+"market": "Total",
+"game": "DEN @ LV",
+"pick": "Over 45.5",
+"line": 45.5,
+"proj": "46.7 points",
+"gap": 1.2,
+"z": 0.09,
+"prob": 53.6
 },
 {
 "market": "Total",
@@ -496,9 +494,9 @@
 "so": 4.5,
 "sn": 6.5,
 "to": 44.5,
-"tn": 44.5,
+"tn": 45.5,
 "early": 4.5,
-"read": "Broncos rose from \u22124.5 to \u22126.5, likely reflecting the Raiders' 41-18 loss to the Chargers; toward our projection (DEN by 7.4). The total went up a point and is back to the 44.5 opener this morning."
+"read": "Broncos rose from \u22124.5 to \u22126.5, likely reflecting the Raiders' 41-18 loss to the Chargers; toward our projection (DEN by 7.4). The total has ticked up a point to 45.5 Tuesday evening, toward our projection (46.7); no injury news found behind it."
 },
 "DET @ MIN": {
 "so": -2.5,
