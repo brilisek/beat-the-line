@@ -329,6 +329,7 @@ svg text{font:12px Inter,sans-serif;fill:var(--mute)}
       <h3>Rest and other</h3>
       <div class="f2" id="restBox"></div>
       <div style="margin-top:6px"><label for="mkt">Market line, home team</label><input id="mkt" type="number" step="0.5"></div>
+      <p class="note" id="bkNote"></p>
       <p class="note">Update the market line if it moves; your line above is the one being graded.</p>
     </div>
   </div>
@@ -420,6 +421,7 @@ th{font-size:13px;color:var(--mute);font-weight:500}
 tbody tr{cursor:pointer}
 tbody tr:hover{background:var(--field2)}
 tr.sel{background:var(--field2)}
+.bk{display:block;font-size:12px;color:var(--mute);font-weight:400}
 .pbar{display:inline-block;height:8px;background:var(--acc);border-radius:4px;vertical-align:middle;margin-inline-start:6px}
 :root{--f:1}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
@@ -460,7 +462,7 @@ footer{padding:24px 0 40px;font-size:13px;color:var(--mute)}
   </div>
 </section>
 <footer>
-  <div class="wrap" id="srcLine">Data snapshot Tue Dec 15, 2026, 2:57 p.m. ET. Weeks 1–14 are graded into the track record; the board shows the full Week 15 slate. Lines: nflverse games.csv (pulled Tue ~3 p.m. ET), cross-checked with bet365 via FOX Sports (Dec 15), DraftKings via SI (Jaguars–Texans after Trevor Lawrence's concussion) and DeFi Rate (Dec 15); books are split on Colts–Titans, a near pick'em. Openers: DraftKings via SportsBettingDime (Dec 13). Weather: NFLWeather.com early forecasts (Patriots–Chiefs not posted yet; seasonal normal used). Injuries and QB news: SI, Yahoo Sports/SB Nation, Forbes, Covers, ESPN, NFL Network and TSN reports through Tue afternoon Dec 15; official Week 15 injury reports start Wednesday. Standings and seeds: NFL.com playoff picture after Week 14; records and point differential via nflverse. Your edits are saved in this browser only.</div>
+  <div class="wrap" id="srcLine">Data snapshot Tue Dec 15, 2026, 2:57 p.m. ET. Weeks 1–14 are graded into the track record; the board shows the full Week 15 slate. Lines: nflverse games.csv (pulled Tue ~3 p.m. ET), cross-checked with bet365 via FOX Sports (Dec 15), DraftKings via SI (Jaguars–Texans after Trevor Lawrence's concussion) and DeFi Rate (Dec 15); books are split on Colts–Titans, a near pick'em. DraftKings and Hard Rock Bet lines on each game card: VegasInsider odds table (Tue 11:13 a.m. ET). Openers: DraftKings via SportsBettingDime (Dec 13). Weather: NFLWeather.com early forecasts (Patriots–Chiefs not posted yet; seasonal normal used). Injuries and QB news: SI, Yahoo Sports/SB Nation, Forbes, Covers, ESPN, NFL Network and TSN reports through Tue afternoon Dec 15; official Week 15 injury reports start Wednesday. Standings and seeds: NFL.com playoff picture after Week 14; records and point differential via nflverse. Your edits are saved in this browser only.</div>
 </footer>
 
 <script>
@@ -486,40 +488,42 @@ const tm=k=>{const t=T[k];return{n:t[0],rec:t[1],pd:t[2],gp:t[3],c:t[4],s:t[5],e
 const nick=k=>T[k][0].split(' ').slice(-1)[0];
 
 const G=[
-{id:'sf-lac',h:'LAC',a:'SF',ko:'2026-12-18T01:15:00Z',sp:10.5,tot:50.5,rh:4,ra:4,w:{d:1,t:70,wd:0,pp:0,c:'Indoors (SoFi Stadium)'},
+{id:'sf-lac',h:'LAC',a:'SF',ko:'2026-12-18T01:15:00Z',sp:10.5,tot:50.5,bk:{dk:[10.5,50.5],hr:[11.5,50.5]},rh:4,ra:4,w:{d:1,t:70,wd:0,pp:0,c:'Indoors (SoFi Stadium)'},
  inj:{},note:'Thursday night, both teams on four days\' rest. San Francisco has clinched the NFC West.'},
-{id:'sea-phi',h:'PHI',a:'SEA',ko:'2026-12-19T22:00:00Z',sp:11.5,tot:39.5,rh:6,ra:6,w:{d:0,t:41,wd:2,pp:10,c:'Partly cloudy (early forecast)'},
+{id:'sea-phi',h:'PHI',a:'SEA',ko:'2026-12-19T22:00:00Z',sp:11.5,tot:39.5,bk:{dk:[11.5,39.5],hr:[11.5,39.5]},rh:6,ra:6,w:{d:0,t:41,wd:2,pp:10,c:'Partly cloudy (early forecast)'},
  inj:{},note:'Nick Sirianni confirmed Joe Milton III remains the starter after he was pulled for Tanner McKee late in the 27-0 loss to Indianapolis.'},
-{id:'chi-buf',h:'BUF',a:'CHI',ko:'2026-12-20T01:20:00Z',sp:-2.5,tot:56.5,rh:6,ra:6,w:{d:0,t:28,wd:2,pp:10,c:'Mostly cloudy, cold (early forecast)'},
+{id:'chi-buf',h:'BUF',a:'CHI',ko:'2026-12-20T01:20:00Z',sp:-2.5,tot:56.5,bk:{dk:[-2.5,56.5],hr:[-2.5,56.5]},rh:6,ra:6,w:{d:0,t:28,wd:2,pp:10,c:'Mostly cloudy, cold (early forecast)'},
  inj:{CHI:[['Devin Bush','LB','Questionable',.3],["D'Andre Swift",'RB','Questionable',.4],['Colston Loveland','TE','Questionable',.3]]}},
-{id:'cin-car',h:'CAR',a:'CIN',ko:'2026-12-20T18:00:00Z',sp:3.5,tot:55.5,rh:7,ra:7,w:{d:0,t:49,wd:7,pp:10,c:'Partly cloudy (early forecast)'},
+{id:'cin-car',h:'CAR',a:'CIN',ko:'2026-12-20T18:00:00Z',sp:3.5,tot:55.5,bk:{dk:[3.5,55.5],hr:[3.5,56]},rh:7,ra:7,w:{d:0,t:49,wd:7,pp:10,c:'Partly cloudy (early forecast)'},
  inj:{}},
-{id:'mia-gb',h:'GB',a:'MIA',ko:'2026-12-20T18:00:00Z',sp:-13.5,tot:42.5,rh:7,ra:7,w:{d:0,t:39,wd:13,pp:10,c:'Mostly cloudy, breezy (early forecast)'},
+{id:'mia-gb',h:'GB',a:'MIA',ko:'2026-12-20T18:00:00Z',sp:-13.5,tot:42.5,bk:{dk:[-13.5,42.5],hr:[-13.5,43]},rh:7,ra:7,w:{d:0,t:39,wd:13,pp:10,c:'Mostly cloudy, breezy (early forecast)'},
  inj:{GB:[['Tucker Kraft','TE','Out',.6]]}},
-{id:'jax-hou',h:'HOU',a:'JAX',ko:'2026-12-20T18:00:00Z',sp:-3.5,tot:42.5,rh:7,ra:6,w:{d:1,t:70,wd:0,pp:0,c:'Retractable roof, usually closed'},
+{id:'jax-hou',h:'HOU',a:'JAX',ko:'2026-12-20T18:00:00Z',sp:-3.5,tot:42.5,bk:{dk:[-3.5,42.5],hr:[-3,43]},rh:7,ra:6,w:{d:1,t:70,wd:0,pp:0,c:'Retractable roof, usually closed'},
  inj:{JAX:[['Trevor Lawrence','QB','Doubtful',4.5]]},note:'Trevor Lawrence is in the concussion protocol and considered a long shot to play; Quinn Ewers would start. Jaguars clinch the AFC South with a win. WR Parker Washington (shoulder) expected back.'},
-{id:'cle-nyg',h:'NYG',a:'CLE',ko:'2026-12-20T18:00:00Z',sp:-3,tot:40.5,rh:7,ra:7,w:{d:0,t:44,wd:7,pp:10,c:'Partly cloudy (early forecast)'},
+{id:'cle-nyg',h:'NYG',a:'CLE',ko:'2026-12-20T18:00:00Z',sp:-3,tot:40.5,bk:{dk:[-3,39.5],hr:[-3,39.5]},rh:7,ra:7,w:{d:0,t:44,wd:7,pp:10,c:'Partly cloudy (early forecast)'},
  inj:{CLE:[['Quinshon Judkins','RB','Questionable',.4],['Denzel Boston','WR','Questionable',.3]]}},
-{id:'bal-pit',h:'PIT',a:'BAL',ko:'2026-12-20T18:00:00Z',sp:-2.5,tot:38.5,rh:6,ra:7,w:{d:0,t:41,wd:14,pp:24,ty:'snow',c:'Slight chance of snow, windy (early forecast)'},
+{id:'bal-pit',h:'PIT',a:'BAL',ko:'2026-12-20T18:00:00Z',sp:-2.5,tot:38.5,bk:{dk:[-2.5,38.5],hr:[-2.5,38.5]},rh:6,ra:7,w:{d:0,t:41,wd:14,pp:24,ty:'snow',c:'Slight chance of snow, windy (early forecast)'},
  inj:{BAL:[['Lamar Jackson','QB','Out',3]],PIT:[['Travis Homer','RB','Questionable',.1],['Sean Murphy-Bunting','CB','Questionable',.3]]},note:'Jacoby Brissett expected to start; Lamar Jackson (thumb surgery) hasn\'t been ruled out but hasn\'t played since Nov. 1. Pittsburgh lost 27-9 at Jacksonville Monday night.'},
-{id:'no-tb',h:'TB',a:'NO',ko:'2026-12-20T18:00:00Z',sp:-6.5,tot:42.5,rh:7,ra:7,w:{d:0,t:61,wd:7,pp:15,ty:'rain',c:'Isolated showers (early forecast)'},
+{id:'no-tb',h:'TB',a:'NO',ko:'2026-12-20T18:00:00Z',sp:-6.5,tot:42.5,bk:{dk:[-6.5,42.5],hr:[-6.5,42.5]},rh:7,ra:7,w:{d:0,t:61,wd:7,pp:15,ty:'rain',c:'Isolated showers (early forecast)'},
  inj:{}},
-{id:'ind-ten',h:'TEN',a:'IND',ko:'2026-12-20T18:00:00Z',sp:-1.5,tot:48.5,rh:7,ra:7,w:{d:0,t:50,wd:8,pp:5,c:'Clear (early forecast)'},
+{id:'ind-ten',h:'TEN',a:'IND',ko:'2026-12-20T18:00:00Z',sp:-1.5,tot:48.5,bk:{dk:[-1.5,48.5],hr:[1,48]},rh:7,ra:7,w:{d:0,t:50,wd:8,pp:5,c:'Clear (early forecast)'},
  inj:{IND:[['Sauce Gardner','CB','Out',.5]]}},
-{id:'atl-was',h:'WAS',a:'ATL',ko:'2026-12-20T18:00:00Z',sp:-5.5,tot:41.5,rh:7,ra:7,w:{d:0,t:47,wd:6,pp:10,c:'Partly cloudy (early forecast)'},
+{id:'atl-was',h:'WAS',a:'ATL',ko:'2026-12-20T18:00:00Z',sp:-5.5,tot:41.5,bk:{dk:[-5.5,41.5],hr:[-5.5,41.5]},rh:7,ra:7,w:{d:0,t:47,wd:6,pp:10,c:'Partly cloudy (early forecast)'},
  inj:{}},
-{id:'nyj-ari',h:'ARI',a:'NYJ',ko:'2026-12-20T21:05:00Z',sp:3.5,tot:43.5,rh:14,ra:7,w:{d:1,t:72,wd:0,pp:0,c:'Retractable roof'},
+{id:'nyj-ari',h:'ARI',a:'NYJ',ko:'2026-12-20T21:05:00Z',sp:3.5,tot:43.5,bk:{dk:[3.5,43.5],hr:[3.5,43.5]},rh:14,ra:7,w:{d:1,t:72,wd:0,pp:0,c:'Retractable roof'},
  inj:{},note:'Arizona hasn\'t named Kedon Slovis or Carson Beck as its starter. RB Jeremiah Love expected back.'},
-{id:'dal-la',h:'LA',a:'DAL',ko:'2026-12-20T21:25:00Z',sp:-3.5,tot:51.5,rh:7,ra:13,w:{d:1,t:72,wd:0,pp:0,c:'Indoors (SoFi Stadium)'},
+{id:'dal-la',h:'LA',a:'DAL',ko:'2026-12-20T21:25:00Z',sp:-3.5,tot:51.5,bk:{dk:[-3.5,51.5],hr:[-3.5,51.5]},rh:7,ra:13,w:{d:1,t:72,wd:0,pp:0,c:'Indoors (SoFi Stadium)'},
  inj:{},note:'Matthew Stafford is playing through a UCL sprain in his throwing elbow and is expected to start.'},
-{id:'den-lv',h:'LV',a:'DEN',ko:'2026-12-20T21:25:00Z',sp:6.5,tot:44.5,rh:7,ra:7,w:{d:1,t:72,wd:0,pp:0,c:'Indoors (Allegiant Stadium)'},
+{id:'den-lv',h:'LV',a:'DEN',ko:'2026-12-20T21:25:00Z',sp:6.5,tot:44.5,bk:{dk:[6.5,44.5],hr:[6.5,45]},rh:7,ra:7,w:{d:1,t:72,wd:0,pp:0,c:'Indoors (Allegiant Stadium)'},
  inj:{}},
-{id:'det-min',h:'MIN',a:'DET',ko:'2026-12-21T01:20:00Z',sp:-3.5,tot:45.5,rh:10,ra:7,w:{d:1,t:72,wd:0,pp:0,c:'Indoors (U.S. Bank Stadium)'},
+{id:'det-min',h:'MIN',a:'DET',ko:'2026-12-21T01:20:00Z',sp:-3.5,tot:45.5,bk:{dk:[-3.5,45.5],hr:[-3.5,45]},rh:10,ra:7,w:{d:1,t:72,wd:0,pp:0,c:'Indoors (U.S. Bank Stadium)'},
  inj:{DET:[['Jahmyr Gibbs','RB','Questionable',1.0]]},note:'Jahmyr Gibbs (ankle) missed Week 14; practice participation will decide his status.'},
-{id:'ne-kc',h:'KC',a:'NE',ko:'2026-12-22T01:15:00Z',sp:-10.5,tot:38.5,rh:8,ra:11,w:{d:0,t:32,wd:10,pp:10,c:'Forecast not posted yet; seasonal normal'},
+{id:'ne-kc',h:'KC',a:'NE',ko:'2026-12-22T01:15:00Z',sp:-10.5,tot:38.5,bk:{dk:[-10.5,38.5],hr:[-10.5,39]},rh:8,ra:11,w:{d:0,t:32,wd:10,pp:10,c:'Forecast not posted yet; seasonal normal'},
  inj:{NE:[['Tommy DeVito','QB','Questionable',3]],KC:[['Patrick Mahomes','QB','Questionable',5]]},note:'Drake Maye is out; Mike Vrabel says Tommy DeVito (ribs) is sore but expected to play, with rookie Behren Morton next. Mahomes (hamstring) says he\'ll be ready.'}
 ];
 
+const BKT='VegasInsider odds table, Tue Dec 15, 11:13 a.m. ET';
+const bkSay=(g,b)=>{const[sp,t]=b;return(sp===0?'PK':nick(sp<0?g.h:g.a)+' −'+Math.abs(sp))+', o/u '+t};
 const POUT={Out:1,Doubtful:.85,Questionable:.25};
 const STAT={top:['Racing for the No. 1 seed',.2],hold:['Holding a playoff spot',.3],hunt:['In the hunt (seeds 8–10)',.3],mustwin:['Must-win spot',.6],fading:['Long shot',-.4],elim:['Eliminated',-1],clinched:['Clinched, may rest starters',-1.5]};
 const KW={0:.07,1:.95,2:.9,3:1.85,4:1.1,5:.95,6:1.2,7:1.6,8:1.05,9:.85,10:1.25,11:.9,13:.9,14:1.15,17:1.1,21:1.1};
@@ -594,7 +598,7 @@ const dec=o=>o>=100?1+o/100:o<=-100?1+100/Math.abs(o):1.909;
 
 let cur=G[0];
 const sel=$('gsel');
-window.BTL_G=G.map(g=>({id:g.id,h:g.h,a:g.a,ko:g.ko}));
+window.BTL_G=G.map(g=>({id:g.id,h:g.h,a:g.a,ko:g.ko,bk:g.bk?[`DraftKings ${bkSay(g,g.bk.dk)}`,`Hard Rock ${bkSay(g,g.bk.hr)}`]:null}));
 document.addEventListener('btl-open',e=>{const f=G.find(g=>g.id===e.detail);if(f){cur=f;sel.value=f.id;fill()}});
 sel.innerHTML=G.map(g=>`<option value="${g.id}">${esc(nick(g.a))} at ${esc(nick(g.h))} · ${esc(kick(g))}</option>`).join('');
 function kick(g){const d=new Date(g.ko);return d.toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})}
@@ -610,6 +614,7 @@ function status(){const now=Date.now(),ko=Date.parse(cur.ko),dt=ko-now;let t;
 function fill(){const g=cur,s=gs(g);
   $('sides').innerHTML=['a','h'].map(k=>`<button data-side="${k}" aria-pressed="${s.side===k}">${esc(T[k==='h'?g.h:g.a][0])}</button>`).join('');
   $('line').value=s.line;$('odds').value=s.odds;$('mkt').value=s.mkt;$('wt').value=S.w;
+  $('bkNote').textContent=g.bk?`DraftKings: ${bkSay(g,g.bk.dk)}. Hard Rock Bet: ${bkSay(g,g.bk.hr)}. (${BKT})`:'';
   const w=s.wx;$('dome').checked=!!w.d;$('wtemp').value=w.t;$('wwind').value=w.wd;$('wpp').value=w.pp;$('wtype').value=w.ty;
   $('stakes').innerHTML=[g.a,g.h].map((k,i)=>`<div style="margin-bottom:10px"><label for="st${i}">${esc(T[k][0])} · ${esc(T[k][4])} seed ${T[k][5]}</label><select id="st${i}" data-st="${i?'sh':'sa'}">${Object.entries(STAT).map(([v,a])=>`<option value="${v}"${(i?s.sh:s.sa)===v?' selected':''}>${a[0]}</option>`).join('')}</select></div>`).join('');
   $('restBox').innerHTML=[[g.a,'ra','oa'],[g.h,'rh','oh']].map(([k,r,o])=>`<div><label for="${r}">${esc(nick(k))} rest days</label><input id="${r}" data-n="${r}" type="number" min="3" max="21" value="${s[r]}"></div><div><label for="${o}">${esc(nick(k))} other pts</label><input id="${o}" data-n="${o}" type="number" step="0.5" value="${s[o]}"></div>`).join('');
@@ -672,7 +677,7 @@ const ro=new ResizeObserver(()=>{if(lastO)draw(lastO,lastS,lastMk)});ro.observe(
 
 function slate(){const rows=G.map(g=>{const M=model(g),o=outcome(g,M),mk=num(gs(g).mkt,g.sp),r=cover(o,'h',mk),ph=r.c/(r.c+r.l||1);
     const side=ph>=.5?g.h:g.a,p=Math.max(ph,1-ph),fav=mk<=0?g.h:g.a;return{g,M,mk,side,p,fav}}).sort((a,b)=>b.p-a.p);
-  $('slate').innerHTML=rows.map(r=>`<tr data-g="${r.g.id}" class="${r.g.id===cur.id?'sel':''}"><td>${esc(nick(r.g.a))} at ${esc(nick(r.g.h))}</td><td>${esc(kick(r.g))}</td><td>${esc(nick(r.fav))} ${r.mk===0?'PK':'−'+Math.abs(r.mk)}</td><td>${Math.abs(r.M.mu)<.05?'Even':esc(nick(r.M.mu>0?r.g.h:r.g.a))+' by '+Math.abs(r.M.mu).toFixed(1)}</td><td><b>${esc(nick(r.side))}</b> ${pct(r.p)}<span class="pbar" style="width:${Math.max(4,(r.p-.5)*400)}px"></span></td></tr>`).join('')}
+  $('slate').innerHTML=rows.map(r=>`<tr data-g="${r.g.id}" class="${r.g.id===cur.id?'sel':''}"><td>${esc(nick(r.g.a))} at ${esc(nick(r.g.h))}</td><td>${esc(kick(r.g))}</td><td>${esc(nick(r.fav))} ${r.mk===0?'PK':'−'+Math.abs(r.mk)}${r.g.bk?`<small class="bk">DK ${r.g.bk.dk[0]===0?'PK':esc(nick(r.g.bk.dk[0]<0?r.g.h:r.g.a))+' −'+Math.abs(r.g.bk.dk[0])} · HR ${r.g.bk.hr[0]===0?'PK':esc(nick(r.g.bk.hr[0]<0?r.g.h:r.g.a))+' −'+Math.abs(r.g.bk.hr[0])}</small>`:''}</td><td>${Math.abs(r.M.mu)<.05?'Even':esc(nick(r.M.mu>0?r.g.h:r.g.a))+' by '+Math.abs(r.M.mu).toFixed(1)}</td><td><b>${esc(nick(r.side))}</b> ${pct(r.p)}<span class="pbar" style="width:${Math.max(4,(r.p-.5)*400)}px"></span></td></tr>`).join('')}
 
 sel.addEventListener('change',()=>{cur=G.find(g=>g.id===sel.value)||G[0];fill()});
 document.addEventListener('click',e=>{const b=e.target.closest('button,tr[data-g]');if(!b)return;const s=gs(cur);
@@ -908,7 +913,7 @@ function draw(){
   const mx=Math.max(.01,...rows.map(r=>+r.z||0));
   const det=$('detail');if(det&&!det.hidden){det.hidden=true;document.body.insertBefore(det,$('record'))}
   $('gList').innerHTML=groups(rows).map(g=>{const rs=g.rs.filter(keep);if(!rs.length)return '';const kk=kick(g.k);const[a,h]=g.k.split(' @ ');const title=h?`${nm(a)} at ${nm(h)}`:g.k;
-    return `<div class="gc" data-game="${esc(g.k)}"><div class="gh"><div><h3>${esc(title)}</h3><span class="k">${kk?esc(kk.t)+' · ':''}${rs.length} line${rs.length>1?'s':''}</span></div><div class="top"><b>${(+g.rs[0].gap).toFixed(1)}</b>biggest gap</div></div>${(B.stories||{})[g.k]?`<p class="gs">${esc(B.stories[g.k])}</p>`:''}${mvHTML(B,g.k,false)}${rs.map(r=>`<div class="gr${star.has(r)?' star':''}"><div><div class="pk"><span class="mk">${esc(r.market)}</span>${esc(r.pick)}</div><div class="sub">${isProp(r)?esc(r.game)+' · ':''}projection ${esc(r.proj)}${r.note?' · '+esc(r.note):''}</div></div><div class="v">${(+r.gap).toFixed(1)}</div><div class="bar"><i style="width:${(+r.z||0)/mx*100}%"></i></div></div>`).join('')}${kk?`<div class="gf"><span>Cover chance, lineup, weather and live score</span><button data-open="${kk.id}">Open calculator</button></div>`:''}</div>`}).join('')||'<p class="empty">Nothing in this group yet. Player props usually post midweek.</p>';
+    return `<div class="gc" data-game="${esc(g.k)}"><div class="gh"><div><h3>${esc(title)}</h3><span class="k">${kk?esc(kk.t)+' · ':''}${rs.length} line${rs.length>1?'s':''}</span>${(b=>b?`<span class="k" style="display:block">${b.map(x=>`<span style="white-space:nowrap">${esc(x)}</span>`).join(' · ')}</span>`:'')(kk&&((window.BTL_G||[]).find(x=>x.id===kk.id)||{}).bk)}</div><div class="top"><b>${(+g.rs[0].gap).toFixed(1)}</b>biggest gap</div></div>${(B.stories||{})[g.k]?`<p class="gs">${esc(B.stories[g.k])}</p>`:''}${mvHTML(B,g.k,false)}${rs.map(r=>`<div class="gr${star.has(r)?' star':''}"><div><div class="pk"><span class="mk">${esc(r.market)}</span>${esc(r.pick)}</div><div class="sub">${isProp(r)?esc(r.game)+' · ':''}projection ${esc(r.proj)}${r.note?' · '+esc(r.note):''}</div></div><div class="v">${(+r.gap).toFixed(1)}</div><div class="bar"><i style="width:${(+r.z||0)/mx*100}%"></i></div></div>`).join('')}${kk?`<div class="gf"><span>Cover chance, lineup, weather and live score</span><button data-open="${kk.id}">Open calculator</button></div>`:''}</div>`}).join('')||'<p class="empty">Nothing in this group yet. Player props usually post midweek.</p>';
   $('frSrc').textContent=(B.source?`Lines: ${B.source}. `:'')+'Projections use nflverse results through the last completed game, plus each team’s expected starting quarterback. Other injuries are covered only by the news notes.';
 }
 document.addEventListener('change',e=>{const l=e.target.dataset&&e.target.dataset.leg;if(l!==undefined){e.target.checked?PX.delete(l):PX.add(l);draw()}});
