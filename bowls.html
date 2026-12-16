@@ -62,6 +62,7 @@ header p{margin:8px 0 0;max-width:66ch;opacity:.92}
 footer{padding:20px 0 40px;font-size:13px;color:var(--mute)}
 </style>
 <style>
+.num b.pk{color:var(--acc2)}
 .rec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 14px}
 @media(max-width:560px){.rec{grid-template-columns:minmax(0,1fr)}}
 .rec div{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--field2)}
@@ -88,8 +89,8 @@ footer{padding:20px 0 40px;font-size:13px;color:var(--mute)}
 <section>
   <div class="wrap">
     <h2>All bowls</h2>
-    <p class="lede">Gap is how far our projection sits from the betting line, in points. Bowl rosters change fast with opt-outs and coaching moves, so check the news list under each game. Change the line in any game to see the cover chance there.</p>
-    <div class="bar" role="group" aria-label="Sort games"><span>Sort by</span><button type="button" data-s="gap" aria-pressed="true">Biggest gap</button><button type="button" data-s="date" aria-pressed="false">Date</button></div>
+    <p class="lede">Our projection is 25% our ratings and 75% the betting line, so a lean only gets big when the ratings strongly disagree with the market. A side or total is a <b>pick</b> only at 55% or better; anything less is close to a coin flip after the sportsbook's cut. Gap is the raw ratings-vs-line difference. Bowl rosters change fast with opt-outs and coaching moves, so check the news list under each game.</p>
+    <div class="bar" role="group" aria-label="Sort games"><span>Sort by</span><button type="button" data-s="lean" aria-pressed="true">Strongest lean</button><button type="button" data-s="picks" aria-pressed="false">Picks only</button><button type="button" data-s="gap" aria-pressed="false">Biggest gap</button><button type="button" data-s="date" aria-pressed="false">Date</button></div>
     <div class="grid" id="games"></div>
   </div>
 </section>
@@ -115,7 +116,7 @@ footer{padding:20px 0 40px;font-size:13px;color:var(--mute)}
       </div>
       <div>
         <h3>From rating to cover chance</h3>
-        <p>Final margins are spread around the projection with a 15.5-point standard deviation; totals use 15 points. Projected totals add each offense to the opposing defense. Across this slate they run about 2 points above the market on average, likely because opt-outs and bowl layoffs tend to slow offenses, so lean on totals less.</p>
+        <p>The ratings projection is blended 25/75 with the betting line, because sportsbook lines have beaten our ratings in every test we have run (the NFL page uses 10%). Final margins are spread around that blend with a 15.5-point standard deviation; totals use 15 points. Projected totals add each offense to the opposing defense, then subtract this slate's average overshoot (2.2 points), which used to tilt almost every total toward the over. A pick needs a 55% lean; you need about 52.4% to break even at −110.</p>
         <h3>Read the gaps with care</h3>
         <p>This model has not been backtested on bowl games, and it catches only the absences reported so far. Big gaps usually mean the market knows about opt-outs, motivation or depth-chart changes we don't. Treat them as questions to look into, not bets.</p>
       </div>
@@ -130,7 +131,10 @@ const D={
 "made": "Wed Dec 16, 2026, 9:40 a.m. ET",
 "P": {
 "SDM": 15.5,
-"SDT": 15.0
+"SDT": 15.0,
+"W": 0.25,
+"TB": 2.2,
+"MIN": 55
 },
 "games": [
 {
@@ -145,9 +149,11 @@ const D={
 "src": "Consensus (DraftKings) via VegasInsider, Dec 15; FanDuel Fresno State −4.5; opened −6.5",
 "mg": 9.9,
 "tt": 65.4,
-"pcov": 64.8,
-"pover": 74.5,
-"final": null
+"pcov": 53.9,
+"pover": 55.0,
+"final": null,
+"mu": 5.5,
+"tmu": 57.4
 },
 {
 "bowl": "Boca Raton Bowl",
@@ -161,9 +167,11 @@ const D={
 "src": "Consensus (DraftKings) via VegasInsider, Dec 15; FanDuel UConn −2.5; opened UConn −6.5",
 "mg": 6.4,
 "tt": 72.2,
-"pcov": 72.8,
-"pover": 67.2,
-"final": null
+"pcov": 56.2,
+"pover": 52.9,
+"final": null,
+"mu": -0.6,
+"tmu": 66.6
 },
 {
 "bowl": "Gasparilla Bowl",
@@ -177,9 +185,11 @@ const D={
 "src": "Consensus (DraftKings) via VegasInsider, Dec 15; opened Alabama −15.5, total 55.5",
 "mg": -26.3,
 "tt": 64.5,
-"pcov": 20.4,
-"pover": 74.8,
-"final": null
+"pcov": 41.8,
+"pover": 55.3,
+"final": null,
+"mu": -16.7,
+"tmu": 56.5
 },
 {
 "bowl": "Myrtle Beach Bowl",
@@ -193,9 +203,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": -7.6,
 "tt": 53.4,
-"pcov": 39.6,
-"pover": 52.4,
-"final": null
+"pcov": 47.4,
+"pover": 49.2,
+"final": null,
+"mu": -4.5,
+"tmu": 52.2
 },
 {
 "bowl": "Famous Idaho Potato Bowl",
@@ -209,9 +221,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 5.3,
 "tt": 64.2,
-"pcov": 44.4,
-"pover": 71.9,
-"final": null
+"pcov": 48.7,
+"pover": 54.2,
+"final": null,
+"mu": 7.0,
+"tmu": 57.1
 },
 {
 "bowl": "Puerto Rico Bowl",
@@ -225,9 +239,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC; FanDuel lists Delaware vs. Miami (Ohio), Miami -2.5",
 "mg": -5.8,
 "tt": 60.4,
-"pcov": 41.6,
-"pover": 65.3,
-"final": null
+"pcov": 47.9,
+"pover": 52.4,
+"final": null,
+"mu": -3.3,
+"tmu": 55.4
 },
 {
 "bowl": "Cure Bowl",
@@ -241,9 +257,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 5.0,
 "tt": 48.4,
-"pcov": 43.6,
-"pover": 41.8,
-"final": null
+"pcov": 48.5,
+"pover": 46.5,
+"final": null,
+"mu": 6.9,
+"tmu": 50.2
 },
 {
 "bowl": "Independence Bowl",
@@ -257,9 +275,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 10.7,
 "tt": 46.5,
-"pcov": 67.9,
-"pover": 39.5,
-"final": null
+"pcov": 54.6,
+"pover": 46.0,
+"final": null,
+"mu": 5.3,
+"tmu": 49.0
 },
 {
 "bowl": "New Orleans Bowl",
@@ -273,9 +293,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 0.4,
 "tt": 59.1,
-"pcov": 47.2,
-"pover": 64.6,
-"final": null
+"pcov": 49.2,
+"pover": 52.4,
+"final": null,
+"mu": 1.2,
+"tmu": 54.4
 },
 {
 "bowl": "Armed Forces Bowl",
@@ -289,9 +311,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": -0.2,
 "tt": 60.9,
-"pcov": 33.3,
-"pover": 68.9,
-"final": null
+"pcov": 45.6,
+"pover": 53.5,
+"final": null,
+"mu": 4.8,
+"tmu": 54.8
 },
 {
 "bowl": "Poinsettia Bowl",
@@ -305,9 +329,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 13.8,
 "tt": 67.6,
-"pcov": 78.6,
-"pover": 55.6,
-"final": null
+"pcov": 57.9,
+"pover": 50.0,
+"final": null,
+"mu": 4.6,
+"tmu": 65.5
 },
 {
 "bowl": "Frisco Bowl",
@@ -321,9 +347,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC; FanDuel odds table showed total 42.5 vs details 41.5",
 "mg": -4.6,
 "tt": 42.8,
-"pcov": 44.6,
-"pover": 53.5,
-"final": null
+"pcov": 48.7,
+"pover": 49.5,
+"final": null,
+"mu": -3.0,
+"tmu": 41.3
 },
 {
 "bowl": "New Mexico Bowl",
@@ -337,9 +365,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": -5.0,
 "tt": 42.3,
-"pcov": 46.1,
-"pover": 44.2,
-"final": null
+"pcov": 49.0,
+"pover": 47.1,
+"final": null,
+"mu": -3.9,
+"tmu": 43.4
 },
 {
 "bowl": "Hawai'i Bowl",
@@ -353,9 +383,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 6.2,
 "tt": 51.2,
-"pcov": 56.9,
-"pover": 46.5,
-"final": null
+"pcov": 51.8,
+"pover": 47.6,
+"final": null,
+"mu": 4.2,
+"tmu": 51.6
 },
 {
 "bowl": "Pinstripe Bowl",
@@ -369,9 +401,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 1.7,
 "tt": 49.2,
-"pcov": 58.2,
-"pover": 69.6,
-"final": null
+"pcov": 52.1,
+"pover": 53.7,
+"final": null,
+"mu": -0.7,
+"tmu": 42.9
 },
 {
 "bowl": "Fenway Bowl",
@@ -385,9 +419,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": -12.5,
 "tt": 49.2,
-"pcov": 28.1,
-"pover": 33.7,
-"final": null
+"pcov": 44.1,
+"pover": 44.4,
+"final": null,
+"mu": -5.8,
+"tmu": 53.4
 },
 {
 "bowl": "Duke's Mayo Bowl",
@@ -401,9 +437,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 3.3,
 "tt": 51.3,
-"pcov": 49.5,
-"pover": 54.8,
-"final": null
+"pcov": 50.0,
+"pover": 49.7,
+"final": null,
+"mu": 3.5,
+"tmu": 49.4
 },
 {
 "bowl": "68 Ventures Bowl",
@@ -417,9 +455,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": -2.4,
 "tt": 48.3,
-"pcov": 50.3,
-"pover": 44.2,
-"final": null
+"pcov": 50.0,
+"pover": 47.1,
+"final": null,
+"mu": -2.5,
+"tmu": 49.4
 },
 {
 "bowl": "Cactus Bowl",
@@ -433,9 +473,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 6.5,
 "tt": 44.3,
-"pcov": 62.6,
-"pover": 54.8,
-"final": null
+"pcov": 53.3,
+"pover": 49.7,
+"final": null,
+"mu": 2.8,
+"tmu": 42.4
 },
 {
 "bowl": "Military Bowl",
@@ -449,9 +491,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 1.4,
 "tt": 60.8,
-"pcov": 37.1,
-"pover": 71.0,
-"final": null
+"pcov": 46.7,
+"pover": 54.0,
+"final": null,
+"mu": 5.2,
+"tmu": 54.0
 },
 {
 "bowl": "Holiday Bowl",
@@ -465,9 +509,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 11.2,
 "tt": 56.9,
-"pcov": 61.9,
-"pover": 66.5,
-"final": null
+"pcov": 53.1,
+"pover": 52.7,
+"final": null,
+"mu": 7.7,
+"tmu": 51.5
 },
 {
 "bowl": "Birmingham Bowl",
@@ -481,9 +527,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 12.3,
 "tt": 41.3,
-"pcov": 49.5,
-"pover": 41.6,
-"final": null
+"pcov": 49.7,
+"pover": 46.3,
+"final": null,
+"mu": 12.4,
+"tmu": 43.1
 },
 {
 "bowl": "Pop-Tarts Bowl",
@@ -497,9 +545,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 9.5,
 "tt": 50.7,
-"pcov": 69.7,
-"pover": 53.2,
-"final": null
+"pcov": 55.1,
+"pover": 49.2,
+"final": null,
+"mu": 3.5,
+"tmu": 49.2
 },
 {
 "bowl": "Alamo Bowl",
@@ -513,9 +563,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 3.6,
 "tt": 61.1,
-"pcov": 50.3,
-"pover": 64.6,
-"final": null
+"pcov": 50.0,
+"pover": 52.4,
+"final": null,
+"mu": 3.5,
+"tmu": 56.4
 },
 {
 "bowl": "Gator Bowl",
@@ -529,9 +581,11 @@ const D={
 "src": "FanDuel game page",
 "mg": -2.1,
 "tt": 54.4,
-"pcov": 26.8,
-"pover": 62.8,
-"final": null
+"pcov": 43.8,
+"pover": 51.9,
+"final": null,
+"mu": 5.1,
+"tmu": 50.2
 },
 {
 "bowl": "Music City Bowl",
@@ -545,9 +599,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": -4.0,
 "tt": 49.5,
-"pcov": 31.4,
-"pover": 57.9,
-"final": null
+"pcov": 45.1,
+"pover": 50.5,
+"final": null,
+"mu": 1.6,
+"tmu": 46.7
 },
 {
 "bowl": "ReliaQuest Bowl",
@@ -561,9 +617,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 2.1,
 "tt": 45.6,
-"pcov": 64.1,
-"pover": 47.6,
-"final": null
+"pcov": 53.6,
+"pover": 47.9,
+"final": null,
+"mu": -2.1,
+"tmu": 45.7
 },
 {
 "bowl": "Sun Bowl",
@@ -577,9 +635,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 6.6,
 "tt": 46.6,
-"pcov": 55.4,
-"pover": 45.0,
-"final": null
+"pcov": 51.3,
+"pover": 47.3,
+"final": null,
+"mu": 5.0,
+"tmu": 47.5
 },
 {
 "bowl": "Las Vegas Bowl",
@@ -593,9 +653,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": -0.5,
 "tt": 63.3,
-"pcov": 55.1,
-"pover": 65.0,
-"final": null
+"pcov": 51.3,
+"pover": 52.4,
+"final": null,
+"mu": -2.0,
+"tmu": 58.4
 },
 {
 "bowl": "Texas Bowl",
@@ -609,9 +671,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 3.1,
 "tt": 42.4,
-"pcov": 38.8,
-"pover": 36.7,
-"final": null
+"pcov": 47.2,
+"pover": 45.2,
+"final": null,
+"mu": 6.4,
+"tmu": 45.7
 },
 {
 "bowl": "Citrus Bowl",
@@ -625,9 +689,11 @@ const D={
 "src": "Books range from Oklahoma −3.5 to −5.5",
 "mg": 3.3,
 "tt": 28.1,
-"pcov": 69.3,
-"pover": 26.5,
-"final": null
+"pcov": 55.1,
+"pover": 42.3,
+"final": null,
+"mu": -2.5,
+"tmu": 34.6
 },
 {
 "bowl": "First Responder Bowl",
@@ -641,9 +707,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": -4.9,
 "tt": 66.6,
-"pcov": 31.7,
-"pover": 70.5,
-"final": null
+"pcov": 45.1,
+"pover": 54.0,
+"final": null,
+"mu": 0.6,
+"tmu": 60.0
 },
 {
 "bowl": "Arizona Bowl",
@@ -657,9 +725,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 11.9,
 "tt": 44.8,
-"pcov": 53.6,
-"pover": 53.5,
-"final": null
+"pcov": 50.8,
+"pover": 49.5,
+"final": null,
+"mu": 10.8,
+"tmu": 43.3
 },
 {
 "bowl": "Liberty Bowl",
@@ -673,9 +743,11 @@ const D={
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 20.7,
 "tt": 53.0,
-"pcov": 82.0,
-"pover": 54.0,
-"final": null
+"pcov": 59.2,
+"pover": 49.5,
+"final": null,
+"mu": 10.1,
+"tmu": 51.3
 }
 ],
 "T": {
@@ -1516,7 +1588,7 @@ const fs=(n,v)=>v===0?'Pick ’em':`${n} −${Math.abs(v)}`;
 $('src').textContent=SRC;
 function card(g,i){
   const H=T[g.h],A=T[g.a],gap=g.mg+g.sp;
-  const fav=g.sp<=0?g.h:g.a,lean=g.pcov>=50?g.h:g.a;
+  const fav=g.sp<=0?g.h:g.a,lean=g.pcov>=50?g.h:g.a,lp=Math.max(g.pcov,100-g.pcov),op=Math.max(g.pover,100-g.pover),MIN=D.P.MIN;
   const ko=new Date(g.ko).toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
   const rows=[['Record',H.rec,A.rec,0],['SP+ rating',H.r.toFixed(1),A.r.toFixed(1),1],['Offense',H.o.toFixed(1),A.o.toFixed(1),1],['Defense (lower is better)',H.d.toFixed(1),A.d.toFixed(1),-1],['Availability adjustment',(H.adj?H.adj[0]:0).toFixed(1),(A.adj?A.adj[0]:0).toFixed(1),0]];
   const best=(r)=>{if(!r[3])return[0,0];const a=+r[1],b=+r[2];if(a===b)return[0,0];return (r[3]>0?a>b:a<b)?[1,0]:[0,1]};
@@ -1524,7 +1596,7 @@ function card(g,i){
   if(!news.length)news.push('<li>No absences reported for either team yet.</li>');
   const fin=g.final?`<div class="fin">Final: ${esc(g.final)}</div>`:'';
   return `<article class="mc"><div class="mh"><div><div class="bw">${esc(g.bowl)}</div><h3>${esc(nm(g.a))} vs. ${esc(nm(g.h))}</h3><span class="k">${esc(ko)} · ${esc(g.tv)} · ${esc(g.v)}</span></div><div class="gap"><b>${Math.abs(gap).toFixed(1)}</b>pt gap</div></div>
-  <div class="num"><div><small>Line</small><b>${esc(fs(fav,-Math.abs(g.sp)))}</b></div><div><small>Our projection</small><b>${esc(g.mg>=0?g.h:g.a)} by ${Math.abs(g.mg).toFixed(1)}</b></div><div><small>Lean at the line</small><b>${esc(lean)} ${pct(Math.max(g.pcov,100-g.pcov)/100)}</b></div><div><small>Total ${g.tot}: projected</small><b>${g.tt.toFixed(1)} · ${g.pover>=50?'Over':'Under'} ${pct(Math.max(g.pover,100-g.pover)/100)}</b></div></div>
+  <div class="num"><div><small>Line</small><b>${esc(fs(fav,-Math.abs(g.sp)))}</b></div><div><small>Our projection (model alone: ${esc(g.mg>=0?g.h:g.a)} by ${Math.abs(g.mg).toFixed(1)})</small><b>${esc(g.mu>=0?g.h:g.a)} by ${Math.abs(g.mu).toFixed(1)}</b></div><div><small>${lp>=MIN?'Pick':'No pick: lean under '+MIN+'%'}</small><b${lp>=MIN?' class="pk"':' style="opacity:.6"'}>${esc(lean)} ${pct(lp/100)}</b></div><div><small>Total ${g.tot}: projected ${g.tmu.toFixed(1)}${op>=MIN?' · pick':' · no pick'}</small><b${op>=MIN?' class="pk"':' style="opacity:.6"'}>${g.pover>=50?'Over':'Under'} ${pct(op/100)}</b></div></div>
   <table class="cmp"><thead><tr><th></th><th>${esc(g.h)}</th><th>${esc(g.a)}</th></tr></thead><tbody>${rows.map(r=>{const b=best(r);return `<tr><td>${r[0]}</td><td class="${b[0]?'best':''}">${esc(r[1])}</td><td class="${b[1]?'best':''}">${esc(r[2])}</td></tr>`}).join('')}</tbody></table>
   <ul class="nw">${news.join('')}</ul>${fin}
   <div class="calc"><label for="ln${i}">Your line on ${esc(g.h)}</label><input id="ln${i}" type="number" step="0.5" inputmode="decimal" value="${g.sp}" data-i="${i}"><span id="cv${i}"></span></div></article>`;
@@ -1546,13 +1618,13 @@ function record(rows,emptyMsg){
 }
 
 function draw(by){
-  G=D.games.filter(g=>Date.now()<Date.parse(g.ko)+4*36e5).sort(by==='date'?(a,b)=>a.ko.localeCompare(b.ko):(a,b)=>Math.abs(b.mg+b.sp)-Math.abs(a.mg+a.sp));
+  const st=g=>Math.max(Math.abs(g.pcov-50),Math.abs(g.pover-50));G=D.games.filter(g=>Date.now()<Date.parse(g.ko)+4*36e5).filter(g=>by!=='picks'||st(g)>=D.P.MIN-50).sort(by==='date'?(a,b)=>a.ko.localeCompare(b.ko):by==='gap'?(a,b)=>Math.abs(b.mg+b.sp)-Math.abs(a.mg+a.sp):(a,b)=>st(b)-st(a));
   $('games').innerHTML=G.map(card).join('');G.forEach((g,i)=>upd(i));
 }
-function upd(i){const g=G[i],L=parseFloat($('ln'+i).value);if(isNaN(L))return;const p=1-ncdf((-L-g.mg)/SDM);$('cv'+i).innerHTML=`${esc(g.h)} cover <b>${pct(p)}</b> · ${esc(g.a)} <b>${pct(1-p)}</b>`}
+function upd(i){const g=G[i],L=parseFloat($('ln'+i).value);if(isNaN(L))return;const p=1-ncdf((-L-g.mu)/SDM);$('cv'+i).innerHTML=`${esc(g.h)} cover <b>${pct(p)}</b> · ${esc(g.a)} <b>${pct(1-p)}</b>`}
 document.addEventListener('input',e=>{if(e.target.dataset.i!==undefined)upd(+e.target.dataset.i)});
 document.querySelectorAll('[data-s]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.s)}));
-draw('gap');
+draw('lean');
 record(D.done,'No bowls finished yet.');
 }
 </script>
