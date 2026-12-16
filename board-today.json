@@ -1,19 +1,61 @@
 {
 "season": 2026,
 "week": 15,
-"source": "Spreads and totals: nflverse games.csv pulled Wed Dec 16 ~9:00 AM ET, matching DraftKings/consensus on VegasInsider (Bills now \u22123, Jets \u22124.5, Colts\u2013Titans 47.5, Broncos\u2013Raiders 44.5). No player-prop lines posted yet. Weather: NFLWeather.com forecasts, Wed morning.",
-"made": "Wed Dec 16, 8:53 AM ET",
+"source": "Spreads and totals: nflverse games.csv pulled Wed Dec 16 ~12:00 PM ET (consensus/DraftKings): Broncos now \u22127, Ravens\u2013Steelers 39.5, Patriots\u2013Chiefs 37.5. Prop: Brock Purdy passing yards via bet365 (Dec 16). Weather: NFLWeather.com forecasts, Wed morning.",
+"wx_model": {
+"passing_yards": {
+"base": 1.01,
+"effects_pct": {
+"dome": 0.5,
+"wind15_20": -8.0,
+"wind20plus": -9.5,
+"temp_below32": -1.6,
+"temp32_45": -4.9
+}
+},
+"rushing_yards": {
+"base": 0.981,
+"effects_pct": {
+"dome": 1.8,
+"wind15_20": -2.4,
+"wind20plus": 4.4,
+"temp_below32": 6.8,
+"temp32_45": 6.6
+}
+},
+"receiving_yards": {
+"base": 1.003,
+"effects_pct": {
+"dome": 1.4,
+"wind15_20": -10.5,
+"wind20plus": -13.0,
+"temp_below32": -1.9,
+"temp32_45": -4.9
+}
+},
+"receptions": {
+"base": 1.005,
+"effects_pct": {
+"dome": 0.4,
+"wind15_20": -6.2,
+"wind20plus": -9.1,
+"temp_below32": -1.3,
+"temp32_45": -2.2
+}
+}
+},
+"made": "Wed Dec 16, 11:57 AM ET",
 "rows": [
 {
 "market": "Total",
 "game": "BAL @ PIT",
-"pick": "Over 38.5",
-"line": 38.5,
+"pick": "Over 39.5",
+"line": 39.5,
 "proj": "45.1 points",
-"gap": 6.6,
-"z": 0.49,
-"prob": 68.6,
-"note": "Total is down 2 from the 40.5 opener. Lamar Jackson (thumb) is now expected to miss the rest of the regular season, so Jacoby Brissett starts. The updated Pittsburgh forecast is milder than Tuesday's: about 42\u00b0F, 8 mph wind, slight chance of rain rather than snow."
+"gap": 5.6,
+"z": 0.41,
+"prob": 66.0,
+"note": "Total has bounced back to 39.5 this morning after falling from the 40.5 opener to 38.5. Jacoby Brissett starts for Baltimore with Lamar Jackson (thumb) expected to miss the rest of the regular season. Pittsburgh forecast: about 42\u00b0F, 8 mph wind, slight chance of rain."
 },
 {
 "market": "Spread",
@@ -88,6 +130,17 @@
 "note": "Jets moved from \u22123 to \u22124.5 after Arizona's depth chart listed Carson Beck as QB1. The engine now assumes Beck, which trims Arizona's projection, yet it still has the Jets by only 0.9. Beck's back spasms have cost him three starts, so his practice reports matter."
 },
 {
+"market": "Total",
+"game": "NE @ KC",
+"pick": "Over 37.5",
+"line": 37.5,
+"proj": "40.9 points",
+"gap": 3.4,
+"z": 0.25,
+"prob": 60.0,
+"note": "Total is down to 37.5, 2 under the 39.5 opener and further from our projection (40.9). Early Kansas City forecast shows about 16 mph wind, which the props model treats as an 8% cut to passing; Tommy DeVito (ribs) missed Tuesday's practice but the Patriots are reported confident he plays."
+},
+{
 "market": "Spread",
 "game": "IND @ TEN",
 "qbs": "Anthony Richardson vs Cam Ward",
@@ -121,8 +174,7 @@
 "proj": "44.5 points",
 "gap": 3.0,
 "z": 0.22,
-"prob": 58.6,
-"note": "Total up a point from the opener. Atlanta is on Andy Dalton and Jayden Daniels is expected to start for Washington; mild forecast (about 47\u00b0F, 5 mph wind)."
+"prob": 58.6
 },
 {
 "market": "Total",
@@ -165,16 +217,6 @@
 "prob": 58.0
 },
 {
-"market": "Total",
-"game": "NE @ KC",
-"pick": "Over 38.5",
-"line": 38.5,
-"proj": "40.9 points",
-"gap": 2.4,
-"z": 0.18,
-"prob": 57.1
-},
-{
 "market": "Spread",
 "game": "NO @ TB",
 "qbs": "Spencer Rattler vs Baker Mayfield",
@@ -185,16 +227,6 @@
 "gap": 2.3,
 "z": 0.17,
 "prob": 57.1
-},
-{
-"market": "Total",
-"game": "DEN @ LV",
-"pick": "Over 44.5",
-"line": 44.5,
-"proj": "46.7 points",
-"gap": 2.2,
-"z": 0.16,
-"prob": 56.6
 },
 {
 "market": "Spread",
@@ -288,6 +320,16 @@
 },
 {
 "market": "Total",
+"game": "DEN @ LV",
+"pick": "Over 45.5",
+"line": 45.5,
+"proj": "46.7 points",
+"gap": 1.2,
+"z": 0.09,
+"prob": 53.6
+},
+{
+"market": "Total",
 "game": "SEA @ PHI",
 "pick": "Over 39.5",
 "line": 39.5,
@@ -310,18 +352,6 @@
 },
 {
 "market": "Spread",
-"game": "DEN @ LV",
-"qbs": "Bo Nix vs Fernando Mendoza",
-"qb_adj": -1.7,
-"pick": "DEN -6.5",
-"line": -6.5,
-"proj": "DEN by 7.4",
-"gap": 0.9,
-"z": 0.07,
-"prob": 52.9
-},
-{
-"market": "Spread",
 "game": "DET @ MIN",
 "qbs": "Jared Goff vs Kirk Cousins",
 "qb_adj": 2.3,
@@ -331,6 +361,19 @@
 "gap": 0.7,
 "z": 0.05,
 "prob": 51.9
+},
+{
+"market": "Passing yards",
+"game": "Brock Purdy (SF)",
+"pick": "Over 265.5",
+"line": 265.5,
+"proj": "269.0",
+"gap": 3.5,
+"z": 0.04,
+"prob": 51.5,
+"games": 12,
+"wx_adj": 0.5,
+"note": "Indoors at SoFi; the dome adds 0.5% to the projection. Mike Evans (Achilles) missed Monday's practice."
 },
 {
 "market": "Spread",
@@ -343,6 +386,18 @@
 "gap": 0.4,
 "z": 0.03,
 "prob": 51.8
+},
+{
+"market": "Spread",
+"game": "DEN @ LV",
+"qbs": "Bo Nix vs Fernando Mendoza",
+"qb_adj": -1.7,
+"pick": "DEN -7",
+"line": -7.0,
+"proj": "DEN by 7.4",
+"gap": 0.4,
+"z": 0.03,
+"prob": 50.7
 },
 {
 "market": "Spread",
@@ -383,7 +438,7 @@
 "DAL @ LA": "Dallas (5-8) is coming off its bye and is a long shot. The Rams (7-6) lost 27-12 at San Francisco and sit eighth in the NFC, a game out of the last wild-card spot. Matthew Stafford is playing through a UCL sprain in his throwing elbow and is expected to start against Dak Prescott.",
 "DEN @ LV": "Denver (10-3) leads the AFC West and holds the AFC's No. 2 seed after a 24-22 win over the Jets. Las Vegas (5-8) was routed 41-18 by the Chargers and is all but eliminated; rookie Fernando Mendoza starts.",
 "DET @ MIN": "Sunday night, NFC North showdown between two 10-3 teams chasing Chicago (11-2). Dan Campbell expects RB Jahmyr Gibbs (ankle) to return, but Detroit's offensive line is thin: LT Penei Sewell is on injured reserve, RT Blake Miller is out for weeks and backup Devin Cochran is likely out for the season. S Chuck Clark faces a one-game suspension. Minnesota leads the NFL with 47 sacks and has 10 days of rest. Jared Goff vs. Kirk Cousins indoors.",
-"NE @ KC": "Monday night. Kansas City (9-4) lost 30-20 at Cincinnati and trails Denver in the AFC West; Patrick Mahomes pulled his left hamstring but expects to play, with Justin Fields behind him. New England (7-6) sits just outside the AFC field with Drake Maye out at least six weeks; Tommy DeVito (ribs) is expected to start, with rookie Behren Morton behind him. Early forecast: about 55\u00b0F with 16 mph wind."
+"NE @ KC": "Monday night. Kansas City (9-4) lost 30-20 at Cincinnati and trails Denver in the AFC West; Patrick Mahomes pulled his left hamstring but expects to play, with Justin Fields behind him. New England (7-6) sits just outside the AFC field with Drake Maye out at least six weeks; Tommy DeVito (ribs) missed Tuesday's practice but the Patriots are reported confident he will start, with rookie Behren Morton behind him. Early forecast: about 55\u00b0F with 16 mph wind."
 },
 "moves": {
 "SF @ LAC": {
@@ -446,9 +501,9 @@
 "so": -3.0,
 "sn": -2.5,
 "to": 40.5,
-"tn": 38.5,
+"tn": 39.5,
 "early": -2.5,
-"read": "Steelers slipped off 3 to \u22122.5 after their 27-9 loss in Jacksonville, away from our projection (PIT by 7.5). The total fell 2 to 38.5 with both offenses on backup quarterbacks; the forecast has since turned milder (light wind, rain rather than snow), so weather is a weaker reason for the drop. Also away from our projection (45.1)."
+"read": "Steelers slipped off 3 to \u22122.5 after their 27-9 loss in Jacksonville, away from our projection (PIT by 7.5). The total fell from 40.5 to 38.5 with both offenses on backup quarterbacks, then ticked back up to 39.5 Wednesday as the forecast turned milder; that late uptick is toward our projection (45.1)."
 },
 "NO @ TB": {
 "so": -6.5,
@@ -492,11 +547,11 @@
 },
 "DEN @ LV": {
 "so": 4.5,
-"sn": 6.5,
+"sn": 7.0,
 "to": 44.5,
-"tn": 44.5,
+"tn": 45.5,
 "early": 4.5,
-"read": "Broncos rose from \u22124.5 to \u22126.5, likely reflecting the Raiders' 41-18 loss to the Chargers; toward our projection (DEN by 7.4). The total ticked back down to the 44.5 opener after briefly reaching 45.5, below our projection (46.7); no injury news found behind it."
+"read": "Broncos have climbed from \u22124.5 to \u22127, landing on the key number 7, likely still reflecting the Raiders' 41-18 loss to the Chargers; no injury news found behind Wednesday's half-point. That's toward our projection (DEN by 7.4), which now sits almost on the line. The total rose a point to 45.5, toward our projection (46.7)."
 },
 "DET @ MIN": {
 "so": -2.5,
@@ -510,9 +565,9 @@
 "so": -10.5,
 "sn": -10.5,
 "to": 39.5,
-"tn": 38.5,
+"tn": 37.5,
 "early": -9.5,
-"read": "Spread steady at Chiefs \u221210.5 despite Mahomes' hamstring, likely because DeVito's ribs could force rookie Behren Morton into the start. The total slipped a point to 38.5, toward our projection (40.9); the first Kansas City forecast shows 16 mph wind, which could help explain it."
+"read": "Spread steady at Chiefs \u221210.5 despite Mahomes' hamstring, likely because DeVito's ribs could force rookie Behren Morton into the start. The total has now dropped 2 to 37.5, away from our projection (40.9); the 16 mph wind in the early Kansas City forecast and the Patriots' quarterback uncertainty are the likely reasons."
 }
 }
 }
