@@ -1,7 +1,7 @@
 {
 "season": 2026,
 "week": 15,
-"source": "Spreads and totals: nflverse games.csv pulled Wed Dec 16 ~12:00 PM ET (consensus/DraftKings): Broncos now \u22127, Ravens\u2013Steelers 39.5, Patriots\u2013Chiefs 37.5. Prop: Brock Purdy passing yards via bet365 (Dec 16). Weather: NFLWeather.com forecasts, Wed morning.",
+"source": "Spreads and totals: nflverse games.csv pulled Wed Dec 16 ~2:55 PM ET (consensus/DraftKings): Colts now −1.5 at Tennessee, Texans −3 vs. Jacksonville, Lions–Vikings 44.5. Prop: Brock Purdy passing yards via bet365 (Dec 16). Weather: NFLWeather.com forecasts, Wed morning.",
 "wx_model": {
 "passing_yards": {
 "base": 1.01,
@@ -44,7 +44,7 @@
 }
 }
 },
-"made": "Wed Dec 16, 11:57 AM ET",
+"made": "Wed Dec 16, 2:57 PM ET",
 "rows": [
 {
 "market": "Total",
@@ -55,7 +55,20 @@
 "gap": 5.6,
 "z": 0.41,
 "prob": 66.0,
-"note": "Total has bounced back to 39.5 this morning after falling from the 40.5 opener to 38.5. Jacoby Brissett starts for Baltimore with Lamar Jackson (thumb) expected to miss the rest of the regular season. Pittsburgh forecast: about 42\u00b0F, 8 mph wind, slight chance of rain."
+"note": "Total has bounced back to 39.5 this morning after falling from the 40.5 opener to 38.5. Jacoby Brissett starts for Baltimore with Lamar Jackson (thumb) expected to miss the rest of the regular season. Pittsburgh forecast: about 42°F, 8 mph wind, slight chance of rain."
+},
+{
+"market": "Spread",
+"game": "NYJ @ ARI",
+"qbs": "Geno Smith vs Kedon Slovis",
+"qb_adj": -0.8,
+"pick": "ARI +4.5",
+"line": 4.5,
+"proj": "ARI by 0.7",
+"gap": 5.2,
+"z": 0.39,
+"prob": 65.4,
+"note": "Mike LaFleur named Kedon Slovis the starter Wednesday, with Carson Beck (back) as the backup as a precaution. The engine switched from Beck to Slovis, who threw for 309 yards and three TDs against Philadelphia, which roughly doubles the gap; the market had moved toward the Jets when Beck was listed QB1."
 },
 {
 "market": "Spread",
@@ -68,7 +81,7 @@
 "gap": 5.0,
 "z": 0.37,
 "prob": 67.0,
-"note": "Steelers \u22122.5, off 3 after their 27-9 loss in Jacksonville. The gap rests on Brissett vs. Rudolph; reports now say Lamar Jackson will miss the rest of the regular season, which removes the main risk to it."
+"note": "Steelers −2.5, off 3 after their 27-9 loss in Jacksonville. The gap rests on Brissett vs. Rudolph; reports now say Lamar Jackson will miss the rest of the regular season, which removes the main risk to it."
 },
 {
 "market": "Spread",
@@ -81,7 +94,7 @@
 "gap": 4.8,
 "z": 0.36,
 "prob": 64.5,
-"note": "Rams fell from \u22126 to \u22123.5. Matthew Stafford is playing through a UCL sprain in his throwing elbow and is expected to start, which is the likely reason; the engine doesn't account for that. Davante Adams (hamstring) isn't expected back soon."
+"note": "Rams fell from −6 to −3.5. Matthew Stafford is playing through a UCL sprain in his throwing elbow and is expected to start, which is the likely reason; the engine doesn't account for that. Davante Adams (hamstring) isn't expected back soon."
 },
 {
 "market": "Total",
@@ -103,7 +116,7 @@
 "gap": 4.5,
 "z": 0.33,
 "prob": 63.0,
-"note": "Total is 2 under the opener. Arizona's depth chart lists rookie Carson Beck (back spasms) as QB1 ahead of Kedon Slovis, though the team hasn't confirmed a starter. Retractable roof."
+"note": "Total is 2 under the opener. Kedon Slovis was named Arizona's starter Wednesday over Carson Beck; retractable roof."
 },
 {
 "market": "Total",
@@ -117,19 +130,6 @@
 "note": "Total is up 3 from the 47.5 opener, away from our projection. 49ers WR Mike Evans (Achilles) and CB Deommodore Lenoir (knee) didn't practice Monday; Chargers RB Kimani Vidal and LB Daiyan Henley (knee) didn't practice Monday or Tuesday. Indoor game."
 },
 {
-"market": "Spread",
-"game": "NYJ @ ARI",
-"qbs": "Geno Smith vs Carson Beck",
-"qb_adj": -2.5,
-"pick": "ARI +4.5",
-"line": 4.5,
-"proj": "NYJ by 0.9",
-"gap": 3.6,
-"z": 0.27,
-"prob": 60.6,
-"note": "Jets moved from \u22123 to \u22124.5 after Arizona's depth chart listed Carson Beck as QB1. The engine now assumes Beck, which trims Arizona's projection, yet it still has the Jets by only 0.9. Beck's back spasms have cost him three starts, so his practice reports matter."
-},
-{
 "market": "Total",
 "game": "NE @ KC",
 "pick": "Over 37.5",
@@ -138,20 +138,7 @@
 "gap": 3.4,
 "z": 0.25,
 "prob": 60.0,
-"note": "Total is down to 37.5, 2 under the 39.5 opener and further from our projection (40.9). Early Kansas City forecast shows about 16 mph wind, which the props model treats as an 8% cut to passing; Tommy DeVito (ribs) missed Tuesday's practice but the Patriots are reported confident he plays."
-},
-{
-"market": "Spread",
-"game": "IND @ TEN",
-"qbs": "Anthony Richardson vs Cam Ward",
-"qb_adj": 0.7,
-"pick": "IND +1.5",
-"line": 1.5,
-"proj": "IND by 1.6",
-"gap": 3.1,
-"z": 0.23,
-"prob": 57.6,
-"note": "Still a near pick'em at Titans \u22121.5; the engine has Indianapolis by 1.6, so the gap mostly reflects which side is favored. Colts CB Sauce Gardner (neck) is out for the season. Clear, 53\u00b0F forecast."
+"note": "Total is 37.5, 2 under the 39.5 opener and further from our projection (40.9). Early Kansas City forecast shows about 16 mph wind, which the props model treats as an 8% cut to passing; Tommy DeVito (ribs) is expected to start, and the Patriots also lost WR A.J. Brown (hamstring) for the regular season."
 },
 {
 "market": "Spread",
@@ -164,7 +151,7 @@
 "gap": 2.9,
 "z": 0.22,
 "prob": 59.9,
-"note": "49ers have drifted from \u221212.5 to \u221210.5, toward our projection. San Francisco has clinched the NFC West but is chasing the No. 1 seed; Mike Evans (Achilles) and Deommodore Lenoir (knee) are injury concerns."
+"note": "49ers have drifted from −12.5 to −10.5, toward our projection. San Francisco has clinched the NFC West but is chasing the No. 1 seed; Mike Evans (Achilles) and Deommodore Lenoir (knee) are injury concerns."
 },
 {
 "market": "Total",
@@ -174,7 +161,8 @@
 "proj": "44.5 points",
 "gap": 3.0,
 "z": 0.22,
-"prob": 58.6
+"prob": 58.6,
+"note": "No new injury news found; total up a point from the opener toward our projection."
 },
 {
 "market": "Total",
@@ -207,16 +195,6 @@
 "prob": 57.8
 },
 {
-"market": "Total",
-"game": "DET @ MIN",
-"pick": "Under 45.5",
-"line": 45.5,
-"proj": "42.8 points",
-"gap": 2.7,
-"z": 0.2,
-"prob": 58.0
-},
-{
 "market": "Spread",
 "game": "NO @ TB",
 "qbs": "Spencer Rattler vs Baker Mayfield",
@@ -242,13 +220,13 @@
 },
 {
 "market": "Total",
-"game": "IND @ TEN",
-"pick": "Over 47.5",
-"line": 47.5,
-"proj": "49.3 points",
-"gap": 1.8,
+"game": "DET @ MIN",
+"pick": "Under 44.5",
+"line": 44.5,
+"proj": "42.8 points",
+"gap": 1.7,
 "z": 0.13,
-"prob": 55.3
+"prob": 55.1
 },
 {
 "market": "Spread",
@@ -281,18 +259,6 @@
 "gap": 1.7,
 "z": 0.12,
 "prob": 54.9
-},
-{
-"market": "Spread",
-"game": "JAX @ HOU",
-"qbs": "Quinn Ewers vs C.J. Stroud",
-"qb_adj": 3.3,
-"pick": "JAX +3.5",
-"line": 3.5,
-"proj": "HOU by 2.0",
-"gap": 1.5,
-"z": 0.11,
-"prob": 54.4
 },
 {
 "market": "Spread",
@@ -340,6 +306,18 @@
 },
 {
 "market": "Spread",
+"game": "JAX @ HOU",
+"qbs": "Quinn Ewers vs C.J. Stroud",
+"qb_adj": 3.3,
+"pick": "JAX +3",
+"line": 3.0,
+"proj": "HOU by 2.0",
+"gap": 1.0,
+"z": 0.08,
+"prob": 51.9
+},
+{
+"market": "Spread",
 "game": "SEA @ PHI",
 "qbs": "Sam Darnold vs Joe Milton III",
 "qb_adj": -2.5,
@@ -349,6 +327,16 @@
 "gap": 0.9,
 "z": 0.07,
 "prob": 53.7
+},
+{
+"market": "Total",
+"game": "IND @ TEN",
+"pick": "Over 48.5",
+"line": 48.5,
+"proj": "49.3 points",
+"gap": 0.8,
+"z": 0.06,
+"prob": 52.4
 },
 {
 "market": "Spread",
@@ -420,25 +408,37 @@
 "gap": 0.3,
 "z": 0.02,
 "prob": 50.9
+},
+{
+"market": "Spread",
+"game": "IND @ TEN",
+"qbs": "Anthony Richardson vs Cam Ward",
+"qb_adj": 0.7,
+"pick": "IND -1.5",
+"line": -1.5,
+"proj": "IND by 1.6",
+"gap": 0.1,
+"z": 0.01,
+"prob": 52.1
 }
 ],
 "stories": {
 "SF @ LAC": "Thursday night. San Francisco (12-1) has clinched the NFC West and holds the NFC's No. 1 seed, one game ahead of Chicago (11-2). WR Mike Evans (Achilles) and CB Deommodore Lenoir (knee) missed Monday's practice. The Chargers (2-11) are eliminated and fired offensive coordinator Mike McDaniel, but routed the Raiders 41-18 in Week 14. Brock Purdy vs. Justin Herbert, both on short rest.",
-"SEA @ PHI": "Saturday, 5 p.m. ET. Seattle (8-5) holds the NFC's No. 7 seed after a 38-10 rout of the Giants. Philadelphia (4-9) is eliminated and was shut out 27-0 by the Colts; Nick Sirianni confirmed Tuesday that Joe Milton III stays the starter, saying Tanner McKee came in late only because of the score. Jalen Hurts is out for the season (blood clots). Early forecast around 41\u00b0F with little wind.",
+"SEA @ PHI": "Saturday, 5 p.m. ET. Seattle (8-5) holds the NFC's No. 7 seed after a 38-10 rout of the Giants. Philadelphia (4-9) is eliminated and was shut out 27-0 by the Colts; Nick Sirianni confirmed Tuesday that Joe Milton III stays the starter, saying Tanner McKee came in late only because of the score. Jalen Hurts is out for the season (blood clots). Early forecast around 41°F with little wind.",
 "CHI @ BUF": "Saturday night. Chicago (11-2, NFC No. 2 seed) visits Buffalo (11-2, AFC No. 1 seed), which won 40-37 at Green Bay and can move toward clinching the AFC East. Bears TE Colston Loveland (MCL) is expected out and LB Devin Bush (knee) was carted off in Week 14; RB D'Andre Swift is trending toward playing. Forecast: near freezing at kickoff, falling into the upper 20s, light wind.",
 "CIN @ CAR": "Cincinnati (9-4) now leads the AFC North after Pittsburgh lost Monday night, and holds the AFC's No. 4 seed. Carolina (7-6) leads the NFC South after scoring 52 on New Orleans. Joe Burrow vs. Bryce Young; the total has jumped 4 points since opening.",
 "MIA @ GB": "Green Bay (7-6) lost 40-37 to Buffalo and sits ninth in the NFC, a game behind Seattle for the last wild-card spot. TE Tucker Kraft suffered a significant MCL tear and is likely out for the season. Miami (1-12) is eliminated and starts Kyle McCord.",
-"JAX @ HOU": "Jacksonville (9-4) beat Pittsburgh 27-9 Monday night and clinches a second straight AFC South title with a win in Houston, but Trevor Lawrence self-reported concussion symptoms after the game, entered the protocol and is considered a long shot to play; Quinn Ewers would start. WR Parker Washington (shoulder) is expected back. Houston (5-8) is nearly out of the race. C.J. Stroud starts for the Texans.",
+"JAX @ HOU": "Jacksonville (9-4) beat Pittsburgh 27-9 Monday night and clinches a second straight AFC South title with a win in Houston, but Trevor Lawrence is in the concussion protocol; Liam Coen said Wednesday he is getting better each day and attending meetings, but the short week makes playing a long shot, and Quinn Ewers would start. WR Parker Washington (shoulder) is set to practice fully. Houston (5-8) is nearly out of the race. C.J. Stroud starts for the Texans.",
 "CLE @ NYG": "Cleveland (8-5) holds the AFC's No. 6 seed after beating Atlanta. The Giants (7-5-1) still lead the NFC East despite a 38-10 loss at Seattle. Shedeur Sanders vs. J.J. McCarthy; Browns RB Quinshon Judkins (concussion protocol) is reported doubtful, and WR Denzel Boston is also in the protocol.",
-"BAL @ PIT": "AFC North rivalry. Pittsburgh (8-5) lost 27-9 at Jacksonville Monday night, ending a six-game winning streak and dropping behind Cincinnati; Mason Rudolph's offense didn't score a touchdown. Baltimore (4-9) is on Jacoby Brissett, with Lamar Jackson (thumb) now expected to miss the rest of the regular season. Forecast: about 42\u00b0F, light wind, slight chance of rain.",
-"NO @ TB": "Tampa Bay (5-8) edged Baltimore 33-32 and is still alive in the NFC South chase at roughly 10% playoff odds. New Orleans (3-10) allowed 52 points to Carolina in Week 14. Spencer Rattler vs. Baker Mayfield.",
-"IND @ TEN": "AFC South, two teams out of the race. Indianapolis (4-9) is coming off a 27-0 shutout at Philadelphia in which Anthony Richardson threw three touchdowns, but CB Sauce Gardner (neck) is out. Tennessee (2-11) is eliminated; Cam Ward starts. The line is hovering around a pick'em.",
+"BAL @ PIT": "AFC North rivalry. Pittsburgh (8-5) lost 27-9 at Jacksonville Monday night, ending a six-game winning streak and dropping behind Cincinnati; Mason Rudolph's offense didn't score a touchdown. Baltimore (4-9) is on Jacoby Brissett, with Lamar Jackson (thumb) now expected to miss the rest of the regular season, and edge rusher Trey Hendrickson (elbow) missed Wednesday's practice. Forecast: about 42°F, light wind, slight chance of rain.",
+"NO @ TB": "Tampa Bay (5-8) edged Baltimore 33-32 and is still alive in the NFC South chase at roughly 10% playoff odds; RB Bucky Irving (ankle) missed Wednesday's practice for personal reasons. New Orleans (3-10) allowed 52 points to Carolina in Week 14, and Spencer Rattler starts with Tyler Shough (shoulder) out. Rattler vs. Baker Mayfield.",
+"IND @ TEN": "AFC South, two teams out of the race. Indianapolis (4-9) is coming off a 27-0 shutout at Philadelphia in which Anthony Richardson threw three touchdowns, but CB Sauce Gardner (neck) and WR Alec Pierce (heel) are on injured reserve. Tennessee (2-11) is eliminated; Cam Ward starts. The Colts are now slight road favorites.",
 "ATL @ WAS": "Washington (6-6-1) beat Houston in overtime and is chasing the Giants in the NFC East; Jayden Daniels' workload is worth watching after a light Week 14. Atlanta (3-10) lost 27-13 at Cleveland with Andy Dalton at quarterback.",
-"NYJ @ ARI": "The Jets (4-9) lost 24-22 to Denver with Geno Smith. Arizona (4-9) is eliminated and coming off its bye; its depth chart lists rookie Carson Beck (back spasms) as QB1 ahead of Kedon Slovis, who won his first start, but the team hasn't confirmed a starter. RB Jeremiah Love is expected back.",
+"NYJ @ ARI": "The Jets (4-9) lost 24-22 to Denver with Geno Smith. Arizona (4-9) is eliminated and coming off its bye; Mike LaFleur named Kedon Slovis, who won his first start with 309 yards and three touchdowns against Philadelphia, the starter Wednesday, keeping rookie Carson Beck (back) as the backup. RB Jeremiah Love is expected back.",
 "DAL @ LA": "Dallas (5-8) is coming off its bye and is a long shot. The Rams (7-6) lost 27-12 at San Francisco and sit eighth in the NFC, a game out of the last wild-card spot. Matthew Stafford is playing through a UCL sprain in his throwing elbow and is expected to start against Dak Prescott.",
 "DEN @ LV": "Denver (10-3) leads the AFC West and holds the AFC's No. 2 seed after a 24-22 win over the Jets. Las Vegas (5-8) was routed 41-18 by the Chargers and is all but eliminated; rookie Fernando Mendoza starts.",
-"DET @ MIN": "Sunday night, NFC North showdown between two 10-3 teams chasing Chicago (11-2). Dan Campbell expects RB Jahmyr Gibbs (ankle) to return, but Detroit's offensive line is thin: LT Penei Sewell is on injured reserve, RT Blake Miller is out for weeks and backup Devin Cochran is likely out for the season. S Chuck Clark faces a one-game suspension. Minnesota leads the NFL with 47 sacks and has 10 days of rest. Jared Goff vs. Kirk Cousins indoors.",
-"NE @ KC": "Monday night. Kansas City (9-4) lost 30-20 at Cincinnati and trails Denver in the AFC West; Patrick Mahomes pulled his left hamstring but expects to play, with Justin Fields behind him. New England (7-6) sits just outside the AFC field with Drake Maye out at least six weeks; Tommy DeVito (ribs) missed Tuesday's practice but the Patriots are reported confident he will start, with rookie Behren Morton behind him. Early forecast: about 55\u00b0F with 16 mph wind."
+"DET @ MIN": "Sunday night, NFC North showdown between two 10-3 teams chasing Chicago (11-2). Dan Campbell expects RB Jahmyr Gibbs (ankle) to return, but Detroit's offensive line is thin: LT Penei Sewell is on injured reserve, RT Blake Miller is out for weeks and backup Devin Cochran is likely out for the season. S Chuck Clark faces a one-game suspension. Vikings TE T.J. Hockenson (illness, chest) missed Wednesday's practice. Minnesota leads the NFL with 47 sacks and has 10 days of rest. Jared Goff vs. Kirk Cousins indoors.",
+"NE @ KC": "Monday night. Kansas City (9-4) lost 30-20 at Cincinnati and trails Denver in the AFC West; Patrick Mahomes pulled his left hamstring but expects to play, with Justin Fields behind him. New England (7-6) sits just outside the AFC field with Drake Maye out at least six weeks and WR A.J. Brown (hamstring) out for the regular season; Tommy DeVito (ribs) is expected to start, with rookie Behren Morton behind him. Early forecast: about 55°F with 16 mph wind."
 },
 "moves": {
 "SF @ LAC": {
@@ -447,7 +447,7 @@
 "to": 47.5,
 "tn": 50.5,
 "early": 13.5,
-"read": "Opened 49ers \u221212.5, touched \u221213.5 early Monday, and has now slid to \u221210.5, so the money since Monday has come on the Chargers; that's toward our projection (SF by 7.6). The total is up 3 to 50.5, away from our projection (46.5). No injury news explains either move."
+"read": "Opened 49ers −12.5, touched −13.5 early Monday, and has now slid to −10.5, so the money since Monday has come on the Chargers; that's toward our projection (SF by 7.6). The total is up 3 to 50.5, away from our projection (46.5). No injury news explains either move."
 },
 "SEA @ PHI": {
 "so": 8.5,
@@ -455,7 +455,7 @@
 "to": 38.5,
 "tn": 39.5,
 "early": 7.5,
-"read": "Seahawks \u22128.5 opened and is now \u221211.5, a 3-point move past 10, with 81% of the early prediction-market money on Seattle. Philadelphia's 27-0 loss and quarterback questions likely drove it; Nick Sirianni has since confirmed Joe Milton III starts. The move has gone past our projection (SEA by 10.6). Total up a point."
+"read": "Seahawks −8.5 opened and is now −11.5, a 3-point move past 10, with 81% of the early prediction-market money on Seattle. Philadelphia's 27-0 loss and quarterback questions likely drove it; Nick Sirianni has since confirmed Joe Milton III starts. The move has gone past our projection (SEA by 10.6). Total up a point."
 },
 "CHI @ BUF": {
 "so": -2.5,
@@ -463,7 +463,7 @@
 "to": 53.5,
 "tn": 56.5,
 "early": -1.5,
-"read": "Bills moved from \u22122.5 to \u22123, onto the key number 3, with a Borgata book director reporting early public money on Buffalo and on the Over. That's toward our projection (BUF by 4.1). The total is up 3 to 56.5, away from our projection (52.1)."
+"read": "Bills moved from −2.5 to −3, onto the key number 3, with a Borgata book director reporting early public money on Buffalo and on the Over. That's toward our projection (BUF by 4.1). The total is up 3 to 56.5, away from our projection (52.1)."
 },
 "CIN @ CAR": {
 "so": 3.0,
@@ -471,7 +471,7 @@
 "to": 51.5,
 "tn": 55.5,
 "early": 3.5,
-"read": "Bengals went from \u22123 to \u22123.5, off the key number 3, which moves away from our projection (CIN by 2.0). The total has jumped 4 points to 55.5 after Carolina scored 52 on New Orleans, away from our projection (52.8)."
+"read": "Bengals went from −3 to −3.5, off the key number 3, which moves away from our projection (CIN by 2.0). The total has jumped 4 points to 55.5 after Carolina scored 52 on New Orleans, away from our projection (52.8)."
 },
 "MIA @ GB": {
 "so": -14.0,
@@ -479,15 +479,15 @@
 "to": 43.5,
 "tn": 42.5,
 "early": -14.5,
-"read": "Small move from Packers \u221214 to \u221213.5, likely tied to Tucker Kraft's season-ending MCL tear; toward our projection (GB by 13.2). The total slipped a point to 42.5 this morning with a breezy, cold early forecast in Green Bay."
+"read": "Small move from Packers −14 to −13.5, likely tied to Tucker Kraft's season-ending MCL tear; toward our projection (GB by 13.2). The total slipped a point to 42.5 this morning with a breezy, cold early forecast in Green Bay."
 },
 "JAX @ HOU": {
 "so": 1.5,
-"sn": -3.5,
+"sn": -3.0,
 "to": 47.5,
 "tn": 42.5,
 "early": 1.5,
-"read": "The biggest move of the week: Jaguars \u22122.5 has flipped to Texans \u22123.5, a 6-point swing across the key number 3, and the total fell 5 to 42.5, after Trevor Lawrence entered the concussion protocol and Quinn Ewers became the likely starter. Both moves are news-driven rather than sharp-vs-public; with Ewers in, our projection (HOU by 2.0) sits short of the new spread and above the new total."
+"read": "The biggest move of the week: Jaguars −1.5 flipped to Texans −3.5 after Trevor Lawrence entered the concussion protocol, and has now settled back to −3, the key number, as Liam Coen reported Lawrence improving daily. The total fell 5 to 42.5. Both moves are news-driven; with Quinn Ewers in, our projection (HOU by 2.0) sits short of the spread and above the total (44.2)."
 },
 "CLE @ NYG": {
 "so": -3.0,
@@ -495,7 +495,7 @@
 "to": 37.5,
 "tn": 41.5,
 "early": -3.0,
-"read": "Giants dipped to \u22122.5 on early Cleveland money, then returned to \u22123, the key number; that's away from our projection (NYG by 1.5). The total has now risen 4 from the 37.5 opener to 41.5, reaching our projection (41.8); no injury news explains it, though Browns RB Judkins and WR Boston are in the concussion protocol."
+"read": "Giants dipped to −2.5 on early Cleveland money, then returned to −3, the key number; that's away from our projection (NYG by 1.5). The total has now risen 4 from the 37.5 opener to 41.5, reaching our projection (41.8); no injury news explains it, though Browns RB Judkins and WR Boston are in the concussion protocol."
 },
 "BAL @ PIT": {
 "so": -3.0,
@@ -503,7 +503,7 @@
 "to": 40.5,
 "tn": 39.5,
 "early": -2.5,
-"read": "Steelers slipped off 3 to \u22122.5 after their 27-9 loss in Jacksonville, away from our projection (PIT by 7.5). The total fell from 40.5 to 38.5 with both offenses on backup quarterbacks, then ticked back up to 39.5 Wednesday as the forecast turned milder; that late uptick is toward our projection (45.1)."
+"read": "Steelers slipped off 3 to −2.5 after their 27-9 loss in Jacksonville, away from our projection (PIT by 7.5). The total fell from 40.5 to 38.5 with both offenses on backup quarterbacks, then ticked back up to 39.5 Wednesday as the forecast turned milder; that late uptick is toward our projection (45.1)."
 },
 "NO @ TB": {
 "so": -6.5,
@@ -511,15 +511,15 @@
 "to": 44.5,
 "tn": 42.5,
 "early": -6.0,
-"read": "Spread unchanged at Bucs \u22126.5. The total dropped 2 to 42.5 (bet365 still 45.5), away from our projection (45.2)."
+"read": "Spread unchanged at Bucs −6.5. The total dropped 2 to 42.5 (bet365 still 45.5), away from our projection (45.2)."
 },
 "IND @ TEN": {
 "so": -1.5,
-"sn": -1.5,
+"sn": 1.5,
 "to": 46.5,
-"tn": 47.5,
+"tn": 48.5,
 "early": -2.5,
-"read": "Essentially a pick'em: the consensus is back to Titans \u22121.5 after a brief flip to the Colts, which is away from our projection (IND by 1.6). The total is up a point from the 46.5 opener to 47.5 after touching 48.5, still short of our projection (49.3)."
+"read": "The consensus has flipped to the Colts −1.5, crossing zero from the Titans −1.5 opener, which is toward our projection (IND by 1.6) and now almost on it. The total is up 2 to 48.5, close to our projection (49.3). No injury news explains it; IND lost WR Alec Pierce to injured reserve, which if anything cuts the other way."
 },
 "ATL @ WAS": {
 "so": -5.5,
@@ -527,7 +527,7 @@
 "to": 40.5,
 "tn": 41.5,
 "early": -5.5,
-"read": "Spread unchanged at Commanders \u22125.5. The total rose a point to 41.5, toward our projection (44.5)."
+"read": "Spread unchanged at Commanders −5.5. The total rose a point to 41.5, toward our projection (44.5)."
 },
 "NYJ @ ARI": {
 "so": 3.0,
@@ -535,7 +535,7 @@
 "to": 45.5,
 "tn": 43.5,
 "early": 3.0,
-"read": "Jets have gone from \u22123 to \u22124.5, off the key number 3 and through 4, after Arizona's depth chart listed Carson Beck (back spasms) as QB1 ahead of Kedon Slovis. That's away from our projection (NYJ by 0.9). The total is down 2, also away from our projection (48.0)."
+"read": "Jets have gone from −3 to −4.5, off the key number 3 and through 4, after Arizona's depth chart listed Carson Beck as QB1. Wednesday's news that Kedon Slovis will start instead hadn't moved the number yet; Slovis is the engine's stronger option, so the line is now well away from our projection (ARI by 0.7). The total is down 2, also away from our projection (48.0)."
 },
 "DAL @ LA": {
 "so": -6.0,
@@ -543,7 +543,7 @@
 "to": 51.5,
 "tn": 51.5,
 "early": -6.5,
-"read": "Rams dropped from \u22126 to \u22123.5 (bet365 \u22124.5), moving toward the key number 3. Matthew Stafford's UCL sprain in his throwing elbow is the likely reason. The move is away from our projection (LA by 8.3), which doesn't account for the elbow."
+"read": "Rams dropped from −6 to −3.5 (bet365 −4.5), moving toward the key number 3. Matthew Stafford's UCL sprain in his throwing elbow is the likely reason. The move is away from our projection (LA by 8.3), which doesn't account for the elbow."
 },
 "DEN @ LV": {
 "so": 4.5,
@@ -551,15 +551,15 @@
 "to": 44.5,
 "tn": 45.5,
 "early": 4.5,
-"read": "Broncos have climbed from \u22124.5 to \u22127, landing on the key number 7, likely still reflecting the Raiders' 41-18 loss to the Chargers; no injury news found behind Wednesday's half-point. That's toward our projection (DEN by 7.4), which now sits almost on the line. The total rose a point to 45.5, toward our projection (46.7)."
+"read": "Broncos have climbed from −4.5 to −7, landing on the key number 7, likely still reflecting the Raiders' 41-18 loss to the Chargers; no injury news found behind Wednesday's half-point. That's toward our projection (DEN by 7.4), which now sits almost on the line. The total rose a point to 45.5, toward our projection (46.7)."
 },
 "DET @ MIN": {
 "so": -2.5,
 "sn": -4.5,
 "to": 46.5,
-"tn": 45.5,
+"tn": 44.5,
 "early": -2.5,
-"read": "Vikings went from \u22122.5 to \u22123.5 and now \u22124.5, past the key number 3 and away from our projection (MIN by 3.8). Detroit's offensive line is the likely reason: LT Penei Sewell is on injured reserve, RT Blake Miller is out for weeks and his replacement Devin Cochran is likely done for the season. Jahmyr Gibbs is expected to return, which hasn't stopped the move. The total dipped a point, toward our projection (42.8)."
+"read": "Vikings went from −2.5 to −4.5, past the key number 3 and away from our projection (MIN by 3.8). Detroit's offensive line is the likely reason: LT Penei Sewell is on injured reserve, RT Blake Miller is out for weeks and his replacement Devin Cochran is likely done for the season. The total is now down 2 from the opener to 44.5, toward our projection (42.8); Vikings TE T.J. Hockenson missed Wednesday's practice with an illness."
 },
 "NE @ KC": {
 "so": -10.5,
@@ -567,7 +567,7 @@
 "to": 39.5,
 "tn": 37.5,
 "early": -9.5,
-"read": "Spread steady at Chiefs \u221210.5 despite Mahomes' hamstring, likely because DeVito's ribs could force rookie Behren Morton into the start. The total has now dropped 2 to 37.5, away from our projection (40.9); the 16 mph wind in the early Kansas City forecast and the Patriots' quarterback uncertainty are the likely reasons."
+"read": "Spread steady at Chiefs −10.5 despite Mahomes' hamstring, as New England's quarterback situation (Tommy DeVito's ribs) and A.J. Brown's season-ending hamstring injury offset it. The total has dropped 2 to 37.5, away from our projection (40.9); the 16 mph wind in the early Kansas City forecast is a likely reason."
 }
 }
 }
