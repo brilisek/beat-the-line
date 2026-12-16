@@ -26,6 +26,20 @@ a{color:inherit}
 </style>
 </head>
 <body>
+<style>
+.rec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media(max-width:560px){.rec{grid-template-columns:minmax(0,1fr)}}
+.rec div{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--field2)}
+.rec small{display:block;font-size:12px;color:var(--mute)}
+.rec b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:34px;line-height:1.05}
+.rec span{font-size:13px;color:var(--mute)}
+.rtw{overflow-x:auto}
+.rt{width:100%;border-collapse:collapse;font-size:14px}
+.rt th,.rt td{padding:7px 10px;border-top:1px solid var(--line);text-align:start;vertical-align:top}
+.rt thead th{font-size:12px;color:var(--mute);font-weight:600}
+.rt .w{color:light-dark(#0b6b34,#5fd08f);font-weight:700}.rt .l{color:var(--acc2);font-weight:700}.rt .p{color:var(--mute);font-weight:700}
+.rt small{display:block;color:var(--mute);font-size:12px}
+</style>
 
 <style>
 header{background:var(--field);color:var(--chalk);padding:22px 0 26px;background-image:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),rgba(255,255,255,.09) calc(10% - 2px) 10%)}
@@ -121,6 +135,15 @@ header p{margin:8px 0 0;max-width:64ch;opacity:.92}
   </div>
 </section>
 
+<section>
+  <div class="wrap">
+    <h2>Track record</h2>
+    <p class="lede">Every finished playoff game, graded against the line and total shown here at the last refresh before kickoff. The pick is whichever side our cover chance favored, however slightly. Pushes don't count toward the percentages.</p>
+    <div class="rec" id="rec"></div>
+    <div class="rtw"><table class="rt"><thead><tr><th>Game</th><th>Final</th><th>Line pick</th><th>Over/under pick</th></tr></thead><tbody id="rtb"></tbody></table></div>
+  </div>
+</section>
+
 <style>
 .how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 @media(max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
@@ -147,19 +170,19 @@ footer{padding:20px 0 40px;font-size:13px;color:var(--mute)}
     </div>
   </div>
 </section>
-<footer><div class="wrap">Data as of Sun Dec 13, 2026. Lines: FanDuel via CBS Sports and Yahoo; openers via VegasInsider and CBS Sports; betting splits via Cleatz. Ratings: 2026 scores-only ratings (College Athlete Insider, through Dec. 5) and SP+ (CFB Update). Players and availability: Athlon, NewsOn6, The Ozark Edge opt-out tracker, Sportsbetting Dime, Review-Journal, Yahoo. Your line changes are not saved.</div></footer>
+<footer><div class="wrap">Data as of Wed Dec 16, 2026, 9:40 a.m. ET. Lines: VegasInsider consensus and ESPN/DraftKings (Dec 15); earlier lines FanDuel via CBS Sports and Yahoo; openers via VegasInsider and CBS Sports; betting splits via Cleatz. Ratings: 2026 scores-only ratings (College Athlete Insider, through Dec. 5) and SP+ (CFB Update). Players and availability: Bleacher Report, AP, Athlon, NewsOn6, The Ozark Edge opt-out tracker, Sportsbetting Dime, Review-Journal, Yahoo. Your line changes are not saved.</div></footer>
 
 <script>
 {
-const D={"R":{"UGA":22.1,"ND":19.9,"WAKE":18.9,"MIA":17.0,"TEX":13.2,"UTAH":13.7,"IND":12.3,"TENN":9.7,"IOWA":11.6,"TTU":10.0,"BYU":10.2,"BOISE":7.0},"SO":{"UGA":[22.1,11.9,10.2],"ND":[19.9,9.8,10.2],"WAKE":[18.9,11.0,8.0],"MIA":[17.3,12.7,4.6],"TEX":[14.2,4.6,9.6],"UTAH":[13.7,9.1,4.6],"IND":[12.8,3.6,9.1],"TENN":[12.2,3.3,8.9],"IOWA":[11.6,1.6,10.0],"TTU":[10.3,7.8,2.5],"BYU":[10.2,3.2,7.0],"BOISE":[7.2,6.1,1.1]},"SP":{"UGA":[36.0,42.3,7.0],"ND":[25.4,39.0,15.1],"WAKE":[25.4,40.4,16.4],"MIA":[24.7,42.2,18.4],"TEX":[23.0,32.8,11.1],"UTAH":[23.8,41.4,17.5],"IND":[22.9,33.9,10.4],"TENN":[23.7,33.0,10.9],"IOWA":[20.3,30.8,11.2],"TTU":[21.1,38.8,19.4],"BYU":[20.5,34.4,15.3],"BOISE":[14.7,39.0,25.6]},"sim":{"UGA":{"semi":75.8,"final":48.0,"champ":30.3},"ND":{"semi":72.5,"final":45.5,"champ":23.5},"WAKE":{"semi":68.0,"final":32.9,"champ":18.3},"MIA":{"semi":43.3,"final":21.4,"champ":9.5},"TEX":{"semi":25.9,"final":9.0,"champ":3.6},"UTAH":{"semi":46.2,"final":18.9,"champ":6.9},"IND":{"semi":12.5,"final":4.9,"champ":1.9},"TENN":{"semi":13.5,"final":5.0,"champ":1.4},"IOWA":{"semi":14.0,"final":5.8,"champ":1.8},"TTU":{"semi":10.5,"final":3.4,"champ":1.0},"BYU":{"semi":11.7,"final":3.9,"champ":1.3},"BOISE":{"semi":6.2,"final":1.3,"champ":0.4}},"qf":{"IND/BYU":{"IND":9.8,"BYU":11.9},"TENN/IOWA":{"TENN":10.2,"IOWA":8.3},"TEX/BOISE":{"TEX":5.7,"BOISE":11.9},"MIA/TTU":{"MIA":-3.3,"TTU":3.7}},"games":[{"h":"BYU","a":"IND","ko":"2026-12-19T01:00:00Z","sp":-1.5,"tot":43.5,"so":2.5,"to":43.0,"mg":0.9,"tt":45.7,"ph":23.1,"pa":22.6,"pcov":48.5,"pover":55.8,"pwin":52.3},{"h":"TENN","a":"IOWA","ko":"2026-12-19T17:00:00Z","sp":-4.5,"tot":37.5,"so":-6.5,"to":37.5,"mg":1.1,"tt":41.0,"ph":22.3,"pa":18.7,"pcov":41.3,"pover":59.2,"pwin":52.8},{"h":"TEX","a":"BOISE","ko":"2026-12-19T20:30:00Z","sp":-20.5,"tot":51.5,"so":-21,"to":50.5,"mg":9.2,"tt":55.0,"ph":32.5,"pa":22.5,"pcov":23.3,"pover":59.2,"pwin":72.4},{"h":"MIA","a":"TTU","ko":"2026-12-20T00:30:00Z","sp":-6.5,"tot":64.5,"so":-6.5,"to":63.5,"mg":10.0,"tt":68.4,"ph":39.2,"pa":29.2,"pcov":58.9,"pover":60.3,"pwin":74.1}],"P":{"BASE":27.5,"HFA":3.0,"SDM":15.5,"SDT":15.0},"ADJ":{"TENN":[-2.5,"QB Faizon Brandon out (knee surgery); George MacIntyre starts"],"TEX":[-1.0,"RB Hollywood Smothers, LT Trevor Goosby, S Kobe Black, TE Nick Townsend and DT Hero Kanu out; some already missed games, so only part is new"],"IND":[-0.5,"QB Josh Hoover was banged up late in the season and the line has been shuffled"],"MIA":[-0.3,"WR Cam Vaughn entered the transfer portal"],"TTU":[-0.3,"WR Tristian Gentry entered the transfer portal"],"BOISE":[-0.2,"CB Cam Jamerson and WR Kamryn Jones entered the transfer portal"],"IOWA":[0.0,"RB Kamari Moulton out for the season (already missing); DB Tyler Brown questionable"]}};
+const D={"R":{"UGA":22.1,"ND":19.9,"WAKE":18.9,"MIA":17.0,"TEX":13.2,"UTAH":13.7,"IND":12.3,"TENN":9.7,"IOWA":11.6,"TTU":10.0,"BYU":10.2,"BOISE":7.0},"SO":{"UGA":[22.1,11.9,10.2],"ND":[19.9,9.8,10.2],"WAKE":[18.9,11.0,8.0],"MIA":[17.3,12.7,4.6],"TEX":[14.2,4.6,9.6],"UTAH":[13.7,9.1,4.6],"IND":[12.8,3.6,9.1],"TENN":[12.2,3.3,8.9],"IOWA":[11.6,1.6,10.0],"TTU":[10.3,7.8,2.5],"BYU":[10.2,3.2,7.0],"BOISE":[7.2,6.1,1.1]},"SP":{"UGA":[36.0,42.3,7.0],"ND":[25.4,39.0,15.1],"WAKE":[25.4,40.4,16.4],"MIA":[24.7,42.2,18.4],"TEX":[23.0,32.8,11.1],"UTAH":[23.8,41.4,17.5],"IND":[22.9,33.9,10.4],"TENN":[23.7,33.0,10.9],"IOWA":[20.3,30.8,11.2],"TTU":[21.1,38.8,19.4],"BYU":[20.5,34.4,15.3],"BOISE":[14.7,39.0,25.6]},"sim":{"UGA":{"semi":75.8,"final":48.0,"champ":30.3},"ND":{"semi":72.5,"final":45.5,"champ":23.5},"WAKE":{"semi":68.0,"final":32.9,"champ":18.3},"MIA":{"semi":43.3,"final":21.4,"champ":9.5},"TEX":{"semi":25.9,"final":9.0,"champ":3.6},"UTAH":{"semi":46.2,"final":18.9,"champ":6.9},"IND":{"semi":12.5,"final":4.9,"champ":1.9},"TENN":{"semi":13.5,"final":5.0,"champ":1.4},"IOWA":{"semi":14.0,"final":5.8,"champ":1.8},"TTU":{"semi":10.5,"final":3.4,"champ":1.0},"BYU":{"semi":11.7,"final":3.9,"champ":1.3},"BOISE":{"semi":6.2,"final":1.3,"champ":0.4}},"qf":{"IND/BYU":{"IND":9.8,"BYU":11.9},"TENN/IOWA":{"TENN":10.2,"IOWA":8.3},"TEX/BOISE":{"TEX":5.7,"BOISE":11.9},"MIA/TTU":{"MIA":-3.3,"TTU":3.7}},"games":[{"h":"BYU","a":"IND","ko":"2026-12-19T01:00:00Z","sp":-1.5,"tot":43.5,"so":2.5,"to":43.0,"mg":0.9,"tt":45.7,"ph":23.1,"pa":22.6,"pcov":48.5,"pover":55.8,"pwin":52.3},{"h":"TENN","a":"IOWA","ko":"2026-12-19T17:00:00Z","sp":-4.0,"tot":36.5,"so":-6.5,"to":37.5,"mg":1.1,"tt":41.0,"ph":22.3,"pa":18.7,"pcov":42.6,"pover":61.8,"pwin":52.8},{"h":"TEX","a":"BOISE","ko":"2026-12-19T20:30:00Z","sp":-20.5,"tot":51.5,"so":-21,"to":50.5,"mg":9.2,"tt":55.0,"ph":32.5,"pa":22.5,"pcov":23.3,"pover":59.2,"pwin":72.4},{"h":"MIA","a":"TTU","ko":"2026-12-20T00:30:00Z","sp":-7.0,"tot":64.5,"so":-6.5,"to":63.5,"mg":10.0,"tt":68.4,"ph":39.2,"pa":29.2,"pcov":57.7,"pover":60.3,"pwin":74.1}],"P":{"BASE":27.5,"HFA":3.0,"SDM":15.5,"SDT":15.0},"ADJ":{"TENN":[-2.5,"QB Faizon Brandon out (knee surgery); George MacIntyre starts"],"TEX":[-1.0,"RB Hollywood Smothers, LT Trevor Goosby, S Kobe Black, TE Nick Townsend and DT Hero Kanu out; some already missed games, so only part is new"],"IND":[-0.5,"QB Josh Hoover was banged up late in the season and the line has been shuffled"],"MIA":[-0.3,"WR Cam Vaughn entered the transfer portal"],"TTU":[-0.3,"WR Tristian Gentry entered the transfer portal"],"BOISE":[-0.2,"CB Cam Jamerson and WR Kamryn Jones entered the transfer portal"],"IOWA":[0.0,"RB Kamari Moulton out for the season (already missing); DB Tyler Brown questionable"]},"done":[]};
 const T={
 UGA:{n:'Georgia',s:1,rec:'12-1',how:'SEC champion (beat Texas 34-17)',coach:'Kirby Smart',pp:'42.4',pa:'13.1',pl:['QB Gunner Stockton runs an offense scoring 42.4 points a game','RB Chauncey Bowens','Defense allows 13.1 points a game'],out:[]},
 UTAH:{n:'Utah',s:2,rec:'13-0',how:'Big 12 champion, only unbeaten FBS team',coach:'Morgan Scalley (first season)',pl:['QB Devon Dampier: Heisman candidate with 45 total touchdowns in 13 games','Dampier had 495 yards and 5 touchdowns in the 34-33 Big 12 title win over Texas Tech'],out:[]},
 ND:{n:'Notre Dame',s:3,rec:'11-1',how:'At-large; top-10 in scoring offense and defense',coach:'Marcus Freeman',pl:['QB CJ Carr','Beat Miami in South Bend; lost only once'],out:[]},
-WAKE:{n:'Wake Forest',s:4,rec:'12-1',how:'ACC champion, first title in 20 years',coach:'Jake Dickert',pp:'42.6',pl:['QB Gio Lopez: 3,123 passing yards, 25 touchdowns','Offense averages 42.6 points a game','WR Carlos Hernandez'],out:[]},
-TEX:{n:'Texas',s:5,rec:'10-3',how:'At-large; lost SEC title game to Georgia',coach:'Steve Sarkisian',pa:'17.0',ypp:'4.4',pl:['QB Arch Manning','Run defense allows 2.95 yards a carry and 100.8 rushing yards a game under new coordinator Will Muschamp','Won six straight before the SEC title loss'],out:['RB Hollywood Smothers (knee)','LT Trevor Goosby (knee, season)','S Kobe Black (knee, season)','TE Nick Townsend (knee, season)','DT Hero Kanu (arm, season)','LB Ty’Anthony Smith and CB Wardell Mack (transfer portal)']},
+WAKE:{n:'Wake Forest',s:4,rec:'12-1',how:'ACC champion, first title in 20 years',coach:'Interim coach Justin Kramer (Jake Dickert left for Michigan)',pp:'42.6',pl:['QB Gio Lopez: 3,123 passing yards, 25 touchdowns','Offense averages 42.6 points a game','WR Carlos Hernandez'],out:[]},
+TEX:{n:'Texas',s:5,rec:'10-3',how:'At-large; lost SEC title game to Georgia',coach:'Steve Sarkisian',pa:'17.0',ypp:'4.4',pl:['QB Arch Manning (minor clavicle issue; Sarkisian says he is fine)','Run defense allows 2.95 yards a carry and 100.8 rushing yards a game under new coordinator Will Muschamp','Won six straight before the SEC title loss'],out:['RB Hollywood Smothers (knee)','LT Trevor Goosby (knee, season)','S Kobe Black (knee, season)','TE Nick Townsend (knee, season)','DT Hero Kanu (arm, season)','LB Ty’Anthony Smith and CB Wardell Mack (transfer portal)']},
 TENN:{n:'Tennessee',s:6,rec:'10-2',how:'At-large',coach:'Josh Heupel',pa:'14.0',pl:['QB George MacIntyre starts in place of the injured Faizon Brandon','RB DeSean Bishop: 1,215 rushing yards','Nation-leading 51 sacks, a program record'],out:['QB Faizon Brandon (knee surgery)','S Edrees Farooq (knee)']},
-MIA:{n:'Miami',s:7,rec:'11-2',how:'At-large; lost ACC title game to Wake Forest',pp:'41.9',pl:['QB Darian Mensah and WR Malachi Toney lead the No. 3 scoring offense (41.9 a game)','Run defense ranked second nationally'],out:['WR Cam Vaughn (transfer portal)','RB CharMar Brown and WR Joshua Moore (out since September)']},
+MIA:{n:'Miami',s:7,rec:'11-2',how:'At-large; lost ACC title game to Wake Forest',pp:'41.9',pl:['QB Darian Mensah and WR Malachi Toney lead the No. 3 scoring offense (41.9 a game)','Run defense ranked second nationally','Coach Mario Cristobal, who in this site’s humble opinion is an idiot (not factored into the projection)'],out:['WR Cam Vaughn (transfer portal)','RB CharMar Brown and WR Joshua Moore (out since September)']},
 BYU:{n:'BYU',s:8,rec:'10-2',how:'At-large; first CFP appearance',pa:'18.7',pl:['QB Bear Bachmeier: 266.7 total yards a game','RB LJ Martin is back to full strength','13-0 in Provo over the last two seasons; beat Notre Dame'],out:[]},
 IND:{n:'Indiana',s:9,rec:'11-2',how:'Big Ten champion; defending national champion',coach:'Curt Cignetti',pa:'14.4',pl:['QB Josh Hoover was banged up late in the season','WRs Charlie Becker and Nick Marsh','Defense allows 14.4 points a game and led the Big Ten with 40 sacks'],out:[]},
 TTU:{n:'Texas Tech',s:10,rec:'11-2',how:'At-large; lost Big 12 title game 34-33 to Utah',coach:'Joey McGuire',pp:'37.8',pl:['QB Thomas Castellanos: 5-1 since taking over, 33+ points in five of his last six','RB J’Koby Williams: 1,243 rushing yards','45 sacks'],out:['WR Tristian Gentry (transfer portal)']},
@@ -169,11 +192,11 @@ const META={
 'IND@BYU':{v:'LaVell Edwards Stadium, Provo',tv:'ESPN',next:'Georgia',story:'Defending national champion Indiana won the Big Ten but was seeded ninth, costing it a home game, and Curt Cignetti has said he is unhappy about it. BYU makes its first CFP appearance and is 13-0 at home over the last two years. It is the tightest game of the round by the line.',
   read:'The line flipped from Indiana −2.5 to BYU −1.5 even though about 93% of the money was on Indiana. A move against lopsided betting usually means sharp money on the other side, and Josh Hoover’s health is a likely factor. It moved toward our projection (BYU by 0.9).'},
 'IOWA@TENN':{v:'Neyland Stadium, Knoxville',tv:'ABC/ESPN',next:'Notre Dame (Cotton Bowl, Jan. 1)',story:'Two of the country’s best defenses: Iowa allows the fewest points in the nation and Tennessee leads it in sacks. Tennessee plays without starting quarterback Faizon Brandon, so George MacIntyre starts. Iowa is in the playoff for the first time; Tennessee is looking for its first CFP win.',
-  read:'Tennessee dropped from −6.5 to −4.5 once Brandon’s injury was confirmed, so the move is quarterback news rather than betting. The total held at 37.5, the lowest of the round. It moved toward our projection (Tennessee by 1.1).'},
+  read:'Tennessee dropped from −6.5 to −4 (some books −4.5) once Brandon’s injury was confirmed, so the move is mostly quarterback news rather than betting. The total slipped from 37.5 to 36.5, the lowest of the round. Both moves went toward our projection (Tennessee by 1.1).'},
 'BOISE@TEX':{v:'DKR–Texas Memorial Stadium, Austin',tv:'TNT/truTV/TBS',next:'Wake Forest',story:'Texas lost the SEC title game to Georgia but has one of the nation’s best defenses and won six straight before that. Boise State, the Pac-12 champion, wants to run the ball, straight into a Texas run defense allowing under 3 yards a carry. Texas is missing several starters, including its left tackle and leading running back.',
   read:'Barely moved: Texas −21 to −20.5, total up a point. This is the biggest gap on the board. Both this season’s scores and 2026 SP+ make Texas about a 9–11 point favorite at home, not 20. The market is likely pricing Texas’ talent and Boise’s weaker schedule more heavily than 2026 results do.'},
 'TTU@MIA':{v:'Hard Rock Stadium, Miami Gardens',tv:'TNT/truTV/TBS',next:'Utah',story:'The likely shootout: Miami scores 41.9 a game and Texas Tech 37.8, and the 64.5 total is the highest of the round. Texas Tech has gone 5-1 since switching to Thomas Castellanos at quarterback and nearly beat unbeaten Utah for the Big 12 title. Miami lost the ACC title game to Wake Forest.',
-  read:'Steady at Miami −6.5 (one opener had −7). The total rose a point with most bets on the over. Our projection (Miami by 10) is on the same side as the line, just bigger.'}};
+  read:'Miami edged from −6.5 to −7 (FanDuel −7.5), with the total steady at 64.5 after rising a point early with most bets on the over. Our projection (Miami by 10) is on the same side as the line, just bigger, so this move went toward it.'}};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ncdf=x=>{const t=1/(1+.2316419*Math.abs(x)),d=.3989423*Math.exp(-x*x/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p};
@@ -199,11 +222,28 @@ function card(g,i){
   <div class="pl">${[H,A].map((t,k)=>{const code=k?g.a:g.h;return `<div><h4>${esc(t.n)}: who matters</h4><ul>${t.pl.map(x=>`<li>${esc(x)}</li>`).join('')}${t.out.map(x=>`<li class="out">Out: ${esc(x)}</li>`).join('')}</ul>${D.ADJ[code]&&D.ADJ[code][0]?`<p style="font-size:12px;color:var(--mute);margin:6px 0 0">Rating adjusted ${D.ADJ[code][0]} for availability.</p>`:''}</div>`}).join('')}</div>
   <div class="calc"><label for="ln${i}">Your line on ${esc(H.n)}</label><input id="ln${i}" type="number" step="0.5" inputmode="decimal" value="${g.sp}" data-i="${i}"><span id="cv${i}"></span></div></div>`;
 }
-const G=D.games.slice().sort((a,b)=>Math.abs(b.mg+b.sp)-Math.abs(a.mg+a.sp));
-$('games').innerHTML=G.map(card).join('');
+const G=D.games.filter(g=>Date.now()<Date.parse(g.ko)+4*36e5).sort((a,b)=>Math.abs(b.mg+b.sp)-Math.abs(a.mg+a.sp));
+$('games').innerHTML=G.length?G.map(card).join(''):'<p class="lede">All first-round games are finished. See the track record below.</p>';
 function upd(i){const g=G[i],L=parseFloat($('ln'+i).value);if(isNaN(L))return;const p=1-ncdf((-L-g.mg)/SDM);$('cv'+i).innerHTML=`${esc(T[g.h].n)} cover <b>${pct(p)}</b> · ${esc(T[g.a].n)} <b>${pct(1-p)}</b>`}
 G.forEach((g,i)=>upd(i));
 document.addEventListener('input',e=>{if(e.target.dataset.i!==undefined)upd(+e.target.dataset.i)});
+
+function record(rows,emptyMsg){
+  const gr=r=>{const m=r.sh-r.sa,c=m+r.sp,pickH=r.pcov>=50,ls=c===0?'P':((c>0)===pickH?'W':'L');
+    const tp=r.sh+r.sa,ov=r.pover>=50,os=tp===r.tot?'P':((tp>r.tot)===ov?'W':'L');
+    const v=pickH?r.sp:-r.sp,lv=v===0?'pk':(v>0?'+'+v:String(v));
+    return {ls,os,lp:(pickH?r.hn:r.an)+' '+lv,op:(ov?'Over ':'Under ')+r.tot,tp}};
+  const t={l:[0,0,0],o:[0,0,0]},ix={W:0,L:1,P:2};
+  const G=rows.map(r=>{const g=gr(r);t.l[ix[g.ls]]++;t.o[ix[g.os]]++;return [r,g]});
+  const c=[t.l[0]+t.o[0],t.l[1]+t.o[1],t.l[2]+t.o[2]];
+  const pc=a=>a[0]+a[1]?(100*a[0]/(a[0]+a[1])).toFixed(1)+'%':'–';
+  const wl=a=>a[0]+'-'+a[1]+(a[2]?'-'+a[2]:'');
+  $('rec').innerHTML=[['Against the line',t.l],['Over/under',t.o],['Total (line + over/under)',c]].map(([n,a])=>`<div><small>${n}</small><b>${pc(a)}</b><span>${wl(a)}${a[2]?' (pushes not counted)':''}</span></div>`).join('');
+  const sym={W:'Win',L:'Loss',P:'Push'};
+  $('rtb').innerHTML=G.length?G.slice().sort((a,b)=>b[0].ko.localeCompare(a[0].ko)).map(([r,g])=>`<tr><td>${esc(r.an)} vs. ${esc(r.hn)}<small>${esc(r.lab)}</small></td><td>${esc(r.an)} ${r.sa}, ${esc(r.hn)} ${r.sh}<small>Total ${g.tp}</small></td><td><span class="${g.ls.toLowerCase()}">${sym[g.ls]}</span> ${esc(g.lp)}<small>${r.pcov>=50?r.pcov.toFixed(1):(100-r.pcov).toFixed(1)}% lean</small></td><td><span class="${g.os.toLowerCase()}">${sym[g.os]}</span> ${esc(g.op)}<small>${r.pover>=50?r.pover.toFixed(1):(100-r.pover).toFixed(1)}% lean, projected ${r.tt.toFixed(1)}</small></td></tr>`).join(''):`<tr><td colspan="4">${esc(emptyMsg)}</td></tr>`;
+}
+
+record(D.done.map(r=>({...r,an:T[r.a].n,hn:T[r.h].n})),'No playoff games finished yet. The first grade comes after Indiana at BYU on Friday night.');
 const QF=[['UGA','IND/BYU'],['UTAH','MIA/TTU'],['ND','TENN/IOWA'],['WAKE','TEX/BOISE']];
 $('qf').innerHTML=QF.map(([t,k])=>{const x=T[t];const opp=k.split('/');return `<div class="qc"><h3>No. ${x.s} ${esc(x.n)}</h3><span class="k">${esc(x.rec)} · ${esc(x.how)}${x.coach?' · '+esc(x.coach):''}</span><p>${x.pl.map(esc).join('. ')}.</p><div class="vs">${opp.map(o=>{const m=D.qf[k][o];return `<div><span>vs. ${esc(T[o].n)}</span><b>${m>=0?esc(x.n)+' by '+m.toFixed(1):esc(T[o].n)+' by '+(-m).toFixed(1)}</b></div>`}).join('')}</div><p style="font-size:13px;color:var(--mute)">Chance ${esc(x.n)} reaches the semifinal: ${D.sim[t].semi}%</p></div>`}).join('');
 const O=Object.entries(D.sim).sort((a,b)=>b[1].champ-a[1].champ);

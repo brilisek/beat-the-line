@@ -61,13 +61,27 @@ header p{margin:8px 0 0;max-width:66ch;opacity:.92}
 .how p{margin:0 0 14px;font-size:15px}
 footer{padding:20px 0 40px;font-size:13px;color:var(--mute)}
 </style>
+<style>
+.rec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media(max-width:560px){.rec{grid-template-columns:minmax(0,1fr)}}
+.rec div{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--field2)}
+.rec small{display:block;font-size:12px;color:var(--mute)}
+.rec b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:34px;line-height:1.05}
+.rec span{font-size:13px;color:var(--mute)}
+.rtw{overflow-x:auto}
+.rt{width:100%;border-collapse:collapse;font-size:14px}
+.rt th,.rt td{padding:7px 10px;border-top:1px solid var(--line);text-align:start;vertical-align:top}
+.rt thead th{font-size:12px;color:var(--mute);font-weight:600}
+.rt .w{color:light-dark(#0b6b34,#5fd08f);font-weight:700}.rt .l{color:var(--acc2);font-weight:700}.rt .p{color:var(--mute);font-weight:700}
+.rt small{display:block;color:var(--mute);font-size:12px}
+</style>
 </head>
 <body>
 <header>
   <div class="wrap">
     <nav><a href="index.html">← NFL board</a><a href="cfp.html">College Football Playoff →</a></nav>
     <h1>Bowl games</h1>
-    <p>Every non-playoff bowl of the 2026-27 season, from the Salute to Veterans Bowl on Dec. 15 to the Liberty Bowl on Jan. 2. Projections come from 2026 SP+ ratings, adjusted for quarterbacks and starters who are out, opted out or in the transfer portal.</p>
+    <p>Every non-playoff bowl of the 2026-27 season still to be played, through the Liberty Bowl on Jan. 2. Finished games move to the track record. Projections come from 2026 SP+ ratings, adjusted for quarterbacks and starters who are out, opted out or in the transfer portal.</p>
   </div>
 </header>
 
@@ -77,6 +91,15 @@ footer{padding:20px 0 40px;font-size:13px;color:var(--mute)}
     <p class="lede">Gap is how far our projection sits from the betting line, in points. Bowl rosters change fast with opt-outs and coaching moves, so check the news list under each game. Change the line in any game to see the cover chance there.</p>
     <div class="bar" role="group" aria-label="Sort games"><span>Sort by</span><button type="button" data-s="gap" aria-pressed="true">Biggest gap</button><button type="button" data-s="date" aria-pressed="false">Date</button></div>
     <div class="grid" id="games"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Track record</h2>
+    <p class="lede">Every finished bowl, graded against the line and total shown here at the last refresh before kickoff. The pick is whichever side our cover chance favored, however slightly. Pushes don't count toward the percentages.</p>
+    <div class="rec" id="rec"></div>
+    <div class="rtw"><table class="rt"><thead><tr><th>Game</th><th>Final</th><th>Line pick</th><th>Over/under pick</th></tr></thead><tbody id="rtb"></tbody></table></div>
   </div>
 </section>
 
@@ -104,44 +127,12 @@ footer{padding:20px 0 40px;font-size:13px;color:var(--mute)}
 <script>
 {
 const D={
-"made": "Tue Dec 15, 2026, 1:30 p.m. ET",
+"made": "Wed Dec 16, 2026, 9:40 a.m. ET",
 "P": {
 "SDM": 15.5,
 "SDT": 15.0
 },
 "games": [
-{
-"bowl": "Salute to Veterans Bowl",
-"ko": "2026-12-15T22:30:00Z",
-"v": "Cramton Bowl, Montgomery, AL",
-"tv": "ESPN",
-"a": "Kennesaw State",
-"h": "Tulsa",
-"sp": -6.5,
-"tot": 53.5,
-"src": "Consensus per VSiN (Dec 14); FanDuel showed Tulsa −4.5 to −7.5",
-"mg": 7.0,
-"tt": 56.4,
-"pcov": 51.3,
-"pover": 57.7,
-"final": null
-},
-{
-"bowl": "Frisco Football Classic",
-"ko": "2026-12-16T02:00:00Z",
-"v": "Ford Center at The Star, Frisco, TX",
-"tv": "ESPN",
-"a": "Buffalo",
-"h": "North Texas",
-"sp": -10.5,
-"tot": 58.5,
-"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
-"mg": 7.3,
-"tt": 57.5,
-"pcov": 41.8,
-"pover": 47.5,
-"final": null
-},
 {
 "bowl": "San Juan Bowl",
 "ko": "2026-12-17T00:30:00Z",
@@ -149,12 +140,12 @@ const D={
 "tv": "CBS Sports Network",
 "a": "South Alabama",
 "h": "Fresno State",
-"sp": -6.5,
+"sp": -4.0,
 "tot": 55.5,
-"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"src": "Consensus (DraftKings) via VegasInsider, Dec 15; FanDuel Fresno State −4.5; opened −6.5",
 "mg": 9.9,
 "tt": 65.4,
-"pcov": 58.7,
+"pcov": 64.8,
 "pover": 74.5,
 "final": null
 },
@@ -165,13 +156,13 @@ const D={
 "tv": "ESPN",
 "a": "UConn",
 "h": "Florida Atlantic",
-"sp": 6.5,
+"sp": 3.0,
 "tot": 65.5,
-"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"src": "Consensus (DraftKings) via VegasInsider, Dec 15; FanDuel UConn −2.5; opened UConn −6.5",
 "mg": 6.4,
-"tt": 72.1,
-"pcov": 79.7,
-"pover": 67.1,
+"tt": 72.2,
+"pcov": 72.8,
+"pover": 67.2,
 "final": null
 },
 {
@@ -181,13 +172,13 @@ const D={
 "tv": "ESPN",
 "a": "Alabama",
 "h": "Cincinnati",
-"sp": 15.5,
-"tot": 55.5,
-"src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
+"sp": 13.5,
+"tot": 54.5,
+"src": "Consensus (DraftKings) via VegasInsider, Dec 15; opened Alabama −15.5, total 55.5",
 "mg": -26.3,
-"tt": 64.4,
-"pcov": 24.3,
-"pover": 72.5,
+"tt": 64.5,
+"pcov": 20.4,
+"pover": 74.8,
 "final": null
 },
 {
@@ -219,7 +210,7 @@ const D={
 "mg": 5.3,
 "tt": 64.2,
 "pcov": 44.4,
-"pover": 71.8,
+"pover": 71.9,
 "final": null
 },
 {
@@ -265,9 +256,9 @@ const D={
 "tot": 50.5,
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 10.7,
-"tt": 46.4,
+"tt": 46.5,
 "pcov": 67.9,
-"pover": 39.4,
+"pover": 39.5,
 "final": null
 },
 {
@@ -281,9 +272,9 @@ const D={
 "tot": 53.5,
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 0.4,
-"tt": 59.0,
+"tt": 59.1,
 "pcov": 47.2,
-"pover": 64.4,
+"pover": 64.6,
 "final": null
 },
 {
@@ -299,7 +290,7 @@ const D={
 "mg": -0.2,
 "tt": 60.9,
 "pcov": 33.3,
-"pover": 68.8,
+"pover": 68.9,
 "final": null
 },
 {
@@ -313,9 +304,9 @@ const D={
 "tot": 65.5,
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 13.8,
-"tt": 67.5,
+"tt": 67.6,
 "pcov": 78.6,
-"pover": 55.4,
+"pover": 55.6,
 "final": null
 },
 {
@@ -329,9 +320,9 @@ const D={
 "tot": 41.5,
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC; FanDuel odds table showed total 42.5 vs details 41.5",
 "mg": -4.6,
-"tt": 42.7,
+"tt": 42.8,
 "pcov": 44.6,
-"pover": 53.3,
+"pover": 53.5,
 "final": null
 },
 {
@@ -361,9 +352,9 @@ const D={
 "tot": 52.5,
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 6.2,
-"tt": 51.1,
+"tt": 51.2,
 "pcov": 56.9,
-"pover": 46.4,
+"pover": 46.5,
 "final": null
 },
 {
@@ -409,9 +400,9 @@ const D={
 "tot": 49.5,
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 3.3,
-"tt": 51.2,
+"tt": 51.3,
 "pcov": 49.5,
-"pover": 54.6,
+"pover": 54.8,
 "final": null
 },
 {
@@ -489,9 +480,9 @@ const D={
 "tot": 44.5,
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 12.3,
-"tt": 41.2,
+"tt": 41.3,
 "pcov": 49.5,
-"pover": 41.4,
+"pover": 41.6,
 "final": null
 },
 {
@@ -523,7 +514,7 @@ const D={
 "mg": 3.6,
 "tt": 61.1,
 "pcov": 50.3,
-"pover": 64.4,
+"pover": 64.6,
 "final": null
 },
 {
@@ -537,9 +528,9 @@ const D={
 "tot": 49.5,
 "src": "FanDuel game page",
 "mg": -2.1,
-"tt": 54.3,
+"tt": 54.4,
 "pcov": 26.8,
-"pover": 62.7,
+"pover": 62.8,
 "final": null
 },
 {
@@ -555,7 +546,7 @@ const D={
 "mg": -4.0,
 "tt": 49.5,
 "pcov": 31.4,
-"pover": 57.8,
+"pover": 57.9,
 "final": null
 },
 {
@@ -584,10 +575,10 @@ const D={
 "sp": -4.5,
 "tot": 48.5,
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
-"mg": 5.8,
-"tt": 47.0,
-"pcov": 53.3,
-"pover": 46.0,
+"mg": 6.6,
+"tt": 46.6,
+"pcov": 55.4,
+"pover": 45.0,
 "final": null
 },
 {
@@ -600,10 +591,10 @@ const D={
 "sp": 2.5,
 "tot": 57.5,
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
-"mg": -0.1,
-"tt": 63.5,
-"pcov": 56.2,
-"pover": 65.5,
+"mg": -0.5,
+"tt": 63.3,
+"pcov": 55.1,
+"pover": 65.0,
 "final": null
 },
 {
@@ -619,7 +610,7 @@ const D={
 "mg": 3.1,
 "tt": 42.4,
 "pcov": 38.8,
-"pover": 36.6,
+"pover": 36.7,
 "final": null
 },
 {
@@ -648,10 +639,10 @@ const D={
 "sp": -2.5,
 "tot": 58.5,
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
-"mg": -8.2,
-"tt": 68.2,
-"pcov": 24.5,
-"pover": 74.2,
+"mg": -4.9,
+"tt": 66.6,
+"pcov": 31.7,
+"pover": 70.5,
 "final": null
 },
 {
@@ -681,65 +672,13 @@ const D={
 "tot": 51.5,
 "src": "FanDuel Research bowl odds page, cached 2026-12-15 14:03 UTC",
 "mg": 20.7,
-"tt": 52.9,
+"tt": 53.0,
 "pcov": 82.0,
-"pover": 53.9,
+"pover": 54.0,
 "final": null
 }
 ],
 "T": {
-"Kennesaw State": {
-"rec": "6-6",
-"rk": null,
-"r": -5.9,
-"o": 24.4,
-"d": 29.6,
-"news": null,
-"adj": null,
-"hfa": null
-},
-"Tulsa": {
-"rec": "7-5",
-"rk": null,
-"r": 4.1,
-"o": 30.1,
-"d": 25.0,
-"news": "QB Baylor Hayes out; Dexter Williams II starts",
-"adj": [
--3.0,
-"Starting QB Baylor Hayes entered the transfer portal; backup Dexter Williams II starts"
-],
-"hfa": null
-},
-"Buffalo": {
-"rec": "9-4",
-"rk": null,
-"r": -5.7,
-"o": 19.2,
-"d": 25.2,
-"news": "C Nino Francavilla out; RB Messiah Burch questionable",
-"adj": [
--0.4,
-"C Nino Francavilla out; RB Messiah Burch questionable"
-],
-"hfa": null
-},
-"North Texas": {
-"rec": "8-5",
-"rk": null,
-"r": 3.0,
-"o": 34.8,
-"d": 31.4,
-"news": "QB Chaston Ditta out, Tayven Jackson game-time decision; DC Matt Powledge coaching after accepting head job",
-"adj": [
--3.3,
-"QB Chaston Ditta out (Tayven Jackson a game-time decision); defensive coordinator coaching after the head coach left"
-],
-"hfa": [
-1.5,
-"Frisco is about 30 miles from the North Texas campus"
-]
-},
 "South Alabama": {
 "rec": "7-5",
 "rk": null,
@@ -1370,10 +1309,10 @@ const D={
 "r": 7.7,
 "o": 32.5,
 "d": 24.6,
-"news": "QB Kevin Jennings undecided (ankle)",
+"news": "QB Kevin Jennings questionable (ankle), Ty Hawkins starts if he can't; RB Kendric Raphael (954 yds, 10 TD) doubtful, entering portal; C Joshua Bates likely out (portal)",
 "adj": [
--1.0,
-"QB Kevin Jennings (ankle) undecided"
+-1.8,
+"QB Kevin Jennings (ankle) questionable; leading rusher Kendric Raphael and All-ACC C Joshua Bates likely out (transfer portal)"
 ],
 "hfa": null
 },
@@ -1406,8 +1345,11 @@ const D={
 "r": 17.6,
 "o": 36.9,
 "d": 20.7,
-"news": "QB Trinidad Chambliss and WR Deuce Alexander plan to play",
-"adj": null,
+"news": "QB Trinidad Chambliss plans to play; WR Traylon Ray out (knee); RB Makhi Frazier transferring, won't play",
+"adj": [
+-0.4,
+"WR Traylon Ray out (knee); RB Makhi Frazier transferring and won't play"
+],
 "hfa": null
 },
 "Baylor": {
@@ -1465,8 +1407,11 @@ const D={
 "r": 8.8,
 "o": 37.3,
 "d": 28.3,
-"news": null,
-"adj": null,
+"news": "QB Marcus Stokes entered the transfer portal; DC Lance Guidry dismissed",
+"adj": [
+-3.3,
+"Starting QB Marcus Stokes entered the transfer portal; defensive coordinator dismissed"
+],
 "hfa": null
 },
 "Louisiana Tech": {
@@ -1528,9 +1473,39 @@ const D={
 ],
 "hfa": null
 }
+},
+"done": [
+{
+"lab": "Salute to Veterans Bowl",
+"ko": "2026-12-15T22:30:00Z",
+"an": "Kennesaw State",
+"hn": "Tulsa",
+"sp": -6.5,
+"tot": 53.5,
+"mg": 7.0,
+"tt": 56.4,
+"pcov": 51.3,
+"pover": 57.7,
+"sa": 23,
+"sh": 29
+},
+{
+"lab": "Frisco Football Classic",
+"ko": "2026-12-16T02:00:00Z",
+"an": "Buffalo",
+"hn": "North Texas",
+"sp": -10.5,
+"tot": 58.5,
+"mg": 7.3,
+"tt": 57.5,
+"pcov": 41.8,
+"pover": 47.5,
+"sa": 35,
+"sh": 44
 }
+]
 };
-const SRC='Data as of '+D.made+'. Lines: FanDuel Research bowl odds (Dec 15), VSiN for the Salute to Veterans Bowl. Schedule, TV and rankings: NCAA.com. Ratings and records: ESPN SP+ (Dec 6). Absences: SportsBettingDime bowl opt-out tracker and game previews. Your line changes are not saved.';
+const SRC='Data as of '+D.made+'. Lines: FanDuel Research bowl odds (Dec 15); San Juan, Boca Raton and Gasparilla from the VegasInsider consensus (Dec 15). Final scores: Sportradar. Schedule, TV and rankings: NCAA.com. Ratings and records: ESPN SP+ (Dec 6). Absences: SportsBettingDime bowl opt-out tracker, ESPN, El Paso Times, Yahoo and game previews. Your line changes are not saved.';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ncdf=x=>{const t=1/(1+.2316419*Math.abs(x)),d=.3989423*Math.exp(-x*x/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p};
@@ -1555,14 +1530,30 @@ function card(g,i){
   <div class="calc"><label for="ln${i}">Your line on ${esc(g.h)}</label><input id="ln${i}" type="number" step="0.5" inputmode="decimal" value="${g.sp}" data-i="${i}"><span id="cv${i}"></span></div></article>`;
 }
 let G=[];
+function record(rows,emptyMsg){
+  const gr=r=>{const m=r.sh-r.sa,c=m+r.sp,pickH=r.pcov>=50,ls=c===0?'P':((c>0)===pickH?'W':'L');
+    const tp=r.sh+r.sa,ov=r.pover>=50,os=tp===r.tot?'P':((tp>r.tot)===ov?'W':'L');
+    const v=pickH?r.sp:-r.sp,lv=v===0?'pk':(v>0?'+'+v:String(v));
+    return {ls,os,lp:(pickH?r.hn:r.an)+' '+lv,op:(ov?'Over ':'Under ')+r.tot,tp}};
+  const t={l:[0,0,0],o:[0,0,0]},ix={W:0,L:1,P:2};
+  const G=rows.map(r=>{const g=gr(r);t.l[ix[g.ls]]++;t.o[ix[g.os]]++;return [r,g]});
+  const c=[t.l[0]+t.o[0],t.l[1]+t.o[1],t.l[2]+t.o[2]];
+  const pc=a=>a[0]+a[1]?(100*a[0]/(a[0]+a[1])).toFixed(1)+'%':'–';
+  const wl=a=>a[0]+'-'+a[1]+(a[2]?'-'+a[2]:'');
+  $('rec').innerHTML=[['Against the line',t.l],['Over/under',t.o],['Total (line + over/under)',c]].map(([n,a])=>`<div><small>${n}</small><b>${pc(a)}</b><span>${wl(a)}${a[2]?' (pushes not counted)':''}</span></div>`).join('');
+  const sym={W:'Win',L:'Loss',P:'Push'};
+  $('rtb').innerHTML=G.length?G.slice().sort((a,b)=>b[0].ko.localeCompare(a[0].ko)).map(([r,g])=>`<tr><td>${esc(r.an)} vs. ${esc(r.hn)}<small>${esc(r.lab)}</small></td><td>${esc(r.an)} ${r.sa}, ${esc(r.hn)} ${r.sh}<small>Total ${g.tp}</small></td><td><span class="${g.ls.toLowerCase()}">${sym[g.ls]}</span> ${esc(g.lp)}<small>${r.pcov>=50?r.pcov.toFixed(1):(100-r.pcov).toFixed(1)}% lean</small></td><td><span class="${g.os.toLowerCase()}">${sym[g.os]}</span> ${esc(g.op)}<small>${r.pover>=50?r.pover.toFixed(1):(100-r.pover).toFixed(1)}% lean, projected ${r.tt.toFixed(1)}</small></td></tr>`).join(''):`<tr><td colspan="4">${esc(emptyMsg)}</td></tr>`;
+}
+
 function draw(by){
-  G=D.games.slice().sort(by==='date'?(a,b)=>a.ko.localeCompare(b.ko):(a,b)=>Math.abs(b.mg+b.sp)-Math.abs(a.mg+a.sp));
+  G=D.games.filter(g=>Date.now()<Date.parse(g.ko)+4*36e5).sort(by==='date'?(a,b)=>a.ko.localeCompare(b.ko):(a,b)=>Math.abs(b.mg+b.sp)-Math.abs(a.mg+a.sp));
   $('games').innerHTML=G.map(card).join('');G.forEach((g,i)=>upd(i));
 }
 function upd(i){const g=G[i],L=parseFloat($('ln'+i).value);if(isNaN(L))return;const p=1-ncdf((-L-g.mg)/SDM);$('cv'+i).innerHTML=`${esc(g.h)} cover <b>${pct(p)}</b> · ${esc(g.a)} <b>${pct(1-p)}</b>`}
 document.addEventListener('input',e=>{if(e.target.dataset.i!==undefined)upd(+e.target.dataset.i)});
 document.querySelectorAll('[data-s]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.s)}));
 draw('gap');
+record(D.done,'No bowls finished yet.');
 }
 </script>
 </body>
