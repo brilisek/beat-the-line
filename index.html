@@ -43,7 +43,7 @@ header p{margin:6px 0 18px;max-width:62ch;opacity:.9}
     <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h1>Beat the line</h1></div>
     <p>Every game on the slate, sorted by how far our projection sits from the betting line: your 10 biggest gaps, the biggest line swings and what they mean, then each game with its storyline. Tap a game to open its full calculator.</p>
     <div class="chips" id="frWhich" style="margin:0"></div>
-    <p style="margin:14px 0 0"><a href="cfp.html" style="color:var(--chalk);font-weight:600">College Football Playoff board →</a> &nbsp;·&nbsp; <a href="bowls.html" style="color:var(--chalk);font-weight:600">Bowl games board →</a><span id="blLink" hidden> &nbsp;·&nbsp; <a href="shortlist.html" style="color:var(--chalk);font-weight:600">Bet list →</a></span><span id="mbLink" hidden> &nbsp;·&nbsp; <a href="#mybets" style="color:var(--chalk);font-weight:600">My bets ↓</a></span></p>
+    <p style="margin:14px 0 0"><a href="cfp.html" style="color:var(--chalk);font-weight:600">College Football Playoff board →</a> &nbsp;·&nbsp; <a href="bowls.html" style="color:var(--chalk);font-weight:600">Bowl games board →</a><span id="sqLink" hidden> &nbsp;·&nbsp; <a href="squares.html" style="color:var(--chalk);font-weight:600">Squares →</a></span><span id="blLink" hidden> &nbsp;·&nbsp; <a href="shortlist.html" style="color:var(--chalk);font-weight:600">Bet list →</a></span><span id="mbLink" hidden> &nbsp;·&nbsp; <a href="#mybets" style="color:var(--chalk);font-weight:600">My bets ↓</a></span></p>
   </div>
 </header>
 
@@ -457,6 +457,7 @@ function vs(B,tries){const R=window.BTL_R;if(!R){if((tries||0)<20)setTimeout(()=
   const wks=[...new Set(R.map(r=>r[0]))];
   $('vsmWk').innerHTML=wks.map(k=>{const y=rc(M.filter(x=>x.r[0]===k),U),m=rc(R.filter(r=>r[0]===k).map(r=>({r})),Mo);return `<tr><td>Week ${k}</td><td>${y.w+y.l?wl(y)+' · '+pf(y):'–'}</td><td>${wl(m)} · ${pf(m)}</td></tr>`}).join('');
   $('vsm').hidden=false}
+fetch('squares.html',{method:'HEAD',cache:'no-store'}).then(r=>{if(r.ok){const e=document.getElementById('sqLink');if(e)e.hidden=false}}).catch(()=>{});
 fetch('shortlist.html',{method:'HEAD',cache:'no-store'}).then(r=>{if(r.ok){const e=document.getElementById('blLink');if(e)e.hidden=false}}).catch(()=>{});
 fetch('mybets.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(B=>{H=B;show()}).catch(()=>{});
 (async()=>{try{if(!window.claude||!claude.use)return;const db=await claude.use('db');if(!db)return;const q=await db.collection('bets').get();D=q.docs.map(d=>d.data());OPEN=D.filter(b=>b.status==='open'&&b.lg==='NFL').length;show()}catch(_){}})();
@@ -1028,3 +1029,4 @@ fetch('board-today.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=
 
 </body>
 </html>
+
