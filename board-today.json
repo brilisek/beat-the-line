@@ -1,7 +1,7 @@
 {
 "season": 2026,
 "week": 15,
-"source": "Spreads and totals: nflverse games.csv consensus (DraftKings-based), pulled Fri Dec 18 ~11:55 AM ET (Jaguars–Texans total down to 40.5; others unchanged). Props: sportsbook lines via EndZoneAPI/WinDailySports snapshots, Wed Dec 16 (consensus of DK/FD/BetMGM); Bucky Irving props dropped (ruled out). Weather: MySportsWeather forecasts, Thu Dec 17. JAX run with Quinn Ewers (Trevor Lawrence ruled out Friday, concussion).",
+"source": "Spreads and totals: nflverse games.csv consensus (DraftKings-based), pulled Fri Dec 18 ~2:55 PM ET (no changes since the morning). Betting splits: VegasInsider, Dec 17–18. Props: sportsbook lines via EndZoneAPI/WinDailySports snapshots, Wed Dec 16 (consensus of DK/FD/BetMGM). Injuries: Friday final reports (Panthers, Falcons, Bears, Eagles, Seahawks, Ravens). Weather: MySportsWeather forecasts, Thu Dec 17. JAX run with Quinn Ewers (Trevor Lawrence out, concussion).",
 "wx_model": {
 "passing_yards": {
 "base": 1.01,
@@ -44,7 +44,7 @@
 }
 }
 },
-"made": "Fri Dec 18, 11:52 AM ET",
+"made": "Fri Dec 18, 2:53 PM ET",
 "rows": [
 {
 "market": "Passing yards",
@@ -161,7 +161,7 @@
 "prob": 67.6,
 "games": 13,
 "wx_adj": 0.0,
-"note": "No injury news found. Hubbard ran for 174 last week and 198 in Week 12; the line hasn't caught up to his recent workload."
+"note": "No injury news on Hubbard (full practice Thursday and Friday). He ran for 174 last week and 198 in Week 12; the line hasn't caught up to his recent workload. Carolina's line is banged up: LT Ikem Ekwonu and G Damien Lewis are questionable."
 },
 {
 "market": "Rushing yards",
@@ -1564,16 +1564,16 @@
 }
 ],
 "stories": {
-"SEA @ PHI": "Saturday, 5 p.m. ET. Seattle (8-5) holds the NFC's No. 7 seed after a 38-10 rout of the Giants; the Seahawks ruled out LB DeMarcus Lawrence (shoulder), S Ty Okada and CB Nehemiah Pritchett, and RB Zach Charbonnet (knee) is questionable. Philadelphia (4-9) is eliminated and was shut out 27-0 by the Colts; Joe Milton III stays the starter, Jalen Hurts is out for the season (blood clots), and TE Dallas Goedert and CBs Riq Woolen and Kelee Ringo are out. Forecast: about 39°F with almost no wind.",
+"SEA @ PHI": "Saturday, 5 p.m. ET. Seattle (8-5) holds the NFC's No. 7 seed after a 38-10 rout of the Giants; the Seahawks ruled out LB DeMarcus Lawrence (shoulder), S Ty Okada and CB Nehemiah Pritchett, and RB Zach Charbonnet (knee) is questionable. Philadelphia (4-9) is eliminated and was shut out 27-0 by the Colts; Joe Milton III stays the starter, Jalen Hurts is out for the season (blood clots), and TE Dallas Goedert, WR Darius Cooper and CBs Riq Woolen and Kelee Ringo are out. Forecast: about 39°F with almost no wind.",
 "CHI @ BUF": "Saturday night. Chicago (11-2, NFC No. 2 seed) sits two games behind San Francisco (13-1 after beating the Chargers 31-21 Thursday) for the NFC's top seed and visits Buffalo (11-2, AFC No. 1 seed), which won 40-37 at Green Bay and can move toward clinching the AFC East. Bears TE Colston Loveland (knee) and OL Ozzy Trapilo are out, while RB D'Andre Swift practiced fully and carries no designation. Bills edge rusher Greg Rousseau (knee) is questionable and TE Keleki Latu (thumb) is out. Forecast: about 30°F at kickoff, light wind, about a 20% chance of snow.",
-"CIN @ CAR": "Cincinnati (9-4) now leads the AFC North after Pittsburgh lost Monday night, and holds the AFC's No. 4 seed. Carolina (7-6) leads the NFC South after scoring 52 on New Orleans. Joe Burrow was added to Thursday's report as limited with a rib issue he has played through for a couple of weeks; he is expected to play. Panthers TEs Darren Waller and Feleipe Franks and G Damien Lewis missed Thursday's practice.",
+"CIN @ CAR": "Cincinnati (9-4) now leads the AFC North after Pittsburgh lost Monday night, and holds the AFC's No. 4 seed. Carolina (7-6) leads the NFC South after scoring 52 on New Orleans. Joe Burrow has been limited with a rib issue he has played through for weeks and is expected to play. Carolina ruled out ILB Devin Lloyd, OLB Pat Jones II and TE Feleipe Franks; TE Darren Waller is doubtful and CB Jaycee Horn, LT Ikem Ekwonu and G Damien Lewis are questionable.",
 "MIA @ GB": "Green Bay (7-6) lost 40-37 to Buffalo and sits ninth in the NFC, a game behind Seattle for the last wild-card spot. TE Tucker Kraft suffered a significant MCL tear and is likely out for the season. Miami (1-12) is eliminated and starts Kyle McCord. Forecast: about 37°F with 12 mph wind, gusts to 23.",
 "JAX @ HOU": "Jacksonville (9-4) beat Pittsburgh 27-9 Monday night and clinches a second straight AFC South title with a win in Houston. Trevor Lawrence (concussion) was ruled out Friday after missing practice all week, so Quinn Ewers makes his first Jaguars start; WR Parker Washington (shoulder) returns with no limitations. Houston (5-8) is nearly out of the race; C.J. Stroud starts for the Texans.",
 "CLE @ NYG": "Cleveland (8-5) holds the AFC's No. 6 seed after beating Atlanta. The Giants (7-5-1) still lead the NFC East despite a 38-10 loss at Seattle. Shedeur Sanders vs. J.J. McCarthy; Browns RB Quinshon Judkins (concussion protocol) is reported doubtful, and WR Denzel Boston is also in the protocol.",
-"BAL @ PIT": "AFC North rivalry. Pittsburgh (8-5) lost 27-9 at Jacksonville Monday night, ending a six-game winning streak and dropping behind Cincinnati; Mason Rudolph's offense didn't score a touchdown. Baltimore (4-9) is on Jacoby Brissett, with Lamar Jackson (thumb) now expected to miss the rest of the regular season; edge rushers Trey Hendrickson (elbow) and Calais Campbell and CBs Nate Wiggins and Keyon Martin (both concussions) missed Wednesday's practice. The forecast has turned windier: about 40°F with 17 mph wind, gusts to 25, and a chance of rain.",
+"BAL @ PIT": "AFC North rivalry. Pittsburgh (8-5) lost 27-9 at Jacksonville Monday night, ending a six-game winning streak and dropping behind Cincinnati; Mason Rudolph's offense didn't score a touchdown. Baltimore (4-9) is on Jacoby Brissett, with Lamar Jackson (thumb) expected to miss the rest of the regular season, and Friday's report took three more defenders off the board: edge rusher Trey Hendrickson (elbow) and CBs Nate Wiggins and Keyon Martin (concussions). The forecast is windy: about 40°F with 17 mph wind, gusts to 25, and a chance of rain.",
 "NO @ TB": "Tampa Bay (5-8) edged Baltimore 33-32 and is still alive in the NFC South chase at roughly 10% playoff odds; RB Bucky Irving (ankle/personal) was ruled out Friday, and Sean Tucker is expected to lead the backfield. New Orleans (3-10) allowed 52 points to Carolina in Week 14, and Spencer Rattler starts with Tyler Shough (shoulder) out. Rattler vs. Baker Mayfield.",
 "IND @ TEN": "AFC South, two teams out of the race. Indianapolis (4-9) is coming off a 27-0 shutout at Philadelphia in which Anthony Richardson threw three touchdowns, but CB Sauce Gardner (neck) and WR Alec Pierce (heel) are on injured reserve. Tennessee (2-11) is eliminated; Cam Ward starts. The Colts are now slight road favorites.",
-"ATL @ WAS": "Washington (6-6-1) beat Houston in overtime and is chasing the Giants in the NFC East; Jayden Daniels' workload is worth watching after a light Week 14. Atlanta (3-10) lost 27-13 at Cleveland with Andy Dalton at quarterback.",
+"ATL @ WAS": "Washington (6-6-1) beat Houston in overtime and is chasing the Giants in the NFC East; Jayden Daniels practiced fully all week after a light Week 14. Atlanta (3-10) lost 27-13 at Cleveland with Andy Dalton at quarterback; RB Brian Robinson (hamstring) is questionable and DB Billy Bowman Jr. is out.",
 "NYJ @ ARI": "The Jets (4-9) lost 24-22 to Denver with Geno Smith. Arizona (4-9) is eliminated and coming off its bye; Mike LaFleur named Kedon Slovis, who won his first start with 309 yards and three touchdowns against Philadelphia, the starter Wednesday, keeping rookie Carson Beck (back) as the backup. Arizona now says it will be cautious with RB Jeremiyah Love (ankle) this week.",
 "DAL @ LA": "Dallas (5-8) is coming off its bye and is a long shot. The Rams (7-6) lost 27-12 at San Francisco and sit eighth in the NFC, a game out of the last wild-card spot. Matthew Stafford is playing through a UCL sprain in his throwing elbow and is expected to start against Dak Prescott.",
 "DEN @ LV": "Denver (10-3) leads the AFC West and holds the AFC's No. 2 seed after a 24-22 win over the Jets. Las Vegas (5-8) was routed 41-18 by the Chargers and is all but eliminated; rookie Fernando Mendoza starts.",
@@ -1603,7 +1603,7 @@
 "to": 51.5,
 "tn": 55.5,
 "early": 3.5,
-"read": "Bengals went from −3 to −3.5, off the key number 3, which moves away from our projection (CIN by 2.0). The total has jumped 4 points to 55.5 after Carolina scored 52 on New Orleans, away from our projection (52.8)."
+"read": "Bengals went from −3 to −3.5, off the key number 3, which moves away from our projection (CIN by 2.0). The total has jumped 4 points to 55.5 after Carolina scored 52 on New Orleans, away from our projection (52.8). Friday's Carolina report (two linebackers out, Darren Waller doubtful) did not move it."
 },
 "MIA @ GB": {
 "so": -14.0,
@@ -1619,7 +1619,7 @@
 "to": 47.5,
 "tn": 40.5,
 "early": 1.5,
-"read": "The biggest move of the week: Jaguars −1.5 flipped to Texans −3.5 after Trevor Lawrence entered the concussion protocol, sat on the key number 3 for a day, and moved off it to −3.5 Friday morning. Lawrence was ruled out Friday, so Quinn Ewers starts; the spread held at −3.5 while the total slid another point to 40.5, 7 below the 47.5 opener. Both moves are news-driven; the total move is away from our projection (44.2), and the spread sits beyond our projection (HOU by 2.0)."
+"read": "The biggest move of the week: Jaguars −1.5 flipped to Texans −3.5 after Trevor Lawrence entered the concussion protocol, sat on the key number 3 for a day, and moved off it to −3.5 Friday morning. Lawrence was ruled out Friday, so Quinn Ewers starts; the spread held at −3.5 while the total slid another point to 40.5, 7 below the 47.5 opener. Both moves are news-driven; the total move is away from our projection (44.2), and the spread sits beyond our projection (HOU by 2.0). Roughly 87% of spread bets at DraftKings were on Jacksonville while the line moved the other way, which is consistent with news and sharper money driving it."
 },
 "CLE @ NYG": {
 "so": -3.0,
@@ -1635,7 +1635,7 @@
 "to": 40.5,
 "tn": 39.5,
 "early": -2.5,
-"read": "Steelers slipped off 3 to −2.5 after their 27-9 loss in Jacksonville, away from our projection (PIT by 7.5). The total fell from 40.5 to 38.5 with both offenses on backup quarterbacks, then ticked back up to 39.5 Wednesday; that uptick is toward our projection (45.1), though Thursday's windier forecast (17 mph, gusts to 25) could push it back down."
+"read": "Steelers slipped off 3 to −2.5 after their 27-9 loss in Jacksonville, away from our projection (PIT by 7.5), and have held there even with about 70% of spread bets on Pittsburgh and Friday's news that Baltimore is without Trey Hendrickson and CB Nate Wiggins. The total fell from 40.5 to 38.5 with both offenses on backup quarterbacks, then ticked back up to 39.5 Wednesday; that uptick is toward our projection (45.1), though Thursday's windier forecast (17 mph, gusts to 25) could push it back down."
 },
 "NO @ TB": {
 "so": -6.5,
