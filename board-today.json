@@ -1,7 +1,7 @@
 {
 "season": 2026,
 "week": 15,
-"source": "Spreads and totals: nflverse games.csv consensus (DraftKings-based), pulled Fri Dec 18 ~9:00 AM ET (Texans now −3.5 vs. Jaguars; others unchanged). Props: sportsbook lines via EndZoneAPI/WinDailySports snapshots, Wed Dec 16 (consensus of DK/FD/BetMGM). Weather: MySportsWeather forecasts, Thu Dec 17. JAX run with Quinn Ewers (Lawrence in concussion protocol, missed Wednesday and Thursday practice).",
+"source": "Spreads and totals: nflverse games.csv consensus (DraftKings-based), pulled Fri Dec 18 ~11:55 AM ET (Jaguars–Texans total down to 40.5; others unchanged). Props: sportsbook lines via EndZoneAPI/WinDailySports snapshots, Wed Dec 16 (consensus of DK/FD/BetMGM); Bucky Irving props dropped (ruled out). Weather: MySportsWeather forecasts, Thu Dec 17. JAX run with Quinn Ewers (Trevor Lawrence ruled out Friday, concussion).",
 "wx_model": {
 "passing_yards": {
 "base": 1.01,
@@ -44,7 +44,7 @@
 }
 }
 },
-"made": "Fri Dec 18, 8:52 AM ET",
+"made": "Fri Dec 18, 11:52 AM ET",
 "rows": [
 {
 "market": "Passing yards",
@@ -387,6 +387,16 @@
 "wx_adj": -2.2
 },
 {
+"market": "Total",
+"game": "JAX @ HOU",
+"pick": "Over 40.5",
+"line": 40.5,
+"proj": "44.2 points",
+"gap": 3.7,
+"z": 0.27,
+"prob": 60.6
+},
+{
 "market": "Passing yards",
 "game": "Jacoby Brissett (BAL)",
 "pick": "Over 232",
@@ -571,16 +581,6 @@
 "gap": 2.7,
 "z": 0.2,
 "prob": 57.9
-},
-{
-"market": "Total",
-"game": "JAX @ HOU",
-"pick": "Over 41.5",
-"line": 41.5,
-"proj": "44.2 points",
-"gap": 2.7,
-"z": 0.2,
-"prob": 57.8
 },
 {
 "market": "Total",
@@ -1564,14 +1564,14 @@
 }
 ],
 "stories": {
-"SEA @ PHI": "Saturday, 5 p.m. ET. Seattle (8-5) holds the NFC's No. 7 seed after a 38-10 rout of the Giants. Philadelphia (4-9) is eliminated and was shut out 27-0 by the Colts; Nick Sirianni confirmed Tuesday that Joe Milton III stays the starter, saying Tanner McKee came in late only because of the score. Jalen Hurts is out for the season (blood clots). Forecast: about 39°F with almost no wind.",
+"SEA @ PHI": "Saturday, 5 p.m. ET. Seattle (8-5) holds the NFC's No. 7 seed after a 38-10 rout of the Giants; the Seahawks ruled out LB DeMarcus Lawrence (shoulder), S Ty Okada and CB Nehemiah Pritchett, and RB Zach Charbonnet (knee) is questionable. Philadelphia (4-9) is eliminated and was shut out 27-0 by the Colts; Joe Milton III stays the starter, Jalen Hurts is out for the season (blood clots), and TE Dallas Goedert and CBs Riq Woolen and Kelee Ringo are out. Forecast: about 39°F with almost no wind.",
 "CHI @ BUF": "Saturday night. Chicago (11-2, NFC No. 2 seed) sits two games behind San Francisco (13-1 after beating the Chargers 31-21 Thursday) for the NFC's top seed and visits Buffalo (11-2, AFC No. 1 seed), which won 40-37 at Green Bay and can move toward clinching the AFC East. Bears TE Colston Loveland (knee) and OL Ozzy Trapilo are out, while RB D'Andre Swift practiced fully and carries no designation. Bills edge rusher Greg Rousseau (knee) is questionable and TE Keleki Latu (thumb) is out. Forecast: about 30°F at kickoff, light wind, about a 20% chance of snow.",
 "CIN @ CAR": "Cincinnati (9-4) now leads the AFC North after Pittsburgh lost Monday night, and holds the AFC's No. 4 seed. Carolina (7-6) leads the NFC South after scoring 52 on New Orleans. Joe Burrow was added to Thursday's report as limited with a rib issue he has played through for a couple of weeks; he is expected to play. Panthers TEs Darren Waller and Feleipe Franks and G Damien Lewis missed Thursday's practice.",
 "MIA @ GB": "Green Bay (7-6) lost 40-37 to Buffalo and sits ninth in the NFC, a game behind Seattle for the last wild-card spot. TE Tucker Kraft suffered a significant MCL tear and is likely out for the season. Miami (1-12) is eliminated and starts Kyle McCord. Forecast: about 37°F with 12 mph wind, gusts to 23.",
-"JAX @ HOU": "Jacksonville (9-4) beat Pittsburgh 27-9 Monday night and clinches a second straight AFC South title with a win in Houston, but Trevor Lawrence is in the concussion protocol and missed practice Wednesday and Thursday; he would likely need to practice Friday to have a chance, and Quinn Ewers is the likely starter otherwise, which would be his first Jaguars start. WR Parker Washington (shoulder) is set to practice fully. Houston (5-8) is nearly out of the race; C.J. Stroud starts for the Texans.",
+"JAX @ HOU": "Jacksonville (9-4) beat Pittsburgh 27-9 Monday night and clinches a second straight AFC South title with a win in Houston. Trevor Lawrence (concussion) was ruled out Friday after missing practice all week, so Quinn Ewers makes his first Jaguars start; WR Parker Washington (shoulder) returns with no limitations. Houston (5-8) is nearly out of the race; C.J. Stroud starts for the Texans.",
 "CLE @ NYG": "Cleveland (8-5) holds the AFC's No. 6 seed after beating Atlanta. The Giants (7-5-1) still lead the NFC East despite a 38-10 loss at Seattle. Shedeur Sanders vs. J.J. McCarthy; Browns RB Quinshon Judkins (concussion protocol) is reported doubtful, and WR Denzel Boston is also in the protocol.",
 "BAL @ PIT": "AFC North rivalry. Pittsburgh (8-5) lost 27-9 at Jacksonville Monday night, ending a six-game winning streak and dropping behind Cincinnati; Mason Rudolph's offense didn't score a touchdown. Baltimore (4-9) is on Jacoby Brissett, with Lamar Jackson (thumb) now expected to miss the rest of the regular season; edge rushers Trey Hendrickson (elbow) and Calais Campbell and CBs Nate Wiggins and Keyon Martin (both concussions) missed Wednesday's practice. The forecast has turned windier: about 40°F with 17 mph wind, gusts to 25, and a chance of rain.",
-"NO @ TB": "Tampa Bay (5-8) edged Baltimore 33-32 and is still alive in the NFC South chase at roughly 10% playoff odds; RB Bucky Irving (ankle) missed Wednesday's practice for personal reasons. New Orleans (3-10) allowed 52 points to Carolina in Week 14, and Spencer Rattler starts with Tyler Shough (shoulder) out. Rattler vs. Baker Mayfield.",
+"NO @ TB": "Tampa Bay (5-8) edged Baltimore 33-32 and is still alive in the NFC South chase at roughly 10% playoff odds; RB Bucky Irving (ankle/personal) was ruled out Friday, and Sean Tucker is expected to lead the backfield. New Orleans (3-10) allowed 52 points to Carolina in Week 14, and Spencer Rattler starts with Tyler Shough (shoulder) out. Rattler vs. Baker Mayfield.",
 "IND @ TEN": "AFC South, two teams out of the race. Indianapolis (4-9) is coming off a 27-0 shutout at Philadelphia in which Anthony Richardson threw three touchdowns, but CB Sauce Gardner (neck) and WR Alec Pierce (heel) are on injured reserve. Tennessee (2-11) is eliminated; Cam Ward starts. The Colts are now slight road favorites.",
 "ATL @ WAS": "Washington (6-6-1) beat Houston in overtime and is chasing the Giants in the NFC East; Jayden Daniels' workload is worth watching after a light Week 14. Atlanta (3-10) lost 27-13 at Cleveland with Andy Dalton at quarterback.",
 "NYJ @ ARI": "The Jets (4-9) lost 24-22 to Denver with Geno Smith. Arizona (4-9) is eliminated and coming off its bye; Mike LaFleur named Kedon Slovis, who won his first start with 309 yards and three touchdowns against Philadelphia, the starter Wednesday, keeping rookie Carson Beck (back) as the backup. Arizona now says it will be cautious with RB Jeremiyah Love (ankle) this week.",
@@ -1617,9 +1617,9 @@
 "so": 1.5,
 "sn": -3.5,
 "to": 47.5,
-"tn": 41.5,
+"tn": 40.5,
 "early": 1.5,
-"read": "The biggest move of the week: Jaguars −1.5 flipped to Texans −3.5 after Trevor Lawrence entered the concussion protocol, sat on the key number 3 for a day, and moved back off it to −3.5 by Friday morning after Lawrence missed a second straight practice Thursday. The total has slid 6 points from the 47.5 opener to 41.5. Both moves are news-driven and likely reflect growing doubt that Lawrence plays; with Quinn Ewers in, our projection sits short of the spread and above the total."
+"read": "The biggest move of the week: Jaguars −1.5 flipped to Texans −3.5 after Trevor Lawrence entered the concussion protocol, sat on the key number 3 for a day, and moved off it to −3.5 Friday morning. Lawrence was ruled out Friday, so Quinn Ewers starts; the spread held at −3.5 while the total slid another point to 40.5, 7 below the 47.5 opener. Both moves are news-driven; the total move is away from our projection (44.2), and the spread sits beyond our projection (HOU by 2.0)."
 },
 "CLE @ NYG": {
 "so": -3.0,
@@ -1643,7 +1643,7 @@
 "to": 44.5,
 "tn": 42.5,
 "early": -6.0,
-"read": "Spread unchanged at Bucs −6.5. The total dropped 2 to 42.5 (bet365 still 45.5), away from our projection (45.2)."
+"read": "Spread unchanged at Bucs −6.5 even after RB Bucky Irving was ruled out Friday (Sean Tucker likely leads the backfield), which suggests the market already expected him to miss. The total dropped 2 to 42.5 (bet365 still 45.5), away from our projection (45.2)."
 },
 "IND @ TEN": {
 "so": -1.5,
