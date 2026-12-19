@@ -1,7 +1,7 @@
 {
 "season": 2026,
 "week": 15,
-"source": "Spreads and totals: nflverse games.csv consensus (DraftKings-based), pulled Sat Dec 19 ~11:55 AM ET (Bills back to −3 with the total up to 56.5; Jaguars–Texans total down to 39.5; otherwise unchanged). Betting splits: VegasInsider and TheSpread.com, Dec 17–19. Props: sportsbook lines via EndZoneAPI/WinDailySports snapshots, Wed Dec 16 (consensus of DK/FD/BetMGM). Injuries: Friday final reports for all Sunday teams; no new Saturday designations found. Weather: MySportsWeather Saturday update (Dec 19 morning): Kansas City 20 mph (gusts 32), Pittsburgh 14 mph, Green Bay and Nashville 10 mph; Buffalo 29°F with a 17% snow chance. JAX run with Quinn Ewers (Trevor Lawrence out, concussion).",
+"source": "Spreads and totals: nflverse games.csv consensus (DraftKings-based), rechecked Sat Dec 19 ~2:55 PM ET, unchanged since late morning (Bills −3, total 56.5; Jaguars–Texans total 39.5). Betting splits: VegasInsider and TheSpread.com, Dec 17–19. Props: sportsbook lines via EndZoneAPI/WinDailySports snapshots, Wed Dec 16 (consensus of DK/FD/BetMGM). Injuries: Friday final reports for all Sunday teams; no new Saturday designations found as of mid-afternoon; Seahawks–Eagles inactives not yet posted. Weather: MySportsWeather Saturday update (Dec 19 morning): Kansas City 20 mph (gusts 32), Pittsburgh 14 mph, Green Bay and Nashville 10 mph; Buffalo 29°F with a 17% snow chance. JAX run with Quinn Ewers (Trevor Lawrence out, concussion).",
 "wx_model": {
 "passing_yards": {
 "base": 1.01,
@@ -44,7 +44,7 @@
 }
 }
 },
-"made": "Sat Dec 19, 11:53 AM ET",
+"made": "Sat Dec 19, 2:58 PM ET",
 "rows": [
 {
 "market": "Passing yards",
