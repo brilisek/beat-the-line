@@ -1,7 +1,7 @@
 {
 "season": 2026,
 "week": 15,
-"source": "Spreads and totals: nflverse games.csv consensus (DraftKings-based), pulled Fri Dec 18 ~6:55 PM ET (Packers back to −14; otherwise unchanged). Betting splits: VegasInsider, Dec 17–18. Props: sportsbook lines via EndZoneAPI/WinDailySports snapshots, Wed Dec 16 (consensus of DK/FD/BetMGM). Injuries: Friday final reports for all Sunday teams. Weather: RotoGrinders forecasts, Fri Dec 18 (Pittsburgh wind eased to 14 mph, Kansas City 19 mph). JAX run with Quinn Ewers (Trevor Lawrence out, concussion).",
+"source": "Spreads and totals: nflverse games.csv consensus (DraftKings-based), pulled Sat Dec 19 ~9:10 AM ET (Bills to −3.5 and total 55.5; Seahawks–Eagles total 39.5; otherwise unchanged). Betting splits: VegasInsider, Dec 17–18. Props: sportsbook lines via EndZoneAPI/WinDailySports snapshots, Wed Dec 16 (consensus of DK/FD/BetMGM). Injuries: Friday final reports for all Sunday teams; Rams' Myles Garrett questionable. Weather: RotoGrinders forecasts, Fri Dec 18 (Pittsburgh 14 mph, Kansas City 19 mph). JAX run with Quinn Ewers (Trevor Lawrence out, concussion).",
 "wx_model": {
 "passing_yards": {
 "base": 1.01,
@@ -44,7 +44,7 @@
 }
 }
 },
-"made": "Fri Dec 18, 6:52 PM ET",
+"made": "Sat Dec 19, 8:58 AM ET",
 "rows": [
 {
 "market": "Passing yards",
@@ -330,16 +330,6 @@
 "prob": 63.0
 },
 {
-"market": "Total",
-"game": "CHI @ BUF",
-"pick": "Under 56.5",
-"line": 56.5,
-"proj": "52.1 points",
-"gap": 4.4,
-"z": 0.33,
-"prob": 62.8
-},
-{
 "market": "Receiving yards",
 "game": "Rashee Rice (KC)",
 "pick": "Over 35.5",
@@ -432,6 +422,16 @@
 "prob": 60.4,
 "games": 5,
 "wx_adj": 6.6
+},
+{
+"market": "Total",
+"game": "CHI @ BUF",
+"pick": "Under 55.5",
+"line": 55.5,
+"proj": "52.1 points",
+"gap": 3.4,
+"z": 0.25,
+"prob": 60.0
 },
 {
 "market": "Total",
@@ -587,13 +587,13 @@
 },
 {
 "market": "Total",
-"game": "DAL @ LA",
-"pick": "Over 51.5",
-"line": 51.5,
-"proj": "54.2 points",
+"game": "CIN @ CAR",
+"pick": "Under 55.5",
+"line": 55.5,
+"proj": "52.8 points",
 "gap": 2.7,
 "z": 0.2,
-"prob": 57.8
+"prob": 57.9
 },
 {
 "market": "Total",
@@ -607,13 +607,13 @@
 },
 {
 "market": "Total",
-"game": "CIN @ CAR",
-"pick": "Under 55.5",
-"line": 55.5,
-"proj": "52.8 points",
+"game": "DAL @ LA",
+"pick": "Over 51.5",
+"line": 51.5,
+"proj": "54.2 points",
 "gap": 2.7,
 "z": 0.2,
-"prob": 57.9
+"prob": 57.8
 },
 {
 "market": "Receiving yards",
@@ -710,16 +710,6 @@
 "prob": 56.4,
 "games": 13,
 "wx_adj": 0.0
-},
-{
-"market": "Total",
-"game": "SEA @ PHI",
-"pick": "Over 38.5",
-"line": 38.5,
-"proj": "40.6 points",
-"gap": 2.1,
-"z": 0.15,
-"prob": 56.1
 },
 {
 "market": "Rushing yards",
@@ -1018,18 +1008,6 @@
 "wx_adj": 0.5
 },
 {
-"market": "Spread",
-"game": "CHI @ BUF",
-"qbs": "Caleb Williams vs Josh Allen",
-"qb_adj": -0.1,
-"pick": "BUF -3",
-"line": -3.0,
-"proj": "BUF by 4.1",
-"gap": 1.1,
-"z": 0.09,
-"prob": 55.0
-},
-{
 "market": "Total",
 "game": "DEN @ LV",
 "pick": "Over 45.5",
@@ -1098,6 +1076,16 @@
 "prob": 53.7,
 "games": 13,
 "wx_adj": 1.4
+},
+{
+"market": "Total",
+"game": "SEA @ PHI",
+"pick": "Over 39.5",
+"line": 39.5,
+"proj": "40.6 points",
+"gap": 1.1,
+"z": 0.08,
+"prob": 53.2
 },
 {
 "market": "Rushing yards",
@@ -1252,6 +1240,18 @@
 "prob": 52.6,
 "games": 9,
 "wx_adj": 0.4
+},
+{
+"market": "Spread",
+"game": "CHI @ BUF",
+"qbs": "Caleb Williams vs Josh Allen",
+"qb_adj": -0.1,
+"pick": "BUF -3.5",
+"line": -3.5,
+"proj": "BUF by 4.1",
+"gap": 0.6,
+"z": 0.05,
+"prob": 52.2
 },
 {
 "market": "Spread",
@@ -1566,7 +1566,7 @@
 ],
 "stories": {
 "SEA @ PHI": "Saturday, 5 p.m. ET. Seattle (8-5) holds the NFC's No. 7 seed after a 38-10 rout of the Giants; the Seahawks ruled out LB DeMarcus Lawrence (shoulder), S Ty Okada and CB Nehemiah Pritchett, and RB Zach Charbonnet (knee) is questionable. Philadelphia (4-9) is eliminated and was shut out 27-0 by the Colts; Joe Milton III stays the starter, Jalen Hurts is out for the season (blood clots), and TE Dallas Goedert, WR Darius Cooper and CBs Riq Woolen and Kelee Ringo are out. Forecast: about 39°F with almost no wind.",
-"CHI @ BUF": "Saturday night. Chicago (11-2, NFC No. 2 seed) sits two games behind San Francisco (13-1 after beating the Chargers 31-21 Thursday) for the NFC's top seed and visits Buffalo (11-2, AFC No. 1 seed), which won 40-37 at Green Bay and can move toward clinching the AFC East. Bears TE Colston Loveland (knee) and OL Ozzy Trapilo are out, while RB D'Andre Swift practiced fully and carries no designation. Bills edge rusher Greg Rousseau (knee) is questionable and TE Keleki Latu (thumb) is out. Forecast: about 30°F at kickoff, light wind, about a 20% chance of snow.",
+"CHI @ BUF": "Saturday night. Chicago (11-2, NFC No. 2 seed) sits two games behind San Francisco (13-1 after beating the Chargers 31-21 Thursday) for the NFC's top seed and visits Buffalo (11-2, AFC No. 1 seed), which won 40-37 at Green Bay and can move toward clinching the AFC East. Bears TE Colston Loveland (knee) and OL Ozzy Trapilo are out, while RB D'Andre Swift practiced fully and carries no designation. Bills edge rusher Greg Rousseau (knee) is questionable and TE Keleki Latu (thumb) is out. Forecast: about 30°F at kickoff, light wind, about a 20% chance of snow. Buffalo has moved to a 3.5-point favorite on game day.",
 "CIN @ CAR": "Cincinnati (9-4) now leads the AFC North after Pittsburgh lost Monday night, and holds the AFC's No. 4 seed. Carolina (7-6) leads the NFC South after scoring 52 on New Orleans. Joe Burrow has been limited with a rib issue he has played through for weeks and is expected to play. Carolina ruled out ILB Devin Lloyd, OLB Pat Jones II and TE Feleipe Franks; TE Darren Waller is doubtful and CB Jaycee Horn, LT Ikem Ekwonu and G Damien Lewis are questionable.",
 "MIA @ GB": "Green Bay (7-6) lost 40-37 to Buffalo and sits ninth in the NFC, a game behind Seattle for the last wild-card spot. TE Tucker Kraft suffered a significant MCL tear and is likely out for the season. Miami (1-12) is eliminated and starts Kyle McCord. Forecast: about 37°F with 10 mph wind and a 35% chance of precipitation.",
 "JAX @ HOU": "Jacksonville (9-4) beat Pittsburgh 27-9 Monday night and clinches a second straight AFC South title with a win in Houston. Trevor Lawrence (concussion) was ruled out Friday after missing practice all week, so Quinn Ewers makes his first Jaguars start; WR Parker Washington (shoulder) returns with no limitations. Houston (5-8) is nearly out of the race; C.J. Stroud starts for the Texans.",
@@ -1576,7 +1576,7 @@
 "IND @ TEN": "AFC South, two teams out of the race. Indianapolis (4-9) is coming off a 27-0 shutout at Philadelphia in which Anthony Richardson threw three touchdowns, but CB Sauce Gardner (neck) and WR Alec Pierce (heel) are on injured reserve. Tennessee (2-11) is eliminated; Cam Ward starts. The Colts are now slight road favorites.",
 "ATL @ WAS": "Washington (6-6-1) beat Houston in overtime and is chasing the Giants in the NFC East; Jayden Daniels practiced fully all week after a light Week 14. Atlanta (3-10) lost 27-13 at Cleveland with Andy Dalton at quarterback; RB Brian Robinson (hamstring) is questionable and DB Billy Bowman Jr. is out.",
 "NYJ @ ARI": "The Jets (4-9) lost 24-22 to Denver with Geno Smith. Arizona (4-9) is eliminated and coming off its bye; Mike LaFleur named Kedon Slovis, who won his first start with 309 yards and three touchdowns against Philadelphia, the starter Wednesday, keeping rookie Carson Beck (back) as the backup. Arizona now says it will be cautious with RB Jeremiyah Love (ankle) this week.",
-"DAL @ LA": "Dallas (5-8) is coming off its bye and is a long shot. The Rams (7-6) lost 27-12 at San Francisco and sit eighth in the NFC, a game out of the last wild-card spot. Matthew Stafford is playing through a UCL sprain in his throwing elbow and is expected to start against Dak Prescott.",
+"DAL @ LA": "Dallas (5-8) is coming off its bye and is a long shot. The Rams (7-6) lost 27-12 at San Francisco and sit eighth in the NFC, a game out of the last wild-card spot. Matthew Stafford is playing through a UCL sprain in his throwing elbow and is expected to start against Dak Prescott. Edge rusher Myles Garrett (knee) is questionable after a limited Friday practice but is expected to play.",
 "DEN @ LV": "Denver (10-3) leads the AFC West and holds the AFC's No. 2 seed after a 24-22 win over the Jets. Las Vegas (5-8) was routed 41-18 by the Chargers and is all but eliminated; rookie Fernando Mendoza starts.",
 "DET @ MIN": "Sunday night, NFC North showdown between two 10-3 teams chasing Chicago (11-2). RB Jahmyr Gibbs (ankle) was limited all week but carries no game designation, so he is expected to return. Detroit's offensive line is thin: LT Penei Sewell is on injured reserve and RT Blake Miller and backup Devin Cochran are out. S Chuck Clark faces a one-game suspension. Vikings TE T.J. Hockenson (illness, chest) is questionable. Minnesota leads the NFL with 47 sacks and has 10 days of rest. Jared Goff vs. Kirk Cousins indoors.",
 "NE @ KC": "Monday night. Kansas City (9-4) lost 30-20 at Cincinnati and trails Denver in the AFC West; Patrick Mahomes pulled his left hamstring in that game but practiced fully Thursday and is expected to start. New England (7-6) sits just outside the AFC field with Drake Maye out at least six weeks and WR A.J. Brown (hamstring) out for the regular season; Tommy DeVito (ribs) is expected to start, with rookie Behren Morton behind him. Forecast: about 60°F with 19 mph wind. RB TreVeyon Henderson (illness) has a chance to play, per Mike Vrabel."
@@ -1586,17 +1586,17 @@
 "so": 8.5,
 "sn": 11.5,
 "to": 38.5,
-"tn": 38.5,
+"tn": 39.5,
 "early": 7.5,
-"read": "Seahawks −8.5 opened and is now −11.5, a 3-point move past 10, with 81% of the early prediction-market money on Seattle. Philadelphia's 27-0 loss and quarterback questions likely drove it; Joe Milton III starts. The move has gone past our projection (SEA by 10.6). The total, briefly up to 39.5, is back to the 38.5 opener on Thursday."
+"read": "Seahawks −8.5 opened and is now −11.5, a 3-point move past 10, with 81% of the early prediction-market money on Seattle. Philadelphia's 27-0 loss and quarterback questions likely drove it; Joe Milton III starts. The move has gone past our projection (SEA by 10.6). The total has ticked back up to 39.5 on game day, a point above the 38.5 opener and slightly toward our projection (40.6); no injury or weather news explains it, so it is likely a small market adjustment."
 },
 "CHI @ BUF": {
 "so": -2.5,
-"sn": -3.0,
+"sn": -3.5,
 "to": 53.5,
-"tn": 56.5,
+"tn": 55.5,
 "early": -1.5,
-"read": "Bills moved from −2.5 to −3, onto the key number 3, with a Borgata book director reporting early public money on Buffalo and on the Over. That's toward our projection (BUF by 4.1). The total is up 3 to 56.5, away from our projection (52.1)."
+"read": "Bills moved from −2.5 to −3 and, by Saturday morning, through the key number 3 to −3.5, with books reporting steady public money on Buffalo. Crossing 3 is a meaningful move; it lands just past our projection (BUF by 4.1 still covers −3.5 narrowly). No new injury news drove it: Greg Rousseau remains questionable after limited practices and DJ Moore (knee) has no designation. The total came down a point from 56.5 to 55.5 with a cold (~29°F) forecast, still above the 53.5 opener and toward our projection (52.1)."
 },
 "CIN @ CAR": {
 "so": 3.0,
@@ -1676,7 +1676,7 @@
 "to": 51.5,
 "tn": 51.5,
 "early": -6.5,
-"read": "Rams dropped from −6 to −3.5 (bet365 −4.5), moving toward the key number 3. Matthew Stafford's UCL sprain in his throwing elbow is the likely reason. The move is away from our projection (LA by 8.3), which doesn't account for the elbow."
+"read": "Rams dropped from −6 to −3.5 (bet365 −4.5), moving toward the key number 3. Matthew Stafford's UCL sprain in his throwing elbow is the likely reason. The move is away from our projection (LA by 8.3), which doesn't account for the elbow. Myles Garrett (knee) is officially questionable after a limited Friday, though reports call Wednesday's absence maintenance and expect him to play; the line has held at −3.5."
 },
 "DEN @ LV": {
 "so": 4.5,
