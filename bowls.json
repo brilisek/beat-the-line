@@ -1,0 +1,4134 @@
+{
+ "kind": "bowls",
+ "made": "Tue Dec 22, 2026, 2:43 PM ET",
+ "P": {
+  "W": 0.25,
+  "SDM": 15.5,
+  "SDT": 15.0,
+  "BASE": 28.0,
+  "TB": -5.1,
+  "MIN": 55
+ },
+ "source": "Lines: CBS Sports consensus (Dec 22, 10:08 AM ET), checked against ESPN/DraftKings, VegasInsider and Circa; openers from VegasInsider or SportsBettingDime (Dec 6–9); betting splits from VegasInsider. Final scores: CBS Sports and ESPN. Ratings: ESPN SP+ (Dec 6). Absences: Covers bowl opt-out tracker (Dec 21) plus team and local news through Dec 22. Weather: AccuWeather and weather.com forecasts (Dec 22); games from Dec 30 on use extended forecasts.",
+ "T": {
+  "Miami (Ohio)": {
+   "n": "Miami (Ohio)",
+   "rec": "8-4",
+   "rk": null,
+   "r": -1.8,
+   "of": -3.4,
+   "df": 2.4,
+   "qb": null,
+   "coach": null,
+   "mot": "norm",
+   "out": []
+  },
+  "Delaware": {
+   "n": "Delaware",
+   "rec": "6-6",
+   "rk": null,
+   "r": -7.6,
+   "of": -0.5,
+   "df": -5.9,
+   "qb": null,
+   "coach": null,
+   "mot": "norm",
+   "out": []
+  },
+  "Toledo": {
+   "n": "Toledo",
+   "rec": "11-2",
+   "rk": null,
+   "r": 4.7,
+   "of": -2.0,
+   "df": 7.0,
+   "qb": "John Alan Richter (3,153 yds, 23 TD) in transfer portal, OUT. Likely Khamoni Robinson (Lenoir-Rhyne transfer, 2-of-6) or Walter Moses; neither has meaningful snaps",
+   "coach": "First-year HC Mike Jacobs (ex-Mercer)",
+   "mot": "norm",
+   "out": [
+    [
+     "John Alan Richter (QB)",
+     "transfer portal",
+     "Out",
+     3.0,
+     "o"
+    ],
+    [
+     "CJ Miller (RB)",
+     "injury (1,000-yd rusher)",
+     "Questionable",
+     0.6,
+     "o"
+    ],
+    [
+     "Ibrahim Traore (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "Georgia Southern": {
+   "n": "Georgia Southern",
+   "rec": "9-4",
+   "rk": null,
+   "r": 9.7,
+   "of": 3.6,
+   "df": 7.0,
+   "qb": "Max Johnson starts (3,000+ yds, 22 TD/4 INT), final college game",
+   "coach": "Clay Helton",
+   "mot": "norm",
+   "out": [
+    [
+     "Colin Alexander (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "Arizona State": {
+   "n": "Arizona State",
+   "rec": "6-6",
+   "rk": null,
+   "r": -0.3,
+   "of": -3.1,
+   "df": 2.7,
+   "qb": "Freshman Jake Fette starts",
+   "coach": "Kenny Dillingham; OC Marcus Arroyo fired; incoming OC Sean Brophy (from Oklahoma State) working with Fette but not installing his offense",
+   "mot": "norm",
+   "out": [
+    [
+     "Reed Harris (WR)",
+     "declared for NFL draft; not among available WRs (Big 12 receiving yards leader)",
+     "Out",
+     0.6,
+     "o"
+    ],
+    [
+     "Omarion Miller (WR)",
+     "not participating",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Rodney Bimage (CB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Jalen Moss (WR)",
+     "out of eligibility, not practicing",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Jaren Hamilton (WR)",
+     "possible transfer, not practicing",
+     "Doubtful",
+     0.25,
+     "o"
+    ],
+    [
+     "Cutter Boley (QB)",
+     "transfer portal",
+     "Out",
+     1.0,
+     "o"
+    ]
+   ]
+  },
+  "Washington": {
+   "n": "Washington",
+   "rec": "8-4",
+   "rk": 22,
+   "r": 10.1,
+   "of": 1.0,
+   "df": 8.9,
+   "qb": "Demond Williams Jr. starts (re-signed for 2027)",
+   "coach": "Jedd Fisch; says he expects no opt-outs",
+   "mot": "norm",
+   "out": [
+    [
+     "Trey Cooley (RB)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ]
+   ]
+  },
+  "Jacksonville State": {
+   "n": "Jacksonville State",
+   "rec": "10-3",
+   "rk": null,
+   "r": 5.5,
+   "of": 0.4,
+   "df": 4.1,
+   "qb": "Jack Moran starts (4 completions, 61 yds in 3 appearances); Caden Creel (CUSA title game MVP; 2,852 pass, 1,003 rush, 30 TD) in transfer portal, OUT",
+   "coach": "Charles Kelly; DC Brian Williams hired by Memphis",
+   "mot": "norm",
+   "out": [
+    [
+     "Caden Creel (QB)",
+     "transfer portal",
+     "Out",
+     3.5,
+     "o"
+    ],
+    [
+     "Tre'Quon Fagans (CB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Cam Stancil (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Marc Woods (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Rob Billings IV (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Walker O'Steen (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Louisiana": {
+   "n": "Louisiana",
+   "rec": "9-3",
+   "rk": null,
+   "r": 6.2,
+   "of": 4.3,
+   "df": 2.2,
+   "qb": "Lunch Winfield starts",
+   "coach": "Michael Desormeaux; DC Jim Salgado hired by Temple",
+   "mot": "norm",
+   "out": [
+    [
+     "JJ Garner (RB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Caden Jensen (TE)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Brent Gordon Jr. (CB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Ashton Wright (DT)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Lake Bates (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Anthony Reagan (RB)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ]
+   ]
+  },
+  "UTSA": {
+   "n": "UTSA",
+   "rec": "11-2",
+   "rk": null,
+   "r": 3.1,
+   "of": 2.7,
+   "df": 0.7,
+   "qb": "Owen McCown starts (2,735 yds, 18 TD, 8 INT), final college game",
+   "coach": "Interim HC: DC Jess Loepp (Jeff Traylor left for Baylor; Zach Kittley hired as next HC; OC Rick Bowie to Marshall)",
+   "mot": "interim",
+   "out": [
+    [
+     "David Amador II (WR)",
+     "injury",
+     "Questionable",
+     0.25,
+     "o"
+    ],
+    [
+     "DJ Allen Jr. (WR)",
+     "injury",
+     "Questionable",
+     0.25,
+     "o"
+    ],
+    [
+     "A'Marion Breland",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Cam Upshaw Jr.",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Davion Hurth",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ]
+   ]
+  },
+  "Air Force": {
+   "n": "Air Force",
+   "rec": "9-3",
+   "rk": null,
+   "r": 3.4,
+   "of": 0.8,
+   "df": 2.0,
+   "qb": "UNCONFIRMED. Liam Szarka (knee, season) and Kemper Hodges both listed injured by Covers; Evan Medders (sophomore, turf toe in late Oct) has been the starter per The Game Haus; Josh Johnson/Howard Fisher IV were fill-ins",
+   "coach": "Troy Calhoun; OC Mike Thiessen hired by San Jose State",
+   "mot": "norm",
+   "out": [
+    [
+     "Liam Szarka (QB)",
+     "knee, season-ending",
+     "Out",
+     0.5,
+     "o"
+    ],
+    [
+     "Kemper Hodges (QB)",
+     "injury",
+     "Doubtful",
+     1.0,
+     "o"
+    ],
+    [
+     "Blake Fletcher (LB)",
+     "injury (92 tackles)",
+     "Out",
+     0.6,
+     "d"
+    ],
+    [
+     "Rocco Conti (RB)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Noah Daniels (DL)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Calix Lemp (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ]
+   ]
+  },
+  "Stanford": {
+   "n": "Stanford",
+   "rec": "7-5",
+   "rk": null,
+   "r": -7.1,
+   "of": -2.2,
+   "df": -3.9,
+   "qb": "Davis Warren starts (started all 12; 3,000 yds, 19 TD), returning in 2027",
+   "coach": "First-year HC Tavita Pritchard; DC Kris Richard fired, Andy Thompson interim co-DC",
+   "mot": "norm",
+   "out": [
+    [
+     "Simione Pale (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Matt Rose (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Brandon Nicholson (CB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Oregon State": {
+   "n": "Oregon State",
+   "rec": "7-5",
+   "rk": null,
+   "r": 7.4,
+   "of": 6.7,
+   "df": 1.0,
+   "qb": "Maalik Murphy likely starts. Braden Atkinson (FBS-best 352.1 ypg, 25 TD/3 INT; hand injury Nov 7) entering transfer portal, Doubtful though still practicing",
+   "coach": "First-year HC JaMarcus Shephard; OC Mitch Dahlen hired by Miami (~Dec 17)",
+   "mot": "norm",
+   "out": [
+    [
+     "Braden Atkinson (QB)",
+     "hand injury + entering transfer portal",
+     "Doubtful",
+     1.5,
+     "o"
+    ],
+    [
+     "Sailasa Vadrawale (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Jacob Anderson (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Dylan Layne (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Will Haverland (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Liberty": {
+   "n": "Liberty",
+   "rec": "11-2",
+   "rk": null,
+   "r": 18.6,
+   "of": 7.0,
+   "df": 10.8,
+   "qb": "Deshawn Purdie (16 TD, 1 INT)",
+   "coach": "Jamey Chadwell",
+   "mot": "norm",
+   "out": [
+    [
+     "Kam Davis (RB)",
+     "injury (1,014 rush yds)",
+     "Questionable",
+     0.6,
+     "o"
+    ],
+    [
+     "Myke Gunn (CB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Lorenzo Payne (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "New Mexico": {
+   "n": "New Mexico",
+   "rec": "11-2",
+   "rk": null,
+   "r": 14.5,
+   "of": 0.2,
+   "df": 14.2,
+   "qb": "Luke Moga (232 yds, TD in MWC title game)",
+   "coach": "Interim HC Spence Nowinsky (Jason Eck to TCU); OC Luke Schleusner to Minnesota; STC Erik Link to Indiana State",
+   "mot": "interim",
+   "out": [
+    [
+     "Scottre Humphrey (RB)",
+     "injury (14 rush TD)",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Jaxton Eck (LB)",
+     "injury",
+     "Questionable",
+     0.25,
+     "d"
+    ],
+    [
+     "Darren Agu (EDGE)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Cole Millward (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Kaden Robnett (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "Wyoming": {
+   "n": "Wyoming",
+   "rec": "7-5",
+   "rk": null,
+   "r": -4.1,
+   "of": -8.5,
+   "df": 3.1,
+   "qb": "Tyler Hughes (William & Mary transfer; 1,238 pass, 676 rush) expected back from injury that cost him last 3 games; still listed injured on Covers. Kaden Anderson entered portal",
+   "coach": "Jay Sawvel; says none of 15 portal-bound players will play",
+   "mot": "flat",
+   "out": [
+    [
+     "Tyler Hughes (QB)",
+     "injury, expected to return",
+     "Questionable",
+     2.0,
+     "o"
+    ],
+    [
+     "Kaden Anderson (QB)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Samuel Harris (RB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Esaia Bogar (DE)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Gary Rutherford (LB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Jaden DaCosta (S)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Brooklyn Cheek (S)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Justin Popovich (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Kalvin Janssen (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Jake Wilson (TE)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ]
+   ]
+  },
+  "Tulane": {
+   "n": "Tulane",
+   "rec": "6-6",
+   "rk": null,
+   "r": -9.1,
+   "of": -8.4,
+   "df": -1.5,
+   "qb": "True freshman Trace Johnson starts; Kadin Semonza (lost job after 4 starts) in portal",
+   "coach": "Will Hall; 4-5 portal entrants, case-by-case on playing",
+   "mot": "norm",
+   "out": [
+    [
+     "Kadin Semonza (QB)",
+     "transfer portal",
+     "Out",
+     0.2,
+     "o"
+    ],
+    [
+     "Ryan Mickow (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "John Bock II (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Garrett Mmahat (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ]
+   ]
+  },
+  "San Diego State": {
+   "n": "San Diego State",
+   "rec": "6-7",
+   "rk": null,
+   "r": -5.5,
+   "of": -6.4,
+   "df": -0.6,
+   "qb": "Stone Saunders has started down the stretch (1,206 yds, 4 TD, 7 INT); Jayden Denegal started early",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Jaylon Hawkins (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Jelani McLaughlin",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Jackson Ford",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Jordan Napier",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Ashdon Wnetrzak",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Josh Hunter (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Bert Emanuel Jr. (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Donovan Brown (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ]
+   ]
+  },
+  "UNLV": {
+   "n": "UNLV",
+   "rec": "8-4",
+   "rk": null,
+   "r": 0.6,
+   "of": -2.0,
+   "df": 1.5,
+   "qb": "Jackson Arnold starts (2,370 pass, 20 TD; 775 rush, 9 TD)",
+   "coach": "Dan Mullen",
+   "mot": "norm",
+   "out": [
+    [
+     "Tre Fulton (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "DeAngelo Irvin (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Elias Rudolph (EDGE)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Landen Thomas (EDGE)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Virginia": {
+   "n": "Virginia",
+   "rec": "7-5",
+   "rk": null,
+   "r": 8.8,
+   "of": 0.3,
+   "df": 7.6,
+   "qb": "Beau Pribula starts (2,141 yds, 19 TD, 329 rush)",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Drake Metcalf",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Maddox Marcellus",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Omillio Agard",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Rico Flores (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Keke Adams",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Noah Vaughn",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Peyton Lewis",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ]
+   ]
+  },
+  "Northwestern": {
+   "n": "Northwestern",
+   "rec": "7-5",
+   "rk": null,
+   "r": 10.5,
+   "of": 3.3,
+   "df": 7.6,
+   "qb": "Nicco Marchiol likely starts; Aidan Chiles (23 total TD) out with upper-body injury since Game 8, no return timeline (returning in 2027)",
+   "coach": "David Braun; OC Chip Kelly hired by Oregon",
+   "mot": "norm",
+   "out": [
+    [
+     "Aidan Chiles (QB)",
+     "upper-body injury",
+     "Out",
+     1.0,
+     "o"
+    ]
+   ]
+  },
+  "James Madison": {
+   "n": "James Madison",
+   "rec": "9-3",
+   "rk": null,
+   "r": 14.1,
+   "of": 6.1,
+   "df": 7.1,
+   "qb": "Camden Coleman (1,882 yds, 17 TD) / JC Evans (1,064 yds, 11 TD) split time; starter not announced. Coleman reported likely to enter portal after the bowl",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "George Pettaway (RB)",
+     "injury (824 yds, 8 TD)",
+     "Questionable",
+     0.6,
+     "o"
+    ],
+    [
+     "DJ Fox",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Braeden Wisloski",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Michael Scott",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Gannon Weathersby",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ]
+   ]
+  },
+  "Pittsburgh": {
+   "n": "Pittsburgh",
+   "rec": "6-6",
+   "rk": null,
+   "r": 3.6,
+   "of": -3.4,
+   "df": 6.2,
+   "qb": "Holden Geriner (966 yds, 4 TD) or Corey Dailey (675 yds, 5 TD); starter not announced. Mason Heintschel out (ACL)",
+   "coach": "DC Cory Sanders hired by Arkansas",
+   "mot": "norm",
+   "out": [
+    [
+     "Mason Heintschel (QB)",
+     "ACL, season",
+     "Out",
+     2.0,
+     "o"
+    ],
+    [
+     "Damon Ferguson Jr. (RB)",
+     "injury (740 yds)",
+     "Questionable",
+     0.6,
+     "o"
+    ],
+    [
+     "La'Vell Wright (RB)",
+     "injury",
+     "Questionable",
+     0.25,
+     "o"
+    ],
+    [
+     "Sean FitzSimmons (DL)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Ryan Carretta",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Jaeden Moore",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ]
+   ]
+  },
+  "Illinois": {
+   "n": "Illinois",
+   "rec": "6-6",
+   "rk": null,
+   "r": 3.7,
+   "of": -0.7,
+   "df": 3.3,
+   "qb": "Dane Eisenmenger (140 yds) or Carson Boyd (40 yds); only 2 QBs available. Katin Houser OUT (fractured hand); Michael Clayton II in portal",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Katin Houser (QB)",
+     "fractured hand",
+     "Out",
+     3.0,
+     "o"
+    ],
+    [
+     "Michael Clayton II (QB)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Matthew Bailey (DB)",
+     "NFL draft opt-out (team-high 92 tkl)",
+     "Out",
+     0.6,
+     "d"
+    ],
+    [
+     "Xavier Scott (DB)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Collin Dixon (WR)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "o"
+    ],
+    [
+     "Hudson Clement (WR)",
+     "shoulder, season",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Kaden Feagin (RB)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Ca'Lil Valentine (RB)",
+     "season-ending injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Nasir Rankin (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Kayden Bennett (EDGE)",
+     "transfer portal",
+     "Out",
+     0,
+     "d"
+    ],
+    [
+     "Zafir Stewart (OL)",
+     "transfer portal",
+     "Doubtful",
+     0,
+     "o"
+    ]
+   ]
+  },
+  "North Carolina": {
+   "n": "North Carolina",
+   "rec": "6-6",
+   "rk": null,
+   "r": 3.5,
+   "of": 0.7,
+   "df": 4.5,
+   "qb": "Travis Burgess expected to start (786 yds, 4 TD, 3 INT); Billy Edwards Jr. injured",
+   "coach": "OC Bobby Petrino hired by UTEP",
+   "mot": "norm",
+   "out": [
+    [
+     "Billy Edwards Jr. (QB)",
+     "injury",
+     "Out",
+     2.0,
+     "o"
+    ],
+    [
+     "Jelani Thurman (TE)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Melkart Abou Jaoude",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Jaylen McGill",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Jakob Weatherspoon",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ]
+   ]
+  },
+  "Marshall": {
+   "n": "Marshall",
+   "rec": "7-5",
+   "rk": null,
+   "r": -9.8,
+   "of": -5.5,
+   "df": -4.5,
+   "qb": "Carlos Del Rio-Wilson has been starter (1,495 yds, 9 TD); The Game Haus says Marshall is down to its third-string QB (not explained/unconfirmed)",
+   "coach": "OC Rod Smith fired; Rick Bowie (UTSA) hired as OC",
+   "mot": "norm",
+   "out": [
+    [
+     "Adrian Norton (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Parker Brault (OL)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "Central Michigan": {
+   "n": "Central Michigan",
+   "rec": "6-6",
+   "rk": null,
+   "r": -12.2,
+   "of": -11.1,
+   "df": 0.4,
+   "qb": "Marcus Beamon expected to start (75 pass yds); Angel Flores injured, Jadyn Glasser in portal",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Angel Flores (QB)",
+     "injury",
+     "Out",
+     2.0,
+     "o"
+    ],
+    [
+     "Jadyn Glasser (QB)",
+     "transfer portal",
+     "Out",
+     0.5,
+     "o"
+    ],
+    [
+     "Langston Lewis (WR)",
+     "suspended (top WR)",
+     "Out",
+     0.6,
+     "o"
+    ],
+    [
+     "Nasir Williams",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Vaughn Blue",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Dontae Robinson (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Xavier White (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Korver Demma (EDGE)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Minnesota": {
+   "n": "Minnesota",
+   "rec": "6-6",
+   "rk": null,
+   "r": -3.0,
+   "of": -9.0,
+   "df": 4.6,
+   "qb": "Max Shikenjanski or true freshman Brady Palmer; Fleck has not named starter. Drake Lindsey, Michael Merdinger, Owen Lansu all entering portal",
+   "coach": "P.J. Fleck (7-0 in bowls); OC Greg Harbaugh fired; Luke Schleusner (New Mexico) hired as OC",
+   "mot": "norm",
+   "out": [
+    [
+     "Drake Lindsey (QB)",
+     "transfer portal",
+     "Out",
+     3.0,
+     "o"
+    ],
+    [
+     "Michael Merdinger (QB)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Owen Lansu (QB)",
+     "transfer portal",
+     "Out",
+     0.1,
+     "o"
+    ],
+    [
+     "Greg Johnson (OL)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "o"
+    ],
+    [
+     "Theorin Randle",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Ashton Beers",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Jacob Simpson",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Zahir Rainer",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Grant Washington",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Samuel Madu",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ]
+   ]
+  },
+  "UCF": {
+   "n": "UCF",
+   "rec": "6-6",
+   "rk": null,
+   "r": 0.5,
+   "of": -0.6,
+   "df": 0.8,
+   "qb": "Alonza Barnett / Keyone Jenkins (2,591 combined yds, 22 TD); starter unclear",
+   "coach": "Scott Frost (2nd season of return)",
+   "mot": "norm",
+   "out": [
+    [
+     "Antione Jackson (CB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Tackett Curtis (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Waden Charles (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Demari Henderson (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Army": {
+   "n": "Army",
+   "rec": "6-5",
+   "rk": null,
+   "r": -1.8,
+   "of": 0.3,
+   "df": -2.4,
+   "qb": "Cale Hellums starts (option)",
+   "coach": "OC Cody Worley hired by Furman",
+   "mot": "norm",
+   "out": [
+    [
+     "Paolo Gennarelli (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Brady Small (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Kyle Kloska (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "Virginia Tech": {
+   "n": "Virginia Tech",
+   "rec": "6-6",
+   "rk": null,
+   "r": -0.4,
+   "of": -1.7,
+   "df": 1.0,
+   "qb": "Ethan Grunkemeyer starts",
+   "coach": "James Franklin; DC Brent Pry fired, Midget calling defense on interim basis",
+   "mot": "norm",
+   "out": [
+    [
+     "Kamari Copeland (DL)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Ayden Greene (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Montavious Cunningham (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Marcellous Hawkins (RB)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Justin Terry (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "Duke": {
+   "n": "Duke",
+   "rec": "7-5",
+   "rk": null,
+   "r": 6.6,
+   "of": 0.1,
+   "df": 7.0,
+   "qb": "Walker Eget starts (2,243 yds, 11 TD, 5 INT); Dan Mahan may also play",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Kyon Loud",
+     "injury (missed last 2 games)",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Luke Mergott",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Tyshon Reed",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Patrick Smith-Young",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Kobe Smith",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "David Anderson (DL)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Arizona": {
+   "n": "Arizona",
+   "rec": "9-3",
+   "rk": 16,
+   "r": 17.8,
+   "of": 9.9,
+   "df": 6.9,
+   "qb": "Noah Fifita starts (3,705 yds, 29 TD, 6 INT); possibly final game",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Tyler Powell",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Rodney Gallagher III (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Jordan McCord III",
+     "transfer portal",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Tre Spivey (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "RJ Mosley",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ]
+   ]
+  },
+  "East Carolina": {
+   "n": "East Carolina",
+   "rec": "7-5",
+   "rk": null,
+   "r": -4.7,
+   "of": -9.5,
+   "df": 4.1,
+   "qb": "Emory Williams (1,240 yds) / Mitch Griffis (970 yds); starter unclear",
+   "coach": "OC Jordan Davis fired; DC Jordon Hankins hired by Georgia Tech",
+   "mot": "norm",
+   "out": [
+    [
+     "Cayman Reynolds (OT)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "South Carolina": {
+   "n": "South Carolina",
+   "rec": "6-6",
+   "rk": null,
+   "r": 8.5,
+   "of": 1.1,
+   "df": 6.3,
+   "qb": "LaNorris Sellers plays (2,312 yds, 18 TD; team-high 777 rush yds); returning in 2027",
+   "coach": "Shane Beamer",
+   "mot": "norm",
+   "out": [
+    [
+     "Dylan Stewart (EDGE)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Vicari Swain (CB/RS)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Fred Johnson",
+     "opt-out",
+     "Out",
+     0.45,
+     "o"
+    ],
+    [
+     "Nyck Harbor (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Matt Fuller",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ]
+   ]
+  },
+  "Clemson": {
+   "n": "Clemson",
+   "rec": "8-4",
+   "rk": null,
+   "r": 2.6,
+   "of": -8.7,
+   "df": 10.1,
+   "qb": "Not announced; walk-on Trent Pearman finished season as starter (447 yds, 2 TD) and is likely. Tait Reynolds out (meniscus); Christopher Vizzina in portal",
+   "coach": "Dabo Swinney",
+   "mot": "norm",
+   "out": [
+    [
+     "Tait Reynolds (QB)",
+     "meniscus",
+     "Out",
+     1.5,
+     "o"
+    ],
+    [
+     "Christopher Vizzina (QB)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Ashton Hampton (CB)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Will Heldt (DE)",
+     "NFL draft opt-out (7 sacks)",
+     "Out",
+     0.6,
+     "d"
+    ],
+    [
+     "Peyton Streko (RB)",
+     "transfer opt-out",
+     "Out",
+     0.45,
+     "o"
+    ],
+    [
+     "Ronan O'Connell (OL)",
+     "transfer opt-out",
+     "Out",
+     0.45,
+     "o"
+    ],
+    [
+     "Jarvis Green (RB)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Brayden Jacobs (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Tristan Smith (WR)",
+     "injury",
+     "Out",
+     0,
+     "o"
+    ],
+    [
+     "Myles Oliver (DB)",
+     "injury",
+     "Out",
+     0,
+     "d"
+    ],
+    [
+     "T.J. Moore (WR)",
+     "injury",
+     "Out",
+     0,
+     "o"
+    ],
+    [
+     "London Merritt",
+     "suspended first half",
+     "Questionable",
+     0,
+     "o"
+    ]
+   ]
+  },
+  "Oklahoma State": {
+   "n": "Oklahoma State",
+   "rec": "8-4",
+   "rk": null,
+   "r": 14.1,
+   "of": 12.2,
+   "df": 1.0,
+   "qb": "Freshman Broderick Vehrs expected to start (105 yds); Drew Mestemaker (3,926 yds, 39 TD) opted out",
+   "coach": "OC Sean Brophy hired by Arizona State",
+   "mot": "norm",
+   "out": [
+    [
+     "Drew Mestemaker (QB)",
+     "NFL draft opt-out",
+     "Out",
+     3.5,
+     "o"
+    ],
+    [
+     "Evan Jackson",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Tate Romney",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Carson Kolb",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Mose Phillips III",
+     "injury",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Caleb Hawkins (RB)",
+     "hand injury, expected to play (1,339 yds)",
+     "Questionable",
+     0.6,
+     "o"
+    ]
+   ]
+  },
+  "Houston": {
+   "n": "Houston",
+   "rec": "9-3",
+   "rk": 18,
+   "r": 13.2,
+   "of": 9.4,
+   "df": 2.4,
+   "qb": "Five-star freshman Keisean Henderson likely; Conner Weigman (2,552 yds, 32 total TD) out since Week 11, questionable/doubtful",
+   "coach": "OC Slade Nagle hired by Florida State; QB coach Shawn Bell promoted to OC",
+   "mot": "norm",
+   "out": [
+    [
+     "Conner Weigman (QB)",
+     "injury since Week 11",
+     "Doubtful",
+     1.0,
+     "o"
+    ],
+    [
+     "Carmycah Glass (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Kenzy West (CB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Oregon": {
+   "n": "Oregon",
+   "rec": "8-4",
+   "rk": 17,
+   "r": 19.3,
+   "of": 7.0,
+   "df": 11.5,
+   "qb": "Dylan Raiola starts (took over after Dante Moore's Week 4 injury); Moore out",
+   "coach": "OC Drew Mehringer fired in Oct (Jay Johnson interim OC); Northwestern OC Chip Kelly hired by Oregon",
+   "mot": "norm",
+   "out": [
+    [
+     "Dante Moore (QB)",
+     "injury (out since Week 4)",
+     "Out",
+     0.2,
+     "o"
+    ],
+    [
+     "Dierre Hill Jr. (RB)",
+     "injury",
+     "Questionable",
+     0.25,
+     "o"
+    ],
+    [
+     "Jordon Davison (RB)",
+     "injury",
+     "Questionable",
+     0.25,
+     "o"
+    ],
+    [
+     "Teitum Tuioti (EDGE)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Dave Iuli (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "A.J. Pugliano (TE)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ]
+   ]
+  },
+  "Louisville": {
+   "n": "Louisville",
+   "rec": "8-4",
+   "rk": null,
+   "r": 17.2,
+   "of": 10.9,
+   "df": 7.3,
+   "qb": "Davin Wydner (42 yds) or Briggs Cherry (24 yds); Lincoln Kienholz OUT (leg, finale)",
+   "coach": null,
+   "mot": "flat",
+   "out": [
+    [
+     "Lincoln Kienholz (QB)",
+     "leg injury",
+     "Out",
+     3.5,
+     "o"
+    ],
+    [
+     "Clev Lubin (EDGE)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Tre Richardson (WR)",
+     "NFL draft opt-out (leading WR)",
+     "Out",
+     0.6,
+     "o"
+    ],
+    [
+     "Tayon Holloway (CB)",
+     "opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Ben Perry (LB)",
+     "opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Isaac Brown (RB)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Jaleel Skinner (TE)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Antonio Watts (S)",
+     "injury",
+     "Out",
+     0.05,
+     "d"
+    ],
+    [
+     "Eryx Daugherty (OL)",
+     "transfer portal",
+     "Out",
+     0,
+     "o"
+    ],
+    [
+     "Naeer Jackson (OT)",
+     "transfer portal",
+     "Out",
+     0,
+     "o"
+    ],
+    [
+     "Micah Rice (S)",
+     "transfer portal",
+     "Out",
+     0,
+     "d"
+    ],
+    [
+     "Ellis McAdoo (OL)",
+     "transfer portal",
+     "Out",
+     0,
+     "o"
+    ],
+    [
+     "Chris Jones Jr. (DL)",
+     "transfer portal",
+     "Out",
+     0,
+     "d"
+    ]
+   ]
+  },
+  "Auburn": {
+   "n": "Auburn",
+   "rec": "8-4",
+   "rk": 23,
+   "r": 10.6,
+   "of": 0.8,
+   "df": 8.6,
+   "qb": "Byrum Brown starts (2,169 pass, 16 TD; 771 rush, 11 TD)",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Bryce Deas (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "De'Marcus Riddick (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Xavier Atkins (LB)",
+     "dismissed/portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Fred Gaskin III (S)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Bryson Washington (RB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Jacoby Mathews (S)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Penn State": {
+   "n": "Penn State",
+   "rec": "7-5",
+   "rk": null,
+   "r": 11.1,
+   "of": 1.6,
+   "df": 9.8,
+   "qb": "Rocco Becht starts (2,635 yds, 21 TD, 6 INT)",
+   "coach": "Matt Campbell (first season)",
+   "mot": "norm",
+   "out": [
+    [
+     "Tony Rojas (LB)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Andrew Rappleyea (TE)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "o"
+    ],
+    [
+     "Audavion Collins (CB)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Carson Hansen (RB)",
+     "injury",
+     "Questionable",
+     0.25,
+     "o"
+    ],
+    [
+     "Cam Wallace (RB)",
+     "injury",
+     "Questionable",
+     0.25,
+     "o"
+    ],
+    [
+     "James Peoples (RB)",
+     "injury",
+     "Questionable",
+     0.25,
+     "o"
+    ],
+    [
+     "Brock Riker (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Brett Eskildsen (WR)",
+     "injury",
+     "Out",
+     0.1,
+     "o"
+    ],
+    [
+     "Zion Tracy (CB)",
+     "injury",
+     "Out",
+     0,
+     "d"
+    ],
+    [
+     "Caleb Bacon (EDGE)",
+     "injury",
+     "Out",
+     0,
+     "d"
+    ],
+    [
+     "Ben Whitver (WR)",
+     "transfer portal",
+     "Out",
+     0,
+     "o"
+    ]
+   ]
+  },
+  "Kentucky": {
+   "n": "Kentucky",
+   "rec": "8-4",
+   "rk": 24,
+   "r": 6.8,
+   "of": 2.0,
+   "df": 5.0,
+   "qb": "Kenny Minchey starts (2,572 yds, 16 TD, 4 INT)",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "CJ Baxter (RB)",
+     "ankle",
+     "Questionable",
+     0.25,
+     "o"
+    ],
+    [
+     "Jason Patterson (RB)",
+     "injury",
+     "Questionable",
+     0.25,
+     "o"
+    ],
+    [
+     "Malachi Wood (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "Florida": {
+   "n": "Florida",
+   "rec": "8-4",
+   "rk": 19,
+   "r": 10.0,
+   "of": 1.7,
+   "df": 6.6,
+   "qb": "Aaron Philo (returning 2027); Trammel Jones also played",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Jadan Baugh (RB)",
+     "possible opt-out",
+     "Questionable",
+     0.45,
+     "o"
+    ],
+    [
+     "Emeka Ugorji (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "DJ Coleman (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Lacota Dippre (TE)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Jaden Robinson (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Vernell Brown (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Caden Jones (OT)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Dijon Johnson (CB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "CJ Bronaugh (CB)",
+     "transfer portal",
+     "Out",
+     0.2,
+     "d"
+    ],
+    [
+     "JaReylan McCoy (EDGE)",
+     "transfer portal",
+     "Out",
+     0,
+     "d"
+    ]
+   ]
+  },
+  "Nebraska": {
+   "n": "Nebraska",
+   "rec": "7-5",
+   "rk": null,
+   "r": 12.9,
+   "of": 1.9,
+   "df": 11.8,
+   "qb": "Anthony Colandrea starts (returning 2027)",
+   "coach": "Matt Rhule; OC Dana Holgorsen fired, QB coach Glenn Thomas interim OC",
+   "mot": "norm",
+   "out": [
+    [
+     "Andrew Marshall (CB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Jahsear Whittington (DL)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Owen Chambliss (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Anthony Jones Jr. (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Keelan Smith (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ]
+   ]
+  },
+  "SMU": {
+   "n": "SMU",
+   "rec": "7-5",
+   "rk": null,
+   "r": 7.7,
+   "of": 4.5,
+   "df": 3.4,
+   "qb": "Kevin Jennings (3,514 yds, 28 TD) questionable (ankle); Ty Hawkins starts if he can't",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Kevin Jennings (QB)",
+     "ankle",
+     "Questionable",
+     3.0,
+     "o"
+    ],
+    [
+     "Kendrick Raphael (RB)",
+     "transfer portal (954 yds, 11 TD)",
+     "Out",
+     0.6,
+     "o"
+    ],
+    [
+     "Addison Nichols (OG)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Jimmy Wyrick (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Tyren Polley Jr. (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Josh Bates (OL)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Yannick Smith (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Jarvis Lee (CB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Jahkai Lang (EDGE)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Zadian Gentry (CB)",
+     "transfer portal",
+     "Out",
+     0.05,
+     "d"
+    ],
+    [
+     "Daylon Singleton (WR)",
+     "transfer portal",
+     "Out",
+     0,
+     "o"
+    ]
+   ]
+  },
+  "UCLA": {
+   "n": "UCLA",
+   "rec": "10-3",
+   "rk": 15,
+   "r": 15.5,
+   "of": 1.1,
+   "df": 14.0,
+   "qb": "Ty Dieffenbach starts (1,771 yds, 10 TD, 8 INT); Nico Iamaleava out (knee, since Week 7)",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Nico Iamaleava (QB)",
+     "knee",
+     "Out",
+     1.0,
+     "o"
+    ],
+    [
+     "Jalen Woods (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Hall Schmidt (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "USC": {
+   "n": "USC",
+   "rec": "9-3",
+   "rk": 12,
+   "r": 17.7,
+   "of": 9.4,
+   "df": 8.3,
+   "qb": "Jayden Maiava starts (3,251 yds, 25 TD, 9 INT)",
+   "coach": "OC/QB coach Luke Huard hired by Purdue",
+   "mot": "norm",
+   "out": [
+    [
+     "Elijah Paige (OT)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "o"
+    ],
+    [
+     "Jide Abasiri (DL)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Hayden Treter (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Zacharyus Williams (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Kameryn Crawford (EDGE)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Braylan Shelby (EDGE)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Marcelles Williams (CB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Floyd Boucard (DL)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Jamaal Jarrett (EDGE)",
+     "transfer portal",
+     "Out",
+     0.05,
+     "d"
+    ],
+    [
+     "Isaiah Rubin (CB)",
+     "transfer portal",
+     "Out",
+     0,
+     "d"
+    ],
+    [
+     "Cash Jacobsen (OL)",
+     "transfer portal",
+     "Out",
+     0,
+     "o"
+    ]
+   ]
+  },
+  "Ole Miss": {
+   "n": "Ole Miss",
+   "rec": "8-4",
+   "rk": 21,
+   "r": 17.6,
+   "of": 8.9,
+   "df": 7.3,
+   "qb": "Trinidad Chambliss starts (3,090 pass, 26 TD; 8 rush TD)",
+   "coach": "OC John David Baker hired by Baylor",
+   "mot": "norm",
+   "out": [
+    [
+     "Kewan Lacy (RB)",
+     "season-ending injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Patrick Kutas (OL)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Keaton Thomas (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Edwin Joseph (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Connor Howes (OT)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Traylon Ray (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Makhi Frazier (RB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "JaMichael Garrett (LB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Baylor": {
+   "n": "Baylor",
+   "rec": "6-6",
+   "rk": null,
+   "r": 8.7,
+   "of": -0.4,
+   "df": 8.9,
+   "qb": "Nate Bennett expected to start (581 yds, 6 TD, 75.8%); DJ Lagway (2,561 yds, 19 total TD) in portal",
+   "coach": "Interim HC Joe Klanderman (DC) since Week 9 after Dave Aranda fired; Jeff Traylor hired as next HC; OC Jake Spavital hired by Arkansas",
+   "mot": "interim",
+   "out": [
+    [
+     "DJ Lagway (QB)",
+     "transfer portal",
+     "Out",
+     3.0,
+     "o"
+    ],
+    [
+     "Garrick Ponder (EDGE)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Missouri": {
+   "n": "Missouri",
+   "rec": "7-5",
+   "rk": null,
+   "r": 10.3,
+   "of": 2.3,
+   "df": 8.7,
+   "qb": "Matt Zollers expected to start (96 yds this season); Austin Simmons (3,078 yds, 28 TD) opted out",
+   "coach": "OC Chip Lindsey hired by UL Monroe",
+   "mot": "norm",
+   "out": [
+    [
+     "Austin Simmons (QB)",
+     "NFL draft opt-out",
+     "Out",
+     2.5,
+     "o"
+    ],
+    [
+     "Cayden Green (OT)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "o"
+    ],
+    [
+     "Langden Kitchen (EDGE)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Oklahoma": {
+   "n": "Oklahoma",
+   "rec": "8-4",
+   "rk": 14,
+   "r": 10.0,
+   "of": -3.7,
+   "df": 12.6,
+   "qb": "John Mateer starts",
+   "coach": "Brent Venables; Jason Witten (interim OC since Week 10) named permanent OC after Ben Arbuckle fired",
+   "mot": "norm",
+   "out": [
+    [
+     "David Stone (DL)",
+     "NFL draft opt-out (5.5 sacks)",
+     "Out",
+     0.6,
+     "d"
+    ],
+    [
+     "E'Marion Harris (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Reggie Powers III (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Tory Blaylock (RB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Darius Afalava (OL)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Gabe Sawchuk (RB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Jett Niu (QB)",
+     "transfer portal",
+     "Out",
+     0.1,
+     "o"
+    ],
+    [
+     "Ace Hodges (OL)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "Wisconsin": {
+   "n": "Wisconsin",
+   "rec": "8-4",
+   "rk": 25,
+   "r": 13.9,
+   "of": -1.7,
+   "df": 14.4,
+   "qb": "Colton Joseph starts (Old Dominion transfer)",
+   "coach": "Luke Fickell",
+   "mot": "norm",
+   "out": [
+    [
+     "Sebastian Cheecks (LB)",
+     "opt-out (7 sacks)",
+     "Out",
+     0.6,
+     "d"
+    ],
+    [
+     "Matthew Jung (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Javan Robinson (CB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Kevin Heywood (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "Memphis": {
+   "n": "Memphis",
+   "rec": "8-4",
+   "rk": null,
+   "r": 8.8,
+   "of": 9.3,
+   "df": -0.3,
+   "qb": "Air Noland expected to start (83 yds; ex-Ohio State/South Carolina); Marcus Stokes (3,307 yds, 35 total TD) in portal",
+   "coach": "DC Lance Guidry and STC Tim Conner fired",
+   "mot": "norm",
+   "out": [
+    [
+     "Marcus Stokes (QB)",
+     "transfer portal",
+     "Out",
+     3.3,
+     "o"
+    ],
+    [
+     "Stonka Burnside (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Brady Kluse (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Philippe LaForge (K)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Ahmere Foster (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Hunter Tipton (TE)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Aaron Karas (OT)",
+     "injury",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "Louisiana Tech": {
+   "n": "Louisiana Tech",
+   "rec": "9-4",
+   "rk": null,
+   "r": 1.1,
+   "of": 0.2,
+   "df": 2.1,
+   "qb": "Jackson Bradley expected to start (3 pass yds this season); Blake Baker (2,418 yds, 26 TD) and Trey Kuku both in portal",
+   "coach": "HC Sonny Cumbie hired by New Mexico; interim coach for bowl (name not confirmed)",
+   "mot": "flat",
+   "out": [
+    [
+     "Blake Baker (QB)",
+     "transfer portal",
+     "Out",
+     3.0,
+     "o"
+    ],
+    [
+     "Trey Kuku (QB)",
+     "transfer portal",
+     "Out",
+     0.5,
+     "o"
+    ],
+    [
+     "Eli Finley (TE)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "o"
+    ],
+    [
+     "Jalen Mickens (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Hayden Christman (OT)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Janard Lockhardt (CB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Alonzo Jackson Jr. (LB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Sam Fongang (S)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Ty Jones (S)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Harrison Williams (RB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ]
+   ]
+  },
+  "Ohio": {
+   "n": "Ohio",
+   "rec": "8-4",
+   "rk": null,
+   "r": -1.6,
+   "of": -2.4,
+   "df": 0.7,
+   "qb": "Levi Davis expected if Nick Poulos (1,366 pass, 400 rush, 14 TD; hurt vs Toledo in finale) can't go",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Nick Poulos (QB)",
+     "injury in finale",
+     "Doubtful",
+     2.0,
+     "o"
+    ],
+    [
+     "Michael Molnar (LB)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "North Dakota State": {
+   "n": "North Dakota State",
+   "rec": "10-3",
+   "rk": null,
+   "r": 10.3,
+   "of": -1.5,
+   "df": 11.4,
+   "qb": "Nathan Hayes starts",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "DJ Scott (RB)",
+     "injury (missed conf. title game; leading rusher)",
+     "Questionable",
+     0.6,
+     "o"
+    ],
+    [
+     "Jaylin Crumby (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Marion Moore (CB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Keenan Wilson (DL)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "d"
+    ]
+   ]
+  },
+  "Iowa State": {
+   "n": "Iowa State",
+   "rec": "6-6",
+   "rk": null,
+   "r": -1.0,
+   "of": 0.6,
+   "df": -1.5,
+   "qb": "Jaylen Raynor starts (2,239 yds, 14 TD, 7 INT)",
+   "coach": null,
+   "mot": "norm",
+   "out": [
+    [
+     "Cody Jackson (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Dom Overby (WR)",
+     "injury",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Isaac Terrell (EDGE)",
+     "transfer portal (team-high 3.5 sacks)",
+     "Out",
+     0.6,
+     "d"
+    ],
+    [
+     "Braden Smith (OL)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ]
+   ]
+  },
+  "LSU": {
+   "n": "LSU",
+   "rec": "7-5",
+   "rk": null,
+   "r": 20.0,
+   "of": 6.1,
+   "df": 15.4,
+   "qb": "Sam Leavitt starts (3,250 yds, 21 TD, 12 INT)",
+   "coach": "OC Charlie Weis Jr. hired by Alabama; DC Blake Baker hired by Ohio State; STC Joe Houston fired",
+   "mot": "norm",
+   "out": [
+    [
+     "Trey'Dez Green (TE)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "o"
+    ],
+    [
+     "Ty Benefield (S)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Whit Weeks (LB)",
+     "NFL draft opt-out",
+     "Out",
+     0.45,
+     "d"
+    ],
+    [
+     "Winston Watkins (WR)",
+     "thumb injury",
+     "Questionable",
+     0.25,
+     "o"
+    ],
+    [
+     "Jhase Thomas (S)",
+     "injury",
+     "Out",
+     0.25,
+     "d"
+    ],
+    [
+     "Harlem Berry (RB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Jayce Brown (WR)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Landen Clark (QB)",
+     "transfer portal",
+     "Out",
+     0.1,
+     "o"
+    ]
+   ]
+  }
+ },
+ "games": [
+  {
+   "id": "puertorico",
+   "lab": "Puerto Rico Bowl",
+   "ko": "2026-12-22T18:30:00Z",
+   "v": "Juan Ramon Loubriel Stadium, Bayamon, PR",
+   "tv": "ESPN",
+   "a": "Miami (Ohio)",
+   "h": "Delaware",
+   "hfa": 0,
+   "sp": -2.5,
+   "tot": 57.5,
+   "so": 2.5,
+   "to": 54.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN gamecast DK Delaware -2.5/56.5; VSiN Circa Mon night Delaware -2, 55.5; open SBD Dec 9 (Miami OH -2.5). Kickoff 6:30 PM ET, not final",
+   "story": "Miami (Ohio), 8-4 out of the MAC, faces Delaware (6-6), which is in only its second FBS season. The line has flipped toward Delaware since it opened, without injury news to explain it. Warm and humid in Bayamón, with little rain expected.",
+   "read": "Flipped from Miami (Ohio) −2.5 to Delaware −2.5, and the total is up 3. No quarterback or opt-out news found that explains it, so it is likely betting-driven.",
+   "w": {
+    "d": 0,
+    "t": 81,
+    "wd": 10,
+    "pp": 3,
+    "ty": "rain",
+    "c": "Forecast: 81°F, SE wind 10 mph, mostly clear, warm/humid"
+   },
+   "rh": 24,
+   "ra": 24,
+   "mg": -5.8,
+   "tt": 60.6,
+   "mu": 0.4,
+   "tmu": 58.3,
+   "pcov": 46.0,
+   "pover": 52.1,
+   "gap": 8.3
+  },
+  {
+   "id": "cure",
+   "lab": "Cure Bowl",
+   "ko": "2026-12-22T22:00:00Z",
+   "v": "Acrisure Bounce House, Orlando, FL",
+   "tv": "ESPN",
+   "a": "Toledo",
+   "h": "Georgia Southern",
+   "hfa": 0,
+   "sp": -10.5,
+   "tot": 51.5,
+   "so": -6.5,
+   "to": 48.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VSiN Circa Mon night GaSo -11, 52; open SBD Dec 9",
+   "story": "Georgia Southern QB Max Johnson, in his seventh season at his fourth school, plays his final college game after throwing for 3,000+ yards with a 22-4 TD-INT ratio. Toledo is under first-year coach Mike Jacobs and starts a backup QB after John Alan Richter entered the portal. Both defenses are strong (Toledo 4.56 yards per play allowed).",
+   "read": "Georgia Southern went from −6.5 to −10.5, through 7, after Toledo starting QB John Alan Richter entered the portal. The total rose 3 even with storms in the forecast.",
+   "w": {
+    "d": 0,
+    "t": 71,
+    "wd": 10,
+    "pp": 40,
+    "ty": "rain",
+    "c": "Forecast: 71°F, ESE 10 mph; showers 31% at kickoff rising to ~50% (t-storms) by 8 PM"
+   },
+   "rh": 18,
+   "ra": 17,
+   "mg": 8.0,
+   "tt": 44.1,
+   "mu": 9.9,
+   "tmu": 49.6,
+   "pcov": 48.9,
+   "pover": 45.1,
+   "gap": 2.5
+  },
+  {
+   "id": "independence",
+   "lab": "Independence Bowl",
+   "ko": "2026-12-23T01:30:00Z",
+   "v": "Independence Stadium, Shreveport, LA",
+   "tv": "ESPN",
+   "a": "Arizona State",
+   "h": "Washington",
+   "hfa": 0,
+   "sp": -9.5,
+   "tot": 48.5,
+   "so": -4.5,
+   "to": 49.5,
+   "bets": "VI: 55% of spread tickets on Arizona State, 97% of early spread money on Washington",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VegasInsider consensus -9.5/49.5; open VegasInsider",
+   "story": "No. 22 Washington (8-4) won five of its last six, including upsets of Indiana and Oregon. Arizona State (6-6, 4-5 Big 12) plays without its top two receivers, Reed Harris and Omarion Miller, and starts freshman QB Jake Fette. Kenny Dillingham faces former Arizona coach Jedd Fisch.",
+   "read": "Washington went from −4.5 to −9.5, through 7, after Arizona State lost its top two receivers (Reed Harris and Omarion Miller). Tickets leaned Arizona State but 97% of early money was on Washington, a sign the bigger bets drove it.",
+   "w": {
+    "d": 0,
+    "t": 66,
+    "wd": 12,
+    "pp": 64,
+    "ty": "rain",
+    "c": "Forecast: 66°F, S ~12 mph, showers/t-storms 64% at 7-8 PM CT; severe storms possible"
+   },
+   "rh": 25,
+   "ra": 25,
+   "mg": 12.1,
+   "tt": 42.8,
+   "mu": 10.2,
+   "tmu": 47.1,
+   "pcov": 52.3,
+   "pover": 46.2,
+   "gap": 2.6
+  },
+  {
+   "id": "neworleans",
+   "lab": "New Orleans Bowl",
+   "ko": "2026-12-23T19:00:00Z",
+   "v": "Caesars Superdome, New Orleans, LA",
+   "tv": "ESPN",
+   "a": "Jacksonville State",
+   "h": "Louisiana",
+   "hfa": 0,
+   "sp": -3,
+   "tot": 48.5,
+   "so": -2.5,
+   "to": 48.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; BUSR Dec 19 Louisiana -3/49.5; open FanDuel Research Dec 7 (SBD opener total listed 54.5 — conflicting)",
+   "story": "Rematch of the 2023 New Orleans Bowl, which Jacksonville State won in overtime. Jacksonville State (10-3) won the CUSA title 20-17 at Liberty but loses title-game MVP QB Caden Creel to the portal. Louisiana (9-3, 6-2 Sun Belt) is 6-0 at home and on a four-game win streak.",
+   "read": "Louisiana moved from −2.5 onto 3. A small move for losing Jacksonville State QB Caden Creel to the portal; the opening total is disputed between books.",
+   "w": {
+    "d": 1,
+    "t": 72,
+    "wd": 0,
+    "pp": 0,
+    "ty": "rain",
+    "c": "Indoors (dome, Caesars Superdome fixed roof)"
+   },
+   "rh": 25,
+   "ra": 19,
+   "mg": 4.0,
+   "tt": 56.7,
+   "mu": 3.2,
+   "tmu": 50.5,
+   "pcov": 51.8,
+   "pover": 55.4,
+   "gap": 1.0
+  },
+  {
+   "id": "armedforces",
+   "lab": "Armed Forces Bowl",
+   "ko": "2026-12-23T22:30:00Z",
+   "v": "Amon G. Carter Stadium, Fort Worth, TX",
+   "tv": "ESPN",
+   "a": "UTSA",
+   "h": "Air Force",
+   "hfa": 0,
+   "sp": -10,
+   "tot": 54.5,
+   "so": -6.5,
+   "to": 51.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 AF -9.5/54.5; open SBD Dec 9",
+   "story": "First-ever meeting. UTSA (11-2) won its first AAC title and is coached by interim Jess Loepp after Jeff Traylor left for Baylor; Zach Kittley is the incoming coach. Air Force (9-3) has won five straight bowls and leads the nation in rushing (335.9 ypg), and this is its record eighth Armed Forces Bowl appearance.",
+   "read": "Air Force went from −6.5 to −10, through 7, and the total rose 3. UTSA plays under an interim coach; Air Force's own starting QB is still unconfirmed.",
+   "w": {
+    "d": 0,
+    "t": 44,
+    "wd": 15,
+    "pp": 5,
+    "ty": "rain",
+    "c": "Forecast: 44°F, NW 13-15 mph breezy, sunny, post-front chill (feels ~37)"
+   },
+   "rh": 25,
+   "ra": 18,
+   "mg": -1.3,
+   "tt": 58.0,
+   "mu": 7.2,
+   "tmu": 55.4,
+   "pcov": 43.2,
+   "pover": 52.3,
+   "gap": 11.3
+  },
+  {
+   "id": "poinsettia",
+   "lab": "Poinsettia Bowl",
+   "ko": "2026-12-24T00:30:00Z",
+   "v": "Snapdragon Stadium, San Diego, CA",
+   "tv": "The CW",
+   "a": "Stanford",
+   "h": "Oregon State",
+   "hfa": 0,
+   "sp": -1.5,
+   "tot": 64.5,
+   "so": -1.5,
+   "to": 60.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "story": "Former Pac-12 rivals meet for the 91st time and the first time on a true neutral field. Stanford leads the series 59-28-3, but Oregon State has won the last three. Both teams are 7-5. Stanford is in its first bowl since 2018 and has won five of its last six; Oregon State is in its first bowl since 2023.",
+   "read": "The spread hasn't moved, but the total jumped 4 to 64.5 even with Oregon State QB Braden Atkinson likely out.",
+   "w": {
+    "d": 0,
+    "t": 60,
+    "wd": 8,
+    "pp": 0,
+    "ty": "rain",
+    "c": "Forecast: ~60°F at 4:30 PM PT falling into 50s, N 8 mph, sunny"
+   },
+   "rh": 26,
+   "ra": 26,
+   "mg": 13.0,
+   "tt": 67.9,
+   "mu": 4.4,
+   "tmu": 65.3,
+   "pcov": 57.7,
+   "pover": 52.2,
+   "gap": 11.5
+  },
+  {
+   "id": "frisco",
+   "lab": "Frisco Bowl",
+   "ko": "2026-12-24T02:00:00Z",
+   "v": "Ford Center at The Star, Frisco, TX",
+   "tv": "ESPN",
+   "a": "Liberty",
+   "h": "New Mexico",
+   "hfa": 0,
+   "sp": 3,
+   "tot": 43.5,
+   "so": 3.5,
+   "to": 40.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "story": "Two 11-2 teams. No. 25 New Mexico won the Mountain West title but is led by interim Spence Nowinsky after Jason Eck left for TCU. Liberty went 8-0 in CUSA, then blew a 14-point lead in a 20-17 title-game loss to Jacksonville State.",
+   "read": "Spread steady near Liberty −3; the total rose 3 in a game played indoors.",
+   "w": {
+    "d": 1,
+    "t": 72,
+    "wd": 0,
+    "pp": 0,
+    "ty": "rain",
+    "c": "Indoors (Ford Center at The Star, enclosed)"
+   },
+   "rh": 20,
+   "ra": 20,
+   "mg": -5.1,
+   "tt": 43.1,
+   "mu": -3.5,
+   "tmu": 43.4,
+   "pcov": 47.3,
+   "pover": 49.7,
+   "gap": 2.1
+  },
+  {
+   "id": "newmexico",
+   "lab": "New Mexico Bowl",
+   "ko": "2026-12-24T19:30:00Z",
+   "v": "University Stadium, Albuquerque, NM",
+   "tv": "ESPN",
+   "a": "Wyoming",
+   "h": "Tulane",
+   "hfa": 0,
+   "sp": 2,
+   "tot": 46.5,
+   "so": 3.5,
+   "to": 44.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "story": "Wyoming (7-5) is in its first bowl since 2023 and will be without 15 portal-bound players. Tulane (6-6) is in its fifth straight bowl after losing 28 players from its 2025 CFP team. QB Tyler Hughes is expected back for Wyoming.",
+   "read": "Wyoming slipped from −3.5 to −2, off 3; the total rose 2. Wyoming says none of its 15 portal entrants will play.",
+   "w": {
+    "d": 0,
+    "t": 33,
+    "wd": 7,
+    "pp": 0,
+    "ty": "snow",
+    "c": "Forecast: 33°F at 12:30 PM MT, NNW 7 mph, sunny; bitter cold after Dec 22 snow"
+   },
+   "rh": 26,
+   "ra": 26,
+   "mg": -2.2,
+   "tt": 40.7,
+   "mu": -2.0,
+   "tmu": 45.0,
+   "pcov": 48.6,
+   "pover": 46.1,
+   "gap": 0.2
+  },
+  {
+   "id": "hawaii",
+   "lab": "Hawai'i Bowl",
+   "ko": "2026-12-25T00:00:00Z",
+   "v": "Clarence T.C. Ching Athletics Complex, Honolulu, HI",
+   "tv": "ESPN",
+   "a": "San Diego State",
+   "h": "UNLV",
+   "hfa": 0,
+   "sp": -2.5,
+   "tot": 50.5,
+   "so": -1.5,
+   "to": 52.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "story": "Former Mountain West rivals meet. UNLV (8-4) is in a school-record fourth straight bowl and on a three-game win streak. San Diego State (6-7) reached the Pac-12 title game and leads the all-time series 22-11.",
+   "read": "UNLV edged from −1.5 to −2.5 and the total fell 2.",
+   "w": {
+    "d": 0,
+    "t": 79,
+    "wd": 13,
+    "pp": 25,
+    "ty": "rain",
+    "c": "Forecast: 79°F, NE trades 13 mph, sun and clouds, passing shower 25%"
+   },
+   "rh": 27,
+   "ra": 21,
+   "mg": 6.4,
+   "tt": 49.3,
+   "mu": 3.5,
+   "tmu": 50.2,
+   "pcov": 53.8,
+   "pover": 49.2,
+   "gap": 3.9
+  },
+  {
+   "id": "pinstripe",
+   "lab": "Pinstripe Bowl",
+   "ko": "2026-12-26T17:00:00Z",
+   "v": "Yankee Stadium, Bronx, NY",
+   "tv": "ABC",
+   "a": "Virginia",
+   "h": "Northwestern",
+   "hfa": 0,
+   "sp": -2.5,
+   "tot": 42.5,
+   "so": -1.5,
+   "to": 42.5,
+   "bets": "VI: spread tickets roughly even; 70% of early spread money on Virginia",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VegasInsider consensus same; open VegasInsider",
+   "story": "First-ever meeting, at Yankee Stadium. Both teams are 7-5. Virginia won its last three, including 37-13 over Virginia Tech. Northwestern ended a four-game losing streak to Illinois and likely starts backup QB Nicco Marchiol with Aidan Chiles injured.",
+   "read": "Northwestern moved from −1.5 to −2.5 with Aidan Chiles still out; about 70% of early money is on Virginia, so the move went against the bigger bets.",
+   "w": {
+    "d": 0,
+    "t": 43,
+    "wd": 9,
+    "pp": 16,
+    "ty": "rain",
+    "c": "Forecast: 43°F, SW 9 mph, increasing clouds"
+   },
+   "rh": 28,
+   "ra": 28,
+   "mg": 1.8,
+   "tt": 47.0,
+   "mu": 2.3,
+   "tmu": 43.6,
+   "pcov": 50.8,
+   "pover": 53.0,
+   "gap": 0.7
+  },
+  {
+   "id": "fenway",
+   "lab": "Fenway Bowl",
+   "ko": "2026-12-26T19:00:00Z",
+   "v": "Fenway Park, Boston, MA",
+   "tv": "ESPN",
+   "a": "James Madison",
+   "h": "Pittsburgh",
+   "hfa": 0,
+   "sp": 4.5,
+   "tot": 51.5,
+   "so": -1.5,
+   "to": 53.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 JMU -5.5/51.5; open SBD Dec 9 Pitt -1.5 (FanDuel list had JMU -3.5 — opener conflicting)",
+   "story": "James Madison (9-3, 6-2 Sun Belt) averages 41.2 ppg, fifth in FBS. Pitt (6-6) started 5-0 before losing QB Mason Heintschel to a torn ACL, but has the nation's No. 1 run defense (67.8 ypg).",
+   "read": "Flipped from Pittsburgh −1.5 to James Madison −4.5, through 3. Pitt is without QB Mason Heintschel and hasn't named a starter.",
+   "w": {
+    "d": 0,
+    "t": 44,
+    "wd": 14,
+    "pp": 15,
+    "ty": "rain",
+    "c": "Forecast: 44°F, SW 14 mph, partly sunny"
+   },
+   "rh": 28,
+   "ra": 28,
+   "mg": -12.0,
+   "tt": 45.4,
+   "mu": -6.4,
+   "tmu": 50.0,
+   "pcov": 44.1,
+   "pover": 45.9,
+   "gap": 7.5
+  },
+  {
+   "id": "dukesmayo",
+   "lab": "Duke's Mayo Bowl",
+   "ko": "2026-12-26T20:30:00Z",
+   "v": "Bank of America Stadium, Charlotte, NC",
+   "tv": "ABC",
+   "a": "Illinois",
+   "h": "North Carolina",
+   "hfa": 0,
+   "sp": -6.5,
+   "tot": 47.5,
+   "so": -4,
+   "to": 48.5,
+   "bets": "VI: ~60% of tickets on UNC, ~76% of cash on Illinois",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VegasInsider consensus same; open VegasInsider",
+   "story": "Both teams are 6-6. Illinois is without QB Katin Houser (fractured hand) and several defensive and offensive starters, and has only two healthy QBs. UNC is in its first bowl since 2024 and starts backup QB Travis Burgess.",
+   "read": "North Carolina went from −4 to −6.5 as Illinois fell to its third-string quarterback, even though about 76% of the cash is on Illinois. North Carolina is also on a backup QB.",
+   "w": {
+    "d": 0,
+    "t": 51,
+    "wd": 6,
+    "pp": 10,
+    "ty": "rain",
+    "c": "Forecast: 51°F, SSW 6 mph, partly sunny"
+   },
+   "rh": 28,
+   "ra": 28,
+   "mg": 2.9,
+   "tt": 46.7,
+   "mu": 5.6,
+   "tmu": 47.3,
+   "pcov": 48.4,
+   "pover": 49.5,
+   "gap": 3.6
+  },
+  {
+   "id": "68ventures",
+   "lab": "68 Ventures Bowl",
+   "ko": "2026-12-26T22:30:00Z",
+   "v": "Hancock Whitney Stadium, Mobile, AL",
+   "tv": "ESPN",
+   "a": "Marshall",
+   "h": "Central Michigan",
+   "hfa": 0,
+   "sp": 3.5,
+   "tot": 46.5,
+   "so": -1.5,
+   "to": 50.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 Marshall -3.5/47.5; open SBD Dec 9 CMU -1.5 (FanDuel list had Marshall -2.5 — opener conflicting)",
+   "story": "Marshall (7-5) is in its first bowl since 2023, and all five of its losses came to bowl teams. Central Michigan (6-6) is in its second straight bowl and will start third-string QB Marcus Beamon, without its top receiver Langston Lewis (suspended).",
+   "read": "Flipped from Central Michigan −1.5 to Marshall −3.5, through 3, and the total fell 4. Central Michigan is down to its third-string QB and its top receiver is suspended.",
+   "w": {
+    "d": 0,
+    "t": 58,
+    "wd": 5,
+    "pp": 3,
+    "ty": "rain",
+    "c": "Forecast: 58°F, SE 5 mph, mostly sunny"
+   },
+   "rh": 28,
+   "ra": 28,
+   "mg": -6.0,
+   "tt": 44.8,
+   "mu": -4.1,
+   "tmu": 46.1,
+   "pcov": 47.2,
+   "pover": 48.9,
+   "gap": 2.5
+  },
+  {
+   "id": "cactus",
+   "lab": "Cactus Bowl",
+   "ko": "2026-12-27T00:30:00Z",
+   "v": "Mountain America Stadium, Tempe, AZ",
+   "tv": "ABC",
+   "a": "Minnesota",
+   "h": "UCF",
+   "hfa": 0,
+   "sp": -3,
+   "tot": 41.5,
+   "so": 1.5,
+   "to": 42.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 UCF -3/41.5; open SBD Dec 9 Minnesota -1.5 (FanDuel list had UCF -1.5 — opener conflicting)",
+   "story": "First-ever meeting. Minnesota (6-6) has won nine straight bowls, and P.J. Fleck is 7-0 in bowls, but it has lost its top three QBs to the portal. UCF (6-6) is in its first bowl since 2023 and seeking its first bowl win since 2021 under Scott Frost.",
+   "read": "Flipped from Minnesota −1.5 to UCF −3, onto 3, after Minnesota lost all three of its quarterbacks to the portal.",
+   "w": {
+    "d": 0,
+    "t": 62,
+    "wd": 5,
+    "pp": 0,
+    "ty": "rain",
+    "c": "Forecast: ~62°F at 5:30 PM MST falling to 50s, light wind, clear"
+   },
+   "rh": 29,
+   "ra": 29,
+   "mg": 7.3,
+   "tt": 41.9,
+   "mu": 4.1,
+   "tmu": 41.6,
+   "pcov": 54.4,
+   "pover": 50.2,
+   "gap": 4.3
+  },
+  {
+   "id": "military",
+   "lab": "Military Bowl",
+   "ko": "2026-12-28T19:00:00Z",
+   "v": "Navy-Marine Corps Memorial Stadium, Annapolis, MD",
+   "tv": "ESPN",
+   "a": "Army",
+   "h": "Virginia Tech",
+   "hfa": 0,
+   "sp": -2.5,
+   "tot": 49.5,
+   "so": -2.5,
+   "to": 50.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "story": "Army (7-5) is in its third straight bowl and ranks second nationally in rushing (309.2 ypg). Virginia Tech (6-6), under James Franklin, is in its first bowl since 2024 and beat Clemson this season.",
+   "read": "Spread unchanged at Virginia Tech −2.5; total down a point.",
+   "w": {
+    "d": 0,
+    "t": 44,
+    "wd": 10,
+    "pp": 11,
+    "ty": "rain",
+    "c": "Forecast: 44°F, NW 10 mph, mostly sunny"
+   },
+   "rh": 30,
+   "ra": 30,
+   "mg": 0.9,
+   "tt": 59.1,
+   "mu": 2.1,
+   "tmu": 51.9,
+   "pcov": 50.1,
+   "pover": 56.4,
+   "gap": 1.6
+  },
+  {
+   "id": "holiday",
+   "lab": "Holiday Bowl",
+   "ko": "2026-12-28T22:00:00Z",
+   "v": "Snapdragon Stadium, San Diego, CA",
+   "tv": "The CW",
+   "a": "Duke",
+   "h": "Arizona",
+   "hfa": 0,
+   "sp": -5.5,
+   "tot": 51.5,
+   "so": -5.5,
+   "to": 51.5,
+   "bets": "VI: 71% of bets on Duke, 78% of money on Arizona",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open VegasInsider",
+   "story": "Arizona (9-3) was No. 16 in the final CFP rankings, and QB Noah Fifita ranked fourth nationally in passing yards. Duke (7-5) is in its fifth straight bowl behind RB Nate Sheppard (1,508 yds, 21 TD).",
+   "read": "No change at Arizona −5.5. Most bets are on Duke but most of the money is on Arizona.",
+   "w": {
+    "d": 0,
+    "t": 68,
+    "wd": 9,
+    "pp": 23,
+    "ty": "rain",
+    "c": "Forecast: 68°F, SSW 9 mph, mostly sunny, 23% shower"
+   },
+   "rh": 30,
+   "ra": 30,
+   "mg": 11.1,
+   "tt": 55.2,
+   "mu": 6.9,
+   "tmu": 52.4,
+   "pcov": 54.5,
+   "pover": 52.5,
+   "gap": 5.6
+  },
+  {
+   "id": "birmingham",
+   "lab": "Birmingham Bowl",
+   "ko": "2026-12-29T19:00:00Z",
+   "v": "Protective Stadium, Birmingham, AL",
+   "tv": "ESPN",
+   "a": "East Carolina",
+   "h": "South Carolina",
+   "hfa": 0,
+   "sp": -14.5,
+   "tot": 46.5,
+   "so": -13.5,
+   "to": 46.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "story": "South Carolina (6-6) is in its first bowl since 2024 and will be without EDGE Dylan Stewart (opt-out), but LaNorris Sellers plays. East Carolina (7-5) is in its third straight bowl and lost both coordinators; it won last year's Military Bowl.",
+   "read": "South Carolina edged from −13.5 to −14.5 with LaNorris Sellers confirmed to play.",
+   "w": {
+    "d": 0,
+    "t": 48,
+    "wd": 7,
+    "pp": 2,
+    "ty": "rain",
+    "c": "Forecast: 48°F, light wind, clouds then clearing (Protective Stadium is open-air)"
+   },
+   "rh": 31,
+   "ra": 31,
+   "mg": 11.7,
+   "tt": 42.0,
+   "mu": 13.8,
+   "tmu": 45.4,
+   "pcov": 48.3,
+   "pover": 47.0,
+   "gap": 2.8
+  },
+  {
+   "id": "poptarts",
+   "lab": "Pop-Tarts Bowl",
+   "ko": "2026-12-29T22:30:00Z",
+   "v": "Camping World Stadium, Orlando, FL",
+   "tv": "ESPN",
+   "a": "Clemson",
+   "h": "Oklahoma State",
+   "hfa": 0,
+   "sp": 2.5,
+   "tot": 51.5,
+   "so": -2.5,
+   "to": 52.5,
+   "bets": "VI: 89% of spread bets and 92% of spread money on Oklahoma State (early)",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI article Clemson -2.5 since Dec 14; open VegasInsider (OSU -2.5)",
+   "story": "First-ever meeting; both teams are 8-4. Oklahoma State is in its first bowl since 2023 and loses QB Drew Mestemaker (3,926 yds, 39 TD) to an opt-out, starting freshman Broderick Vehrs. Clemson is in its 22nd straight bowl and likely starts walk-on Trent Pearman.",
+   "read": "Flipped from Oklahoma State −2.5 to Clemson −2.5 after Drew Mestemaker opted out, even though 89% of early bets were on Oklahoma State. Clemson is also on a walk-on QB.",
+   "w": {
+    "d": 0,
+    "t": 64,
+    "wd": 6,
+    "pp": 3,
+    "ty": "rain",
+    "c": "Forecast: 64°F, NE 6 mph, partly sunny"
+   },
+   "rh": 31,
+   "ra": 31,
+   "mg": 11.5,
+   "tt": 47.0,
+   "mu": 1.0,
+   "tmu": 50.4,
+   "pcov": 57.9,
+   "pover": 47.0,
+   "gap": 14.0
+  },
+  {
+   "id": "alamo",
+   "lab": "Alamo Bowl",
+   "ko": "2026-12-30T02:00:00Z",
+   "v": "Alamodome, San Antonio, TX",
+   "tv": "ESPN",
+   "a": "Houston",
+   "h": "Oregon",
+   "hfa": 0,
+   "sp": -3.5,
+   "tot": 56.5,
+   "so": -4,
+   "to": 55.5,
+   "bets": "VI: 86% of spread bets on Oregon, 94% of spread money on Houston",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus same; open VegasInsider",
+   "story": "Oregon (8-4) is in its 10th straight bowl with Dylan Raiola at QB; Dante Moore has been out since Week 4. Houston (9-3) beat six bowl teams but has been without QB Conner Weigman since Week 11 and likely starts five-star freshman Keisean Henderson.",
+   "read": "Oregon slipped from −4 to −3.5, onto the hook. About 86% of bets are on Oregon but 94% of the money is on Houston, which usually points to sharper bettors on Houston.",
+   "w": {
+    "d": 1,
+    "t": 72,
+    "wd": 0,
+    "pp": 0,
+    "ty": "rain",
+    "c": "Indoors (dome, Alamodome fixed roof)"
+   },
+   "rh": 32,
+   "ra": 32,
+   "mg": 6.3,
+   "tt": 62.6,
+   "mu": 4.2,
+   "tmu": 58.0,
+   "pcov": 52.8,
+   "pover": 54.1,
+   "gap": 2.8
+  },
+  {
+   "id": "gator",
+   "lab": "Gator Bowl",
+   "ko": "2026-12-30T16:30:00Z",
+   "v": "EverBank Stadium, Jacksonville, FL",
+   "tv": "ESPN",
+   "a": "Louisville",
+   "h": "Auburn",
+   "hfa": 0,
+   "sp": -7.5,
+   "tot": 50.5,
+   "so": -7,
+   "to": 49.5,
+   "bets": "VI (Dec 14): 72% of early spread bets and 97% of money on Louisville",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus -7.5/50.5; open VegasInsider (SBD listed Auburn -1.5/51.5)",
+   "story": "Auburn (8-4) is in its first Gator Bowl in 52 years and its first bowl since 2023. Louisville (8-4) is in its sixth straight bowl but is without QB Lincoln Kienholz, its leading WR, its top pass rusher and many others.",
+   "read": "Auburn moved from −7 to −7.5, off 7, as Louisville lost QB Lincoln Kienholz and several starters, even though early money was heavily on Louisville.",
+   "w": {
+    "d": 0,
+    "t": 58,
+    "wd": 8,
+    "pp": 20,
+    "ty": "rain",
+    "c": "Extended forecast: 58°F at 11:30 AM, NNE 8 mph, cloudy"
+   },
+   "rh": 32,
+   "ra": 32,
+   "mg": -1.1,
+   "tt": 54.3,
+   "mu": 5.4,
+   "tmu": 51.4,
+   "pcov": 45.2,
+   "pover": 52.5,
+   "gap": 8.6
+  },
+  {
+   "id": "musiccity",
+   "lab": "Music City Bowl",
+   "ko": "2026-12-30T20:00:00Z",
+   "v": "Nissan Stadium, Nashville, TN",
+   "tv": "ESPN",
+   "a": "Penn State",
+   "h": "Kentucky",
+   "hfa": 0,
+   "sp": -3,
+   "tot": 45.5,
+   "so": -3,
+   "to": 46.5,
+   "bets": "VI: practically all early spread tickets and money on Kentucky",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus same; open VegasInsider",
+   "story": "Kentucky (8-4) is in its first bowl since 2023 and beat LSU, Oklahoma and Louisville. Penn State (7-5), in Matt Campbell's first season, is in its sixth straight bowl with three draft opt-outs and a banged-up RB room.",
+   "read": "Kentucky steady at −3, the key number; early tickets and money are on Kentucky.",
+   "w": {
+    "d": 0,
+    "t": 47,
+    "wd": 5,
+    "pp": 16,
+    "ty": "rain",
+    "c": "Extended forecast: 47°F, WNW 5 mph, mostly cloudy"
+   },
+   "rh": 32,
+   "ra": 32,
+   "mg": -2.8,
+   "tt": 49.0,
+   "mu": 1.6,
+   "tmu": 46.4,
+   "pcov": 47.1,
+   "pover": 52.3,
+   "gap": 5.8
+  },
+  {
+   "id": "reliaquest",
+   "lab": "ReliaQuest Bowl",
+   "ko": "2026-12-31T17:00:00Z",
+   "v": "Raymond James Stadium, Tampa, FL",
+   "tv": "ESPN",
+   "a": "Florida",
+   "h": "Nebraska",
+   "hfa": 0,
+   "sp": 2.5,
+   "tot": 47.5,
+   "so": 2.5,
+   "to": 47.5,
+   "bets": "VI: early DK spread tickets dead even, nearly all early money on Florida",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus Florida -3/46.5; open VegasInsider",
+   "story": "Florida (8-4) beat five bowl teams, and all four of its losses came to bowl teams. Nebraska (7-5) has the No. 14 scoring defense (17.3 ppg) and an interim OC after Dana Holgorsen was fired.",
+   "read": "Florida steady at −2.5; early money is mostly on Florida.",
+   "w": {
+    "d": 0,
+    "t": 66,
+    "wd": 12,
+    "pp": 0,
+    "ty": "rain",
+    "c": "Extended forecast: 66°F, NNW 12 mph, sunny"
+   },
+   "rh": 33,
+   "ra": 33,
+   "mg": 3.7,
+   "tt": 45.9,
+   "mu": -0.9,
+   "tmu": 47.1,
+   "pcov": 53.0,
+   "pover": 48.9,
+   "gap": 6.2
+  },
+  {
+   "id": "sun",
+   "lab": "Sun Bowl",
+   "ko": "2026-12-31T19:00:00Z",
+   "v": "Sun Bowl, El Paso, TX",
+   "tv": "CBS",
+   "a": "SMU",
+   "h": "UCLA",
+   "hfa": 0,
+   "sp": -4.5,
+   "tot": 49.5,
+   "so": -4.5,
+   "to": 50.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "story": "UCLA (10-3) is in its first bowl since 2023 with backup Ty Dieffenbach at QB in place of Nico Iamaleava. SMU (7-5) is in its fifth straight bowl, but QB Kevin Jennings (3,514 yds, 28 TD) is questionable with an ankle injury.",
+   "read": "UCLA steady at −4.5; total down a point. SMU QB Kevin Jennings (ankle) is still questionable.",
+   "w": {
+    "d": 0,
+    "t": 58,
+    "wd": 4,
+    "pp": 1,
+    "ty": "rain",
+    "c": "Extended forecast: 58°F at noon MT, light E wind, sunny"
+   },
+   "rh": 26,
+   "ra": 33,
+   "mg": 9.5,
+   "tt": 47.1,
+   "mu": 5.7,
+   "tmu": 48.9,
+   "pcov": 54.3,
+   "pover": 48.4,
+   "gap": 5.0
+  },
+  {
+   "id": "lasvegas",
+   "lab": "Las Vegas Bowl",
+   "ko": "2026-12-31T20:45:00Z",
+   "v": "Allegiant Stadium, Las Vegas, NV",
+   "tv": "ESPN",
+   "a": "USC",
+   "h": "Ole Miss",
+   "hfa": 0,
+   "sp": 1.5,
+   "tot": 61.5,
+   "so": 1.5,
+   "to": 58.5,
+   "bets": "VI: 67% of early spread bets and 90% of money on USC",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus same; open VegasInsider",
+   "story": "USC (9-3) is in its fifth straight bowl and Ole Miss (8-4) its seventh straight. USC has lost multiple defensive linemen to opt-outs and the portal; Ole Miss is without RB Kewan Lacy.",
+   "read": "USC steady at −1.5, but the total climbed 3 to 61.5. Most early bets and money are on USC.",
+   "w": {
+    "d": 1,
+    "t": 72,
+    "wd": 0,
+    "pp": 0,
+    "ty": "rain",
+    "c": "Indoors (dome, Allegiant Stadium fixed roof)"
+   },
+   "rh": 33,
+   "ra": 33,
+   "mg": 0.3,
+   "tt": 63.7,
+   "mu": -1.0,
+   "tmu": 62.1,
+   "pcov": 49.9,
+   "pover": 51.5,
+   "gap": 1.8
+  },
+  {
+   "id": "texas",
+   "lab": "Texas Bowl",
+   "ko": "2027-01-01T00:30:00Z",
+   "v": "NRG Stadium, Houston, TX",
+   "tv": "ESPN",
+   "a": "Baylor",
+   "h": "Missouri",
+   "hfa": 0,
+   "sp": -3,
+   "tot": 41.5,
+   "so": -7.5,
+   "to": 45.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 Mizzou -3/41.5; open SBD Dec 9",
+   "story": "Both teams start backup QBs: Baylor (6-6) starts Nate Bennett after DJ Lagway's transfer, and Missouri (7-5) starts Matt Zollers after Austin Simmons' opt-out. Baylor is led by interim Joe Klanderman after Dave Aranda was fired; Missouri is in its sixth straight bowl.",
+   "read": "Missouri fell from −7.5 to −3, through 7 and onto 3, after Austin Simmons opted out; the total dropped 4.",
+   "w": {
+    "d": 1,
+    "t": 72,
+    "wd": 0,
+    "pp": 0,
+    "ty": "rain",
+    "c": "Indoors (NRG Stadium retractable roof, typically closed)"
+   },
+   "rh": 34,
+   "ra": 34,
+   "mg": 2.2,
+   "tt": 39.9,
+   "mu": 2.8,
+   "tmu": 41.1,
+   "pcov": 50.6,
+   "pover": 49.0,
+   "gap": 0.8
+  },
+  {
+   "id": "citrus",
+   "lab": "Citrus Bowl",
+   "ko": "2027-01-02T17:00:00Z",
+   "v": "Camping World Stadium, Orlando, FL",
+   "tv": "ABC",
+   "a": "Oklahoma",
+   "h": "Wisconsin",
+   "hfa": 0,
+   "sp": 3,
+   "tot": 37.5,
+   "so": 5.5,
+   "to": 37.5,
+   "bets": "VI: 55% of early spread bets on Wisconsin, 89% of money on Oklahoma",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus OU -3/37.5; open VegasInsider",
+   "story": "Oklahoma (8-4) is making its 28th straight bowl appearance. Wisconsin (8-4) is in its first bowl since 2023 with the No. 7 scoring defense (15.5 ppg). Both teams lose a top pass rusher to an opt-out (David Stone, Sebastian Cheecks).",
+   "read": "Wisconsin moved from +5.5 to +3, onto 3, even though 89% of the money is on Oklahoma, a move against the bigger bets.",
+   "w": {
+    "d": 0,
+    "t": 66,
+    "wd": 5,
+    "pp": 1,
+    "ty": "rain",
+    "c": "Extended forecast: 66°F, ENE 5 mph, sunny"
+   },
+   "rh": 35,
+   "ra": 35,
+   "mg": 4.8,
+   "tt": 28.8,
+   "mu": -1.0,
+   "tmu": 35.3,
+   "pcov": 54.8,
+   "pover": 44.3,
+   "gap": 7.8
+  },
+  {
+   "id": "firstresponder",
+   "lab": "First Responder Bowl",
+   "ko": "2027-01-02T20:30:00Z",
+   "v": "Gerald J. Ford Stadium, Dallas, TX",
+   "tv": "ABC",
+   "a": "Memphis",
+   "h": "Louisiana Tech",
+   "hfa": 0,
+   "sp": 7.5,
+   "tot": 55.5,
+   "so": -2.5,
+   "to": 58.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET (Memphis -7.5 per CBS sign convention; ESPN Dec 19 article labels Louisiana Tech -7.5 — FAVORITE UNVERIFIED); open SBD Dec 9 LT -2.5",
+   "story": "Both teams lose their starting QB to the portal: Memphis (8-4) starts Air Noland and Louisiana Tech (9-4) starts third-stringer Jackson Bradley. Louisiana Tech lost head coach Sonny Cumbie to New Mexico plus around 10 players to the portal.",
+   "read": "Swung about 10 points to Memphis −7.5 after Louisiana Tech lost both quarterbacks and its coach. Books disagree on who is favored, so treat this line with care.",
+   "w": {
+    "d": 0,
+    "t": 62,
+    "wd": 14,
+    "pp": 2,
+    "ty": "rain",
+    "c": "Extended forecast: 62°F, WNW 14 mph, mostly sunny"
+   },
+   "rh": 29,
+   "ra": 35,
+   "mg": -9.3,
+   "tt": 58.9,
+   "mu": -7.9,
+   "tmu": 56.3,
+   "pcov": 48.2,
+   "pover": 52.2,
+   "gap": 1.8
+  },
+  {
+   "id": "arizona",
+   "lab": "Arizona Bowl",
+   "ko": "2027-01-02T21:30:00Z",
+   "v": "Casino del Sol Stadium, Tucson, AZ",
+   "tv": "The CW",
+   "a": "Ohio",
+   "h": "North Dakota State",
+   "hfa": 0,
+   "sp": -10.5,
+   "tot": 44.5,
+   "so": -9.5,
+   "to": 43.5,
+   "bets": null,
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "story": "North Dakota State (10-3) makes a bowl in its first FBS season and has the No. 8 scoring defense. Ohio (8-4) is in its fifth straight bowl but may be without QB Nick Poulos, who was hurt in the finale.",
+   "read": "North Dakota State edged from −9.5 to −10.5. Ohio QB Nick Poulos is doubtful.",
+   "w": {
+    "d": 0,
+    "t": 66,
+    "wd": 6,
+    "pp": 0,
+    "ty": "rain",
+    "c": "Extended forecast: 66°F at 2:30 PM MST, SW 6 mph, mostly sunny"
+   },
+   "rh": 29,
+   "ra": 35,
+   "mg": 12.9,
+   "tt": 44.2,
+   "mu": 11.1,
+   "tmu": 44.4,
+   "pcov": 52.1,
+   "pover": 49.8,
+   "gap": 2.4
+  },
+  {
+   "id": "liberty",
+   "lab": "Liberty Bowl",
+   "ko": "2027-01-03T00:30:00Z",
+   "v": "Simmons Bank Liberty Stadium, Memphis, TN",
+   "tv": "ABC",
+   "a": "Iowa State",
+   "h": "LSU",
+   "hfa": 0,
+   "sp": -7,
+   "tot": 52.5,
+   "so": -6.5,
+   "to": 52.5,
+   "bets": "VI: 60% of early spread bets on Iowa State, nearly all money on LSU",
+   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus -7/52.5; open VegasInsider",
+   "story": "LSU (7-5) is in its sixth straight bowl, lost both coordinators, and loses three draft opt-outs, but has the No. 7 passing offense with Sam Leavitt. Iowa State (6-6) is in its first bowl since 2024 behind RB Aiden Flora (1,714 yds, 17 TD).",
+   "read": "LSU moved from −6.5 to −7, onto 7, with nearly all the money on LSU and 60% of tickets on Iowa State.",
+   "w": {
+    "d": 0,
+    "t": 47,
+    "wd": 12,
+    "pp": 76,
+    "ty": "rain",
+    "c": "Extended forecast: 47°F, ESE 12 mph, rain 76% (feels ~43)"
+   },
+   "rh": 36,
+   "ra": 36,
+   "mg": 19.2,
+   "tt": 51.2,
+   "mu": 10.0,
+   "tmu": 52.2,
+   "pcov": 58.9,
+   "pover": 49.1,
+   "gap": 12.2
+  }
+ ],
+ "done": [
+  {
+   "lab": "Salute to Veterans Bowl",
+   "ko": "2026-12-15T22:30:00Z",
+   "an": "Kennesaw State",
+   "hn": "Tulsa",
+   "sp": -6.5,
+   "tot": 53.5,
+   "mg": 7.0,
+   "tt": 56.4,
+   "pcov": 51.3,
+   "pover": 57.7,
+   "sa": 23,
+   "sh": 29
+  },
+  {
+   "lab": "Frisco Football Classic",
+   "ko": "2026-12-16T02:00:00Z",
+   "an": "Buffalo",
+   "hn": "North Texas",
+   "sp": -10.5,
+   "tot": 58.5,
+   "mg": 7.3,
+   "tt": 57.5,
+   "pcov": 41.8,
+   "pover": 47.5,
+   "sa": 35,
+   "sh": 44
+  },
+  {
+   "lab": "San Juan Bowl",
+   "ko": "2026-12-17T00:30:00Z",
+   "an": "South Alabama",
+   "hn": "Fresno State",
+   "sp": -4.0,
+   "tot": 55.5,
+   "mg": 9.9,
+   "tt": 65.4,
+   "mu": 5.5,
+   "tmu": 57.4,
+   "pcov": 53.9,
+   "pover": 55.0,
+   "sa": 7,
+   "sh": 38
+  },
+  {
+   "lab": "Boca Raton Bowl",
+   "ko": "2026-12-18T16:00:00Z",
+   "an": "UConn",
+   "hn": "Florida Atlantic",
+   "sp": 3.0,
+   "tot": 65.5,
+   "mg": 6.4,
+   "tt": 72.2,
+   "mu": -0.6,
+   "tmu": 66.6,
+   "pcov": 56.2,
+   "pover": 52.9,
+   "sa": 42,
+   "sh": 17
+  },
+  {
+   "lab": "Gasparilla Bowl",
+   "ko": "2026-12-18T19:30:00Z",
+   "an": "Alabama",
+   "hn": "Cincinnati",
+   "sp": 13.5,
+   "tot": 54.5,
+   "mg": -26.3,
+   "tt": 64.5,
+   "mu": -16.7,
+   "tmu": 56.5,
+   "pcov": 41.8,
+   "pover": 55.3,
+   "sa": 37,
+   "sh": 27
+  },
+  {
+   "lab": "Myrtle Beach Bowl",
+   "ko": "2026-12-21T16:00:00Z",
+   "an": "Appalachian State",
+   "hn": "Middle Tennessee",
+   "sp": 3.5,
+   "tot": 52.5,
+   "mg": -7.6,
+   "tt": 53.4,
+   "mu": -4.5,
+   "tmu": 52.2,
+   "pcov": 47.4,
+   "pover": 49.2,
+   "sa": 45,
+   "sh": 10
+  },
+  {
+   "lab": "Famous Idaho Potato Bowl",
+   "ko": "2026-12-21T19:30:00Z",
+   "an": "Western Michigan",
+   "hn": "Texas State",
+   "sp": -7.5,
+   "tot": 55.5,
+   "mg": 5.3,
+   "tt": 64.2,
+   "mu": 7.0,
+   "tmu": 57.1,
+   "pcov": 48.7,
+   "pover": 54.2,
+   "sa": 17,
+   "sh": 65
+  }
+ ]
+}

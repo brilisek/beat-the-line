@@ -5,250 +5,147 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0d4d2b">
 <title>Beat the line: College Football Playoff</title>
-<meta name="claude:search" content="A College Football Playoff board for the 12-team bracket: each first-round game with its storyline, current-season team stats, key players and who is out, the betting line and how it has moved, a projection built only from this season's results, and cover and over chances you can recheck at any line. It also projects quarterfinal matchups and each team's title odds. Also called a CFP betting preview or bracket model.">
+<meta name="claude:search" content="A College Football Playoff board for the 12-team bracket: each quarterfinal with its storyline, current line and how it moved, a projection from this season's results adjusted for who is playing, weather, motivation and rest, a full calculator for cover and over chances at any line, title odds for every team, top picks and a track record. Also called a CFP betting preview or bracket model.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08120c);--ink:light-dark(#0c1810,#ecf3ee);--mute:light-dark(#4f6157,#9fb3a7);--field:#0d4d2b;--field2:light-dark(#e7f1ea,#10241a);--line:light-dark(#d5e2d9,#1f3a2b);--acc:#ff6a13;--acc2:light-dark(#c24a00,#ff8a45);--chalk:#f6fbf7}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
-h2{font-size:clamp(28px,4vw,38px);margin-bottom:6px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
-section{padding:30px 0;border-top:1px solid var(--line)}
-p.lede{color:var(--mute);margin:0 0 18px;max-width:70ch}
-input,button{font:inherit;font-size:16px;color:inherit}
-button{min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--field2);padding:0 14px;cursor:pointer}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-a{color:inherit}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<link rel="stylesheet" href="college.css">
 </head>
-<body>
-<style>
-.rec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 14px}
-@media(max-width:560px){.rec{grid-template-columns:minmax(0,1fr)}}
-.rec div{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--field2)}
-.rec small{display:block;font-size:12px;color:var(--mute)}
-.rec b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:34px;line-height:1.05}
-.rec span{font-size:13px;color:var(--mute)}
-.rtw{overflow-x:auto}
-.rt{width:100%;border-collapse:collapse;font-size:14px}
-.rt th,.rt td{padding:7px 10px;border-top:1px solid var(--line);text-align:start;vertical-align:top}
-.rt thead th{font-size:12px;color:var(--mute);font-weight:600}
-.rt .w{color:light-dark(#0b6b34,#5fd08f);font-weight:700}.rt .l{color:var(--acc2);font-weight:700}.rt .p{color:var(--mute);font-weight:700}
-.rt small{display:block;color:var(--mute);font-size:12px}
-</style>
-
-<style>
-header{background:var(--field);color:var(--chalk);padding:22px 0 26px;background-image:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),rgba(255,255,255,.09) calc(10% - 2px) 10%)}
-header nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;margin-bottom:12px}
-header nav a{color:var(--chalk);opacity:.9}
-header h1{font-size:clamp(38px,7vw,56px)}
-header p{margin:8px 0 0;max-width:64ch;opacity:.92}
-</style>
+<body data-src="cfp.json">
 <header>
   <div class="wrap">
-    <nav><a href="index.html">← NFL board</a><a href="bowls.html">Bowl games →</a></nav>
+    <nav><a href="index.html">← NFL board</a><a href="bowls.html">Bowl games →</a><a href="mybets.html">My bets →</a></nav>
     <h1>College Football Playoff</h1>
-    <p>Projections built only from this season's games: 2026 scores, this year's efficiency numbers and who is actually available now. Nothing carries over from past seasons.</p>
+    <p>Quarterfinals on Dec. 30 and Jan. 1, with lines that refresh during the day. Projections are built only from this season's games, adjusted for who is actually available, weather, motivation and rest.</p>
   </div>
 </header>
 
-<style>
-.first{padding-top:26px}
-.mc{border:1px solid var(--line);border-radius:14px;margin-bottom:16px;overflow:hidden}
-.mh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:14px;background:var(--field2)}
-.mh h3{font-size:clamp(24px,4vw,30px)}
-.mh .k{font-size:13px;color:var(--mute)}
-.mh .gap{text-align:end;font-size:12px;color:var(--mute)}
-.mh .gap b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:30px;color:var(--acc2);line-height:1}
-.st{margin:0;padding:12px 14px;font-size:15px;line-height:1.5;border-top:1px solid var(--line)}
-.num{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
-@media(max-width:640px){.num{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.num div{padding:10px 14px;border-inline-end:1px solid var(--line)}
-.num small{display:block;font-size:12px;color:var(--mute)}
-.num b{font-family:"Barlow Condensed",sans-serif;font-size:24px;line-height:1.15}
-.mv{padding:10px 14px;border-top:1px solid var(--line);font-size:14px}
-.mv .ml{font-weight:600}
-.mv p{margin:4px 0 0}
-.tg{display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:1px 6px;margin:6px 6px 0 0}
-.tg.to{background:#d6f3e2;color:#0b5a2c}.tg.aw{background:#ffe2d1;color:#8a3200}
-.cmp{width:100%;border-collapse:collapse;font-size:14px}
-.cmp th,.cmp td{padding:7px 14px;border-top:1px solid var(--line);text-align:end;font-variant-numeric:tabular-nums}
-.cmp th:first-child,.cmp td:first-child{text-align:start;color:var(--mute);font-weight:500}
-.cmp thead th{font-family:"Barlow Condensed",sans-serif;font-size:18px;color:var(--ink)}
-.cmp td.best{font-weight:700;color:var(--ink)}
-.pl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
-@media(max-width:640px){.pl{grid-template-columns:minmax(0,1fr)}}
-.pl > div{padding:10px 14px}
-.pl h4{margin:0 0 4px;font-size:14px}
-.pl ul{margin:0;padding-inline-start:18px;font-size:14px}
-.pl li{margin:2px 0}
-.pl .out{color:var(--acc2)}
-.calc{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:12px 14px;border-top:1px solid var(--line);font-size:14px}
-.calc input{width:5.5em;min-height:40px;border:1px solid var(--line);border-radius:8px;padding:6px 8px;text-align:center;background:var(--bg)}
-.calc b{font-family:"Barlow Condensed",sans-serif;font-size:22px}
-</style>
-<section class="first">
+<section id="picks" style="border-top:0">
   <div class="wrap">
-    <h2>First round: biggest gap first</h2>
-    <p class="lede">The four campus games on Dec. 18–19, ordered by how far our current-season projection sits from the betting line. Change the line in any game to see the cover chance there.</p>
-    <div id="games"></div>
+    <h2>My 10 picks<small id="made"></small></h2>
+    <p class="lede">The 10 bets where our projection leans hardest, ranked by cover or over chance after blending our ratings (25%) with the betting line. A <b>Pick</b> needs 55% or better; break-even at −110 is about 52.4%. Every number updates when you change a lineup, the weather or a line in a game's calculator below.</p>
+    <div class="chips" id="pkChips" role="group" aria-label="Bet types to include"></div>
+    <div class="pk10" id="pk10"></div>
   </div>
 </section>
-
-<style>
-.qf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media(max-width:760px){.qf{grid-template-columns:minmax(0,1fr)}}
-.qc{border:1px solid var(--line);border-radius:14px;padding:14px}
-.qc h3{font-size:24px}
-.qc .k{font-size:13px;color:var(--mute)}
-.qc p{margin:8px 0;font-size:14px}
-.qc .vs{display:grid;gap:6px;margin-top:8px}
-.qc .vs div{display:grid;grid-template-columns:minmax(0,1fr) auto;font-size:14px;padding:6px 10px;background:var(--field2);border-radius:8px}
-</style>
-<section>
+<section id="sure">
   <div class="wrap">
-    <h2>Quarterfinals: the top four seeds</h2>
-    <p class="lede">Georgia, Utah, Notre Dame and Wake Forest had byes. Quarterfinals are on neutral fields, so the projection is just the difference in this season's ratings.</p>
-    <div class="qf" id="qf"></div>
+    <h2>Top 3 “sure things”</h2>
+    <p class="lede">The three teams most likely to win outright among games that haven't kicked off, blending what the line implies with our ratings. The surer the bet, the less it pays.</p>
+    <div class="sure" id="sureList"></div>
   </div>
 </section>
-
-<style>
-.odds{display:grid;gap:6px}
-.or{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:14px}
-.or .bar{height:20px;background:var(--field2);border-radius:4px;position:relative;overflow:hidden}
-.or .bar i{position:absolute;inset:0 auto 0 0;border-radius:4px}
-.or .v{text-align:end;font-weight:700;font-variant-numeric:tabular-nums}
-.key{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin-bottom:8px}
-.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-inline-end:5px;vertical-align:-1px;background:var(--c)}
-</style>
-<section>
+<section id="parlay">
+  <div class="wrap">
+    <h2>10-leg parlay</h2>
+    <p class="lede">Your current top 10 strung together. Untick any leg to drop it and the odds recalculate.</p>
+    <div class="par" id="parBox"></div>
+  </div>
+</section>
+<section id="swings">
+  <div class="wrap">
+    <h2>Biggest line swings</h2>
+    <p class="lede">How far each line has moved since it opened, and the likely reason. A move toward our ratings means the market came around to them; a move away usually means news we haven't priced (opt-outs, quarterback changes) or sharp money. Moves across 3 or 7, or a flipped favorite, count extra.</p>
+    <div class="sw" id="swList"></div>
+  </div>
+</section>
+<section id="extra" hidden>
   <div class="wrap">
     <h2>Who wins it all</h2>
-    <p class="lede">The whole bracket played out 200,000 times using this season's ratings and current availability.</p>
+    <p class="lede" id="bracket"></p>
     <div class="key"><span style="--c:var(--field)">Wins title</span><span style="--c:#7fb99a">Reaches final</span><span style="--c:var(--line)">Reaches semifinal</span></div>
     <div class="odds" id="odds"></div>
   </div>
 </section>
+<section id="games">
+  <div class="wrap">
+    <h2>Quarterfinals</h2>
+    <p class="lede">Each game opens with its storyline and line move, then the spread and total leans. Open the calculator for cover chance at any line, the over/under at any total, who's playing, weather, motivation, rest and live score.</p>
+    <div class="chips" id="sortChips" role="group" aria-label="Sort games"></div>
+    <div id="gList"><p class="empty">Loading…</p></div>
+  </div>
+</section>
 
-<section>
+<div id="detail" hidden>
+  <div class="wrap dhead"><h3 id="dTitle"></h3><div style="display:flex;gap:8px;flex-wrap:wrap"><button id="allReset">Reset this game</button><button id="dClose">Close calculator</button></div></div>
+  <div class="wrap hero">
+    <div class="card">
+      <div class="sides" id="sides"></div>
+      <label for="line">Line for this side (− = laying points)</label>
+      <div class="ctl"><button id="ldn" aria-label="Lower line by half a point">−½</button><input id="line" type="number" step="0.5" inputmode="decimal"><button id="lup" aria-label="Raise line by half a point">+½</button></div>
+      <div class="row2">
+        <div><label for="odds">Price (American odds)</label><input id="odds" type="number" step="5" inputmode="numeric"></div>
+        <div><label for="mktReset">Market line</label><button id="mktReset" style="width:100%">Reset to market</button></div>
+      </div>
+      <div class="big" aria-live="polite"><b id="pc">–</b><span id="pcText"></span><div class="splits" id="splits"></div><span id="pushText" style="font-size:13px;opacity:.9"></span></div>
+      <dl class="kv" id="kv"></dl>
+      <div class="tot">
+        <label for="tl">Over/under at your total</label>
+        <div class="ctl"><button id="tdn" aria-label="Lower total by half a point">−½</button><input id="tl" type="number" step="0.5" inputmode="decimal"><button id="tup" aria-label="Raise total by half a point">+½</button></div>
+        <div id="tpc" aria-live="polite"></div>
+      </div>
+    </div>
+    <div class="card" id="chartBox"><h3 id="chTitle">Cover chance at every line</h3><p>College margins land on 3 and 7 less often than NFL ones, so the curve is smooth; ties are impossible (overtime).</p><svg id="chart" role="img" aria-label="Cover probability by line"></svg></div>
+  </div>
+  <section><div class="wrap">
+    <h2>What moves the number</h2>
+    <p class="lede">Each factor in points of expected margin. Bars to the right help the team listed second (the designated home team), bars to the left help the other side.</p>
+    <div class="bars" id="bars"></div>
+    <div class="axis"><span id="axL"></span><span>even</span><span id="axR"></span></div>
+    <div class="proj" id="proj"></div>
+    <div class="wt"><label for="wt" style="margin:0">Weight on our ratings vs. the betting market: <b id="wtv"></b> (applies to every game)</label><input id="wt" type="range" min="0" max="100" step="5"></div>
+  </div></section>
+  <section><div class="wrap">
+    <h2>Who's playing</h2>
+    <p class="lede">Absences we could confirm: injuries, opt-outs, transfer-portal departures and suspensions. "Auto" weights a player by status (Out 100%, Doubtful 85%, Questionable 25%). Points are what his absence costs; offense absences also lower the projected total, defense absences raise it. Edit them or add anyone missing.</p>
+    <div class="teams" id="teams"></div>
+  </div></section>
+  <section><div class="wrap grid3">
+    <div class="card"><h3>Weather</h3>
+      <label class="chk"><input type="checkbox" id="dome"> Dome or closed roof</label>
+      <div class="f2"><div><label for="wtemp">Temp °F</label><input id="wtemp" type="number"></div><div><label for="wwind">Wind mph</label><input id="wwind" type="number" min="0"></div><div><label for="wpp">Precip chance %</label><input id="wpp" type="number" min="0" max="100"></div><div><label for="wtype">Precip type</label><select id="wtype"><option value="rain">Rain</option><option value="snow">Snow</option></select></div></div>
+      <p class="note" id="wxNote"></p></div>
+    <div class="card"><h3>Motivation</h3><div id="mot"></div><p class="note">Bowl motivation is real but hard to measure: interim coaches, staff leaving and mass opt-outs tend to hurt; send-off games and first bowls can help. Set from the news; change it if you know better.</p></div>
+    <div class="card"><h3>Rest, field and market</h3><div class="f2" id="restBox"></div><p class="note" id="fieldNote"></p>
+      <div class="f2"><div><label for="mkt">Market line, home team</label><input id="mkt" type="number" step="0.5"></div><div><label for="mtot">Market total</label><input id="mtot" type="number" step="0.5"></div></div>
+      <p class="note">Market numbers follow each refresh automatically until you type your own. Rest counts up to 14 days (0.12 pts a day); after two weeks both teams are fully rested.</p></div>
+  </div></section>
+  <section><div class="wrap">
+    <h2>Live game</h2>
+    <p class="lede">Once the game kicks off, switch this on and keep the score and clock current. The projection then covers only the time left, added to the current score.</p>
+    <label class="chk"><input type="checkbox" id="lon"> Game in progress</label>
+    <div class="live"><div><label for="lhs" id="lhsL">Home score</label><input id="lhs" type="number" min="0"></div><div><label for="las" id="lasL">Away score</label><input id="las" type="number" min="0"></div><div><label for="lq">Quarter</label><select id="lq"><option>1</option><option>2</option><option>3</option><option>4</option><option value="5">OT</option></select></div><div><label for="lclk">Clock left</label><input id="lclk" placeholder="15:00"></div></div>
+    <div id="liveOut"></div>
+  </div></section>
+</div>
+
+<section id="record">
   <div class="wrap">
     <h2>Track record</h2>
-    <p class="lede">Every finished playoff game, graded against the line and total shown here at the last refresh before kickoff. The pick is whichever side our cover chance favored, however slightly. Pushes don't count toward the percentages.</p>
+    <p class="lede">Every finished game, graded against the line and total shown here at the last refresh before kickoff. The pick is whichever side our cover chance favored, however slightly. Pushes don't count.</p>
     <div class="rec" id="rec"></div>
     <div class="rtw"><table class="rt"><thead><tr><th>Game</th><th>Final</th><th>Line pick</th><th>Over/under pick</th></tr></thead><tbody id="rtb"></tbody></table></div>
   </div>
 </section>
-
-<style>
-.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-@media(max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
-.how h3{font-size:22px;margin:0 0 4px}
-.how p{margin:0 0 14px;font-size:15px}
-footer{padding:20px 0 40px;font-size:13px;color:var(--mute)}
-</style>
 <section>
   <div class="wrap">
     <h2>How it works</h2>
     <div class="how">
-      <div>
-        <h3>This season only</h3>
-        <p>Team strength is a 2026-only rating built from every final score this season, adjusted for opponents, so it says how many points better than an average FBS team each side has been this year, split into offense and defense. Preseason expectations and past seasons are left out entirely. Boise State is outside that rating's published top 25, so its number is estimated from its 2026 SP+ rating.</p>
-        <h3>Players who are actually playing</h3>
-        <p>Each team's rating is adjusted for who is missing now: injuries, transfer-portal departures and opt-outs. Tennessee loses the most (2.5 points) with starting quarterback Faizon Brandon out. These adjustments are judgment calls, listed under each game.</p>
+      <div><h3>This season only</h3><p>Team strength is a 2026-only rating built from every final score this season, adjusted for opponents, split into offense and defense. Preseason expectations and past seasons are left out. Georgia gets a small crowd edge in Atlanta; the other quarterfinals are neutral.</p>
+        <h3>Who is actually playing</h3>
+        <p>Each confirmed absence costs its team points: about 3 for a starting quarterback who is out, opted out or transferring (less if he was already missing for much of the season, since the ratings already reflect that), around 0.5–1 for stars and 0.2–0.4 for other starters. These are judgment calls, listed with the exact number and editable in each calculator.</p>
+        <h3>Weather, motivation and rest</h3>
+        <p>Same rules as the NFL page: wind over 10 mph, rain or snow and hard cold lower expected scoring, which also narrows the margin. Motivation is set per team from the news (interim coach −0.5, mass opt-outs −1, send-off game +0.5). Rest counts days since each team's last game, capped at 14.</p>
       </div>
       <div>
         <h3>From rating to cover chance</h3>
-        <p>The ratings projection is blended 25/75 with the betting line, because sportsbook lines have beaten our ratings in every test we have run, and a side or total is a pick only at a 55% lean or better (break-even at −110 is about 52.4%). First-round games add 3 points for the home campus. Final margins are spread around the projection with a 15.5-point standard deviation; totals use 15 points. Totals assume an average FBS team scores 27.5 against an average defense, so they may run high for playoff games full of strong defenses.</p>
+        <p>The ratings projection is blended 25/75 with the betting line by default, because sportsbook lines have beaten ratings in every test we have run (the NFL page uses 10%). Margins are spread around that blend with a 15.5-point standard deviation, scaled up for high totals; totals use 15 points. Projected totals add each offense to the opposing defense, then subtract this slate's average overshoot (3.1 points) so they don't lean over by default.</p>
         <h3>Read the gaps with care</h3>
-        <p>This model has not been backtested on college games. Where it disagrees most with the market, as with Texas, it is usually because sportsbooks still lean on roster talent and reputation that this season's scores don't show. That may be the market being right. Treat big gaps as questions to look into, not bets.</p>
+        <p>This model has not been backtested on college games. Big gaps usually mean the market knows about opt-outs, motivation or depth-chart changes we don't. Treat them as questions to look into, not bets.</p>
       </div>
     </div>
   </div>
 </section>
-<footer><div class="wrap">Data as of Wed Dec 16, 2026, 9:40 a.m. ET. Lines: VegasInsider consensus and ESPN/DraftKings (Dec 15); earlier lines FanDuel via CBS Sports and Yahoo; openers via VegasInsider and CBS Sports; betting splits via Cleatz. Ratings: 2026 scores-only ratings (College Athlete Insider, through Dec. 5) and SP+ (CFB Update). Players and availability: Bleacher Report, AP, Athlon, NewsOn6, The Ozark Edge opt-out tracker, Sportsbetting Dime, Review-Journal, Yahoo. Your line changes are not saved.</div></footer>
-
-<script>
-{
-const D={"R":{"UGA":22.1,"ND":19.9,"WAKE":18.9,"MIA":17.0,"TEX":13.2,"UTAH":13.7,"IND":12.3,"TENN":9.7,"IOWA":11.6,"TTU":10.0,"BYU":10.2,"BOISE":7.0},"SO":{"UGA":[22.1,11.9,10.2],"ND":[19.9,9.8,10.2],"WAKE":[18.9,11.0,8.0],"MIA":[17.3,12.7,4.6],"TEX":[14.2,4.6,9.6],"UTAH":[13.7,9.1,4.6],"IND":[12.8,3.6,9.1],"TENN":[12.2,3.3,8.9],"IOWA":[11.6,1.6,10.0],"TTU":[10.3,7.8,2.5],"BYU":[10.2,3.2,7.0],"BOISE":[7.2,6.1,1.1]},"SP":{"UGA":[36.0,42.3,7.0],"ND":[25.4,39.0,15.1],"WAKE":[25.4,40.4,16.4],"MIA":[24.7,42.2,18.4],"TEX":[23.0,32.8,11.1],"UTAH":[23.8,41.4,17.5],"IND":[22.9,33.9,10.4],"TENN":[23.7,33.0,10.9],"IOWA":[20.3,30.8,11.2],"TTU":[21.1,38.8,19.4],"BYU":[20.5,34.4,15.3],"BOISE":[14.7,39.0,25.6]},"sim":{"UGA":{"semi":75.8,"final":48.0,"champ":30.3},"ND":{"semi":72.5,"final":45.5,"champ":23.5},"WAKE":{"semi":68.0,"final":32.9,"champ":18.3},"MIA":{"semi":43.3,"final":21.4,"champ":9.5},"TEX":{"semi":25.9,"final":9.0,"champ":3.6},"UTAH":{"semi":46.2,"final":18.9,"champ":6.9},"IND":{"semi":12.5,"final":4.9,"champ":1.9},"TENN":{"semi":13.5,"final":5.0,"champ":1.4},"IOWA":{"semi":14.0,"final":5.8,"champ":1.8},"TTU":{"semi":10.5,"final":3.4,"champ":1.0},"BYU":{"semi":11.7,"final":3.9,"champ":1.3},"BOISE":{"semi":6.2,"final":1.3,"champ":0.4}},"qf":{"IND/BYU":{"IND":9.8,"BYU":11.9},"TENN/IOWA":{"TENN":10.2,"IOWA":8.3},"TEX/BOISE":{"TEX":5.7,"BOISE":11.9},"MIA/TTU":{"MIA":-3.3,"TTU":3.7}},"games":[],"P":{"BASE":27.5,"HFA":3.0,"SDM":15.5,"SDT":15.0,"W":0.25,"MIN":55},"ADJ":{"TENN":[-2.5,"QB Faizon Brandon out (knee surgery); George MacIntyre starts"],"TEX":[-1.0,"RB Hollywood Smothers, LT Trevor Goosby, S Kobe Black, TE Nick Townsend and DT Hero Kanu out; some already missed games, so only part is new"],"IND":[-0.5,"QB Josh Hoover was banged up late in the season and the line has been shuffled"],"MIA":[-0.3,"WR Cam Vaughn entered the transfer portal"],"TTU":[-0.3,"WR Tristian Gentry entered the transfer portal"],"BOISE":[-0.2,"CB Cam Jamerson and WR Kamryn Jones entered the transfer portal"],"IOWA":[0.0,"RB Kamari Moulton out for the season (already missing); DB Tyler Brown questionable"]},"done":[{"lab":"First round","ko":"2026-12-19T01:00:00Z","a":"IND","h":"BYU","sp":-1.5,"tot":43.5,"mg":0.9,"tt":45.7,"mu":1.4,"tmu":44.0,"pcov":49.7,"pover":51.3,"sa":21,"sh":31},{"lab":"First round","ko":"2026-12-19T17:00:00Z","a":"IOWA","h":"TENN","sp":-4.0,"tot":36.5,"mg":1.1,"tt":41.0,"mu":3.3,"tmu":37.6,"pcov":48.2,"pover":52.9,"sa":25,"sh":24},{"lab":"First round","ko":"2026-12-19T20:30:00Z","a":"BOISE","h":"TEX","sp":-20.5,"tot":51.5,"mg":9.2,"tt":55.0,"mu":17.7,"tmu":52.4,"pcov":42.8,"pover":52.4,"sa":18,"sh":44},{"lab":"First round","ko":"2026-12-20T00:30:00Z","a":"TTU","h":"MIA","sp":-7.0,"tot":64.5,"mg":10.0,"tt":68.4,"mu":7.8,"tmu":65.5,"pcov":52.1,"pover":52.7,"sa":33,"sh":35}]};
-const T={
-UGA:{n:'Georgia',s:1,rec:'12-1',how:'SEC champion (beat Texas 34-17)',coach:'Kirby Smart',pp:'42.4',pa:'13.1',pl:['QB Gunner Stockton runs an offense scoring 42.4 points a game','RB Chauncey Bowens','Defense allows 13.1 points a game'],out:[]},
-UTAH:{n:'Utah',s:2,rec:'13-0',how:'Big 12 champion, only unbeaten FBS team',coach:'Morgan Scalley (first season)',pl:['QB Devon Dampier: Heisman candidate with 45 total touchdowns in 13 games','Dampier had 495 yards and 5 touchdowns in the 34-33 Big 12 title win over Texas Tech'],out:[]},
-ND:{n:'Notre Dame',s:3,rec:'11-1',how:'At-large; top-10 in scoring offense and defense',coach:'Marcus Freeman',pl:['QB CJ Carr','Beat Miami in South Bend; lost only once'],out:[]},
-WAKE:{n:'Wake Forest',s:4,rec:'12-1',how:'ACC champion, first title in 20 years',coach:'Interim coach Justin Kramer (Jake Dickert left for Michigan)',pp:'42.6',pl:['QB Gio Lopez: 3,123 passing yards, 25 touchdowns','Offense averages 42.6 points a game','WR Carlos Hernandez'],out:[]},
-TEX:{n:'Texas',s:5,rec:'10-3',how:'At-large; lost SEC title game to Georgia',coach:'Steve Sarkisian',pa:'17.0',ypp:'4.4',pl:['QB Arch Manning (minor clavicle issue; Sarkisian says he is fine)','Run defense allows 2.95 yards a carry and 100.8 rushing yards a game under new coordinator Will Muschamp','Won six straight before the SEC title loss'],out:['RB Hollywood Smothers (knee)','LT Trevor Goosby (knee, season)','S Kobe Black (knee, season)','TE Nick Townsend (knee, season)','DT Hero Kanu (arm, season)','LB Ty’Anthony Smith and CB Wardell Mack (transfer portal)']},
-TENN:{n:'Tennessee',s:6,rec:'10-2',how:'At-large',coach:'Josh Heupel',pa:'14.0',pl:['QB George MacIntyre starts in place of the injured Faizon Brandon','RB DeSean Bishop: 1,215 rushing yards','Nation-leading 51 sacks, a program record'],out:['QB Faizon Brandon (knee surgery)','S Edrees Farooq (knee)']},
-MIA:{n:'Miami',s:7,rec:'11-2',how:'At-large; lost ACC title game to Wake Forest',pp:'41.9',pl:['QB Darian Mensah and WR Malachi Toney lead the No. 3 scoring offense (41.9 a game)','Run defense ranked second nationally','Coach Mario Cristobal, who in this site’s humble opinion is an idiot (not factored into the projection)'],out:['WR Cam Vaughn (transfer portal)','RB CharMar Brown and WR Joshua Moore (out since September)']},
-BYU:{n:'BYU',s:8,rec:'10-2',how:'At-large; first CFP appearance',pa:'18.7',pl:['QB Bear Bachmeier: 266.7 total yards a game','RB LJ Martin is back to full strength','13-0 in Provo over the last two seasons; beat Notre Dame'],out:[]},
-IND:{n:'Indiana',s:9,rec:'11-2',how:'Big Ten champion; defending national champion',coach:'Curt Cignetti',pa:'14.4',pl:['QB Josh Hoover was banged up late in the season','WRs Charlie Becker and Nick Marsh','Defense allows 14.4 points a game and led the Big Ten with 40 sacks'],out:[]},
-TTU:{n:'Texas Tech',s:10,rec:'11-2',how:'At-large; lost Big 12 title game 34-33 to Utah',coach:'Joey McGuire',pp:'37.8',pl:['QB Thomas Castellanos: 5-1 since taking over, 33+ points in five of his last six','RB J’Koby Williams: 1,243 rushing yards','45 sacks'],out:['WR Tristian Gentry (transfer portal)']},
-IOWA:{n:'Iowa',s:11,rec:'10-2',how:'At-large; first CFP bid',coach:'Kirk Ferentz',pa:'11.8',pl:['Nation’s fewest points allowed: 11.8 a game, 2.6 yards a carry','QB Hank Brown: 30+ points in three of his last five starts','Tony Diaz and DJ Vonnahme on offense; 34 sacks'],out:['RB Kamari Moulton (season)','DB Tyler Brown (questionable)']},
-BOISE:{n:'Boise State',s:12,rec:'11-2',how:'Pac-12 champion, top Group of Six team',pl:['QB Maddux Madsen','RBs Dylan Riley and Sire Gaines: 214.1 rushing yards a game','Defense allows more than 6 yards a play and 27 completions of 30+ yards'],out:['CB Cam Jamerson and WR Kamryn Jones (transfer portal)']}};
-const META={
-'IND@BYU':{v:'LaVell Edwards Stadium, Provo',tv:'ESPN',next:'Georgia',story:'Defending national champion Indiana won the Big Ten but was seeded ninth, costing it a home game, and Curt Cignetti has said he is unhappy about it. BYU makes its first CFP appearance and is 13-0 at home over the last two years. It is the tightest game of the round by the line.',
-  read:'The line flipped from Indiana −2.5 to BYU −1.5 even though about 93% of the money was on Indiana. A move against lopsided betting usually means sharp money on the other side, and Josh Hoover’s health is a likely factor. It moved toward our projection (BYU by 0.9).'},
-'IOWA@TENN':{v:'Neyland Stadium, Knoxville',tv:'ABC/ESPN',next:'Notre Dame (Cotton Bowl, Jan. 1)',story:'Two of the country’s best defenses: Iowa allows the fewest points in the nation and Tennessee leads it in sacks. Tennessee plays without starting quarterback Faizon Brandon, so George MacIntyre starts. Iowa is in the playoff for the first time; Tennessee is looking for its first CFP win.',
-  read:'Tennessee dropped from −6.5 to −4 (some books −4.5) once Brandon’s injury was confirmed, so the move is mostly quarterback news rather than betting. The total slipped from 37.5 to 36.5, the lowest of the round. Both moves went toward our projection (Tennessee by 1.1).'},
-'BOISE@TEX':{v:'DKR–Texas Memorial Stadium, Austin',tv:'TNT/truTV/TBS',next:'Wake Forest',story:'Texas lost the SEC title game to Georgia but has one of the nation’s best defenses and won six straight before that. Boise State, the Pac-12 champion, wants to run the ball, straight into a Texas run defense allowing under 3 yards a carry. Texas is missing several starters, including its left tackle and leading running back.',
-  read:'Barely moved: Texas −21 to −20.5, total up a point. This is the biggest gap on the board. Both this season’s scores and 2026 SP+ make Texas about a 9–11 point favorite at home, not 20. The market is likely pricing Texas’ talent and Boise’s weaker schedule more heavily than 2026 results do.'},
-'TTU@MIA':{v:'Hard Rock Stadium, Miami Gardens',tv:'TNT/truTV/TBS',next:'Utah',story:'The likely shootout: Miami scores 41.9 a game and Texas Tech 37.8, and the 64.5 total is the highest of the round. Texas Tech has gone 5-1 since switching to Thomas Castellanos at quarterback and nearly beat unbeaten Utah for the Big 12 title. Miami lost the ACC title game to Wake Forest.',
-  read:'Miami edged from −6.5 to −7 (FanDuel −7.5), with the total steady at 64.5 after rising a point early with most bets on the over. Our projection (Miami by 10) is on the same side as the line, just bigger, so this move went toward it.'}};
-const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const ncdf=x=>{const t=1/(1+.2316419*Math.abs(x)),d=.3989423*Math.exp(-x*x/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p};
-const pct=x=>(x*100).toFixed(1)+'%';
-const SDM=D.P.SDM,SDT=D.P.SDT;
-const fs=(n,v)=>v===0?'Pick ’em':`${n} −${Math.abs(v)}`;
-function card(g,i){
-  const H=T[g.h],A=T[g.a],key=`${g.a}@${g.h}`,M=META[key];
-  const gap=g.mg+g.sp,fav=g.sp<=0?H:A,favLine=-Math.abs(g.sp);
-  const modelSide=g.mg>=-g.sp?H:A;
-  const ko=new Date(g.ko).toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
-  const sideH=g.mg>=-g.sp;const lineSide=sideH?g.sp:-g.sp;
-  const dirS=(()=>{const b=Math.abs(g.mg+g.so),a=Math.abs(g.mg+g.sp);return a<b?'to':a>b?'aw':null})();
-  const rows=[['Record',H.rec,A.rec],['Points scored a game',H.pp||'–',A.pp||'–'],['Points allowed a game',H.pa||'–',A.pa||'–'],
-    ['2026 rating (pts vs. avg)',D.SO[g.h][0].toFixed(1),D.SO[g.a][0].toFixed(1)],['Offense rating',D.SO[g.h][1].toFixed(1),D.SO[g.a][1].toFixed(1)],['Defense rating',D.SO[g.h][2].toFixed(1),D.SO[g.a][2].toFixed(1)],
-    ['SP+ (2026)',D.SP[g.h][0].toFixed(1),D.SP[g.a][0].toFixed(1)],['Availability adjustment',((D.ADJ[g.h]||[0])[0]).toFixed(1),((D.ADJ[g.a]||[0])[0]).toFixed(1)]];
-  const better=(r,j)=>{const a=parseFloat(r[1]),b=parseFloat(r[2]);if(isNaN(a)||isNaN(b)||a===b||j===0||j===7)return[0,0];const lowGood=j===2;return (lowGood?a<b:a>b)?[1,0]:[0,1]};
-  return `<div class="mc"><div class="mh"><div><h3>No. ${A.s} ${esc(A.n)} at No. ${H.s} ${esc(H.n)}</h3><span class="k">${esc(ko)} · ${esc(M.tv)} · ${esc(M.v)} · winner plays ${esc(M.next)}</span></div><div class="gap"><b>${Math.abs(gap).toFixed(1)}</b>pt gap</div></div>
-  <p class="st">${esc(M.story)}</p>
-  <div class="num"><div><small>Line</small><b>${esc(fs(fav.n,favLine))}</b></div><div><small>Our projection (model alone: ${esc((g.mg>=0?H:A).n)} by ${Math.abs(g.mg).toFixed(1)})</small><b>${esc((g.mu>=0?H:A).n)} by ${Math.abs(g.mu).toFixed(1)}</b></div><div><small>${Math.max(g.pcov,100-g.pcov)>=D.P.MIN?'Pick':'No pick: lean under '+D.P.MIN+'%'}</small><b style="${Math.max(g.pcov,100-g.pcov)>=D.P.MIN?'color:var(--acc2)':'opacity:.6'}">${esc(modelSide.n)} ${pct(Math.max(g.pcov,100-g.pcov)/100)}</b></div><div><small>Total ${g.tot}: projected ${g.tmu.toFixed(1)}${Math.max(g.pover,100-g.pover)>=D.P.MIN?' · pick':' · no pick'}</small><b style="${Math.max(g.pover,100-g.pover)>=D.P.MIN?'color:var(--acc2)':'opacity:.6'}">${g.pover>=50?'Over':'Under'} ${pct(Math.max(g.pover,100-g.pover)/100)}</b></div></div>
-  <div class="mv"><div class="ml">Line move: ${esc(fs(g.so<=0?H.n:A.n,-Math.abs(g.so)))} → ${esc(fs(fav.n,favLine))} · total ${g.to} → ${g.tot}</div>${dirS?`<span class="tg ${dirS}">Moved ${dirS==='to'?'toward':'away from'} our projection</span>`:''}<p>${esc(M.read)}</p></div>
-  <table class="cmp"><thead><tr><th></th><th>${esc(H.n)}</th><th>${esc(A.n)}</th></tr></thead><tbody>${rows.map((r,j)=>{const b=better(r,j);return `<tr><td>${r[0]}</td><td class="${b[0]?'best':''}">${esc(r[1])}</td><td class="${b[1]?'best':''}">${esc(r[2])}</td></tr>`}).join('')}</tbody></table>
-  <div class="pl">${[H,A].map((t,k)=>{const code=k?g.a:g.h;return `<div><h4>${esc(t.n)}: who matters</h4><ul>${t.pl.map(x=>`<li>${esc(x)}</li>`).join('')}${t.out.map(x=>`<li class="out">Out: ${esc(x)}</li>`).join('')}</ul>${D.ADJ[code]&&D.ADJ[code][0]?`<p style="font-size:12px;color:var(--mute);margin:6px 0 0">Rating adjusted ${D.ADJ[code][0]} for availability.</p>`:''}</div>`}).join('')}</div>
-  <div class="calc"><label for="ln${i}">Your line on ${esc(H.n)}</label><input id="ln${i}" type="number" step="0.5" inputmode="decimal" value="${g.sp}" data-i="${i}"><span id="cv${i}"></span></div></div>`;
-}
-const G=D.games.filter(g=>Date.now()<Date.parse(g.ko)+4*36e5).sort((a,b)=>Math.abs(b.mg+b.sp)-Math.abs(a.mg+a.sp));
-$('games').innerHTML=G.length?G.map(card).join(''):'<p class="lede">All first-round games are finished. See the track record below.</p>';
-function upd(i){const g=G[i],L=parseFloat($('ln'+i).value);if(isNaN(L))return;const p=1-ncdf((-L-g.mu)/SDM);$('cv'+i).innerHTML=`${esc(T[g.h].n)} cover <b>${pct(p)}</b> · ${esc(T[g.a].n)} <b>${pct(1-p)}</b>`}
-G.forEach((g,i)=>upd(i));
-document.addEventListener('input',e=>{if(e.target.dataset.i!==undefined)upd(+e.target.dataset.i)});
-
-function record(rows,emptyMsg){
-  const gr=r=>{const m=r.sh-r.sa,c=m+r.sp,pickH=r.pcov>=50,ls=c===0?'P':((c>0)===pickH?'W':'L');
-    const tp=r.sh+r.sa,ov=r.pover>=50,os=tp===r.tot?'P':((tp>r.tot)===ov?'W':'L');
-    const v=pickH?r.sp:-r.sp,lv=v===0?'pk':(v>0?'+'+v:String(v));
-    return {ls,os,lp:(pickH?r.hn:r.an)+' '+lv,op:(ov?'Over ':'Under ')+r.tot,tp}};
-  const t={l:[0,0,0],o:[0,0,0]},ix={W:0,L:1,P:2};
-  const G=rows.map(r=>{const g=gr(r);t.l[ix[g.ls]]++;t.o[ix[g.os]]++;return [r,g]});
-  const c=[t.l[0]+t.o[0],t.l[1]+t.o[1],t.l[2]+t.o[2]];
-  const pc=a=>a[0]+a[1]?(100*a[0]/(a[0]+a[1])).toFixed(1)+'%':'–';
-  const wl=a=>a[0]+'-'+a[1]+(a[2]?'-'+a[2]:'');
-  $('rec').innerHTML=[['Against the line',t.l],['Over/under',t.o],['Total (line + over/under)',c]].map(([n,a])=>`<div><small>${n}</small><b>${pc(a)}</b><span>${wl(a)}${a[2]?' (pushes not counted)':''}</span></div>`).join('');
-  const sym={W:'Win',L:'Loss',P:'Push'};
-  $('rtb').innerHTML=G.length?G.slice().sort((a,b)=>b[0].ko.localeCompare(a[0].ko)).map(([r,g])=>`<tr><td>${esc(r.an)} vs. ${esc(r.hn)}<small>${esc(r.lab)}</small></td><td>${esc(r.an)} ${r.sa}, ${esc(r.hn)} ${r.sh}<small>Total ${g.tp}</small></td><td><span class="${g.ls.toLowerCase()}">${sym[g.ls]}</span> ${esc(g.lp)}<small>${r.pcov>=50?r.pcov.toFixed(1):(100-r.pcov).toFixed(1)}% lean</small></td><td><span class="${g.os.toLowerCase()}">${sym[g.os]}</span> ${esc(g.op)}<small>${r.pover>=50?r.pover.toFixed(1):(100-r.pover).toFixed(1)}% lean, projected ${r.tt.toFixed(1)}</small></td></tr>`).join(''):`<tr><td colspan="4">${esc(emptyMsg)}</td></tr>`;
-}
-
-record(D.done.map(r=>({...r,an:T[r.a].n,hn:T[r.h].n})),'No playoff games finished yet. The first grade comes after Indiana at BYU on Friday night.');
-const QF=[['UGA','IND/BYU'],['UTAH','MIA/TTU'],['ND','TENN/IOWA'],['WAKE','TEX/BOISE']];
-$('qf').innerHTML=QF.map(([t,k])=>{const x=T[t];const opp=k.split('/');return `<div class="qc"><h3>No. ${x.s} ${esc(x.n)}</h3><span class="k">${esc(x.rec)} · ${esc(x.how)}${x.coach?' · '+esc(x.coach):''}</span><p>${x.pl.map(esc).join('. ')}.</p><div class="vs">${opp.map(o=>{const m=D.qf[k][o];return `<div><span>vs. ${esc(T[o].n)}</span><b>${m>=0?esc(x.n)+' by '+m.toFixed(1):esc(T[o].n)+' by '+(-m).toFixed(1)}</b></div>`}).join('')}</div><p style="font-size:13px;color:var(--mute)">Chance ${esc(x.n)} reaches the semifinal: ${D.sim[t].semi}%</p></div>`}).join('');
-const O=Object.entries(D.sim).sort((a,b)=>b[1].champ-a[1].champ);
-$('odds').innerHTML=O.map(([k,v])=>`<div class="or"><span>${T[k].s}. ${esc(T[k].n)}</span><div class="bar"><i style="width:${v.semi}%;background:var(--line)"></i><i style="width:${v.final}%;background:#7fb99a"></i><i style="width:${v.champ}%;background:var(--field)"></i></div><span class="v">${v.champ}%</span></div>`).join('');
-}
-</script>
+<footer><div class="wrap" id="src"></div></footer>
+<script src="college.js"></script>
 </body>
 </html>

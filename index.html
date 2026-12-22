@@ -599,7 +599,7 @@ S.g=S.g||{};if(S.wv!==2){S.w=10;S.wv=2}
 const save=()=>{try{localStorage.setItem('btl-wk15',JSON.stringify(S))}catch(e){}};
 const autoStat=k=>{const t=tm(k);return t.e?'elim':t.s<=2?'top':t.s<=7?'hold':t.s<=10?'hunt':'fading'};
 const gs=g=>{let s=S.g[g.id];if(!s){s=S.g[g.id]={}}
-  if(s.mkt==null)s.mkt=g.sp;
+  if(s.mkt==null||(s.mkt!==g.sp&&s.m0!==g.sp&&(s.m0===undefined||s.mkt===s.m0))){const o=s.mkt;s.mkt=g.sp;if(o!=null&&s.line!=null&&Math.abs(s.line)===Math.abs(o))s.line=null}s.m0=g.sp;
   if(!s.side)s.side=g.sp<=0?'h':'a';
   if(s.line==null)s.line=s.side==='h'?s.mkt:-s.mkt;
   if(s.odds==null)s.odds=-110;
