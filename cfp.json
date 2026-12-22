@@ -21,13 +21,16 @@
   "semis": [
    [
     "rose",
-    "peach"
+    "peach",
+    "orange"
    ],
    [
     "cotton",
-    "fiesta"
+    "fiesta",
+    "sugar"
    ]
-  ]
+  ],
+  "final": "title"
  },
  "T": {
   "UGA": {
@@ -597,35 +600,35 @@
   }
  ],
  "sim": {
+  "TEX": {
+   "semi": 53.6,
+   "final": 18.3,
+   "champ": 7.5
+  },
   "UGA": {
    "semi": 85.6,
    "final": 55.8,
    "champ": 34.6
-  },
-  "UTAH": {
-   "semi": 45.5,
-   "final": 19.1,
-   "champ": 7.3
   },
   "ND": {
    "semi": 72.1,
    "final": 42.5,
    "champ": 21.8
   },
+  "MIA": {
+   "semi": 54.5,
+   "final": 27.6,
+   "champ": 12.8
+  },
   "WAKE": {
    "semi": 46.4,
    "final": 20.8,
    "champ": 10.8
   },
-  "TEX": {
-   "semi": 53.6,
-   "final": 18.3,
-   "champ": 7.5
-  },
-  "MIA": {
-   "semi": 54.5,
-   "final": 27.6,
-   "champ": 12.8
+  "UTAH": {
+   "semi": 45.5,
+   "final": 19.1,
+   "champ": 7.3
   },
   "BYU": {
    "semi": 14.4,
