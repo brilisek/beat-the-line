@@ -1,15 +1,15 @@
 {
  "kind": "bowls",
- "made": "Wed Dec 23, 2026, 10:24 AM ET",
+ "made": "Wed Dec 23, 2026, 1:25 PM ET",
  "P": {
   "W": 0.25,
   "SDM": 15.5,
   "SDT": 15.0,
   "BASE": 28.0,
-  "TB": -4.7,
+  "TB": -4.8,
   "MIN": 55
  },
- "source": "Lines: VegasInsider odds board with DraftKings and FanDuel columns (Dec 23 ~10:20 AM ET) and FanDuel Research (Dec 23), on top of TheSpread consensus (Dec 23, 7:05 AM ET), Circa via VSiN, ESPN/DraftKings and Covers; a line moves only when two sources agree. Openers from VegasInsider or SportsBettingDime (Dec 6–9). Final scores: ESPN, AP via Fox Sports/Yahoo (Cure Bowl: Georgia Southern 21, Toledo 13; Independence Bowl: Washington 41, Arizona State 23). Ratings: ESPN SP+ (Dec 6). Absences: Covers and SportsbookReview bowl opt-out trackers plus team and local news through Dec 23 (Colorado Springs Gazette: Air Force QB Evan Medders starts; Wyoming Tribune Eagle: Wyoming QB Tyler Hughes set to start; Oregon State QB Braden Atkinson still in limbo). Weather: AccuWeather and weather.com forecasts (Dec 22); games from Dec 30 on use extended forecasts. Updated Wed Dec 23, 2026, 10:24 AM ET (scheduled 10:13 AM run).",
+ "source": "Lines: VegasInsider odds board with DraftKings and FanDuel columns (Dec 23 ~10:20 AM ET) and FanDuel Research (Dec 23), on top of TheSpread consensus (Dec 23, 7:05 AM ET), Circa via VSiN, ESPN/DraftKings and Covers; a line moves only when two sources agree. Openers from VegasInsider or SportsBettingDime (Dec 6–9). Final scores: ESPN, AP via Fox Sports/Yahoo (Cure Bowl: Georgia Southern 21, Toledo 13; Independence Bowl: Washington 41, Arizona State 23). Ratings: ESPN SP+ (Dec 6). Absences: Covers and SportsbookReview bowl opt-out trackers plus team and local news through Dec 23 (Colorado Springs Gazette: Air Force QB Evan Medders starts; Wyoming Tribune Eagle: Wyoming QB Tyler Hughes set to start; Oregon State QB Braden Atkinson still in limbo). Weather: AccuWeather and weather.com forecasts (Dec 22); games from Dec 30 on use extended forecasts. Midday check: SI/DraftKings bowl board (Dec 23 9:22 AM ET) and FanDuel odds table (Dec 23 ~11:30 AM ET); SportsbookReview opt-out tracker (Dec 22) and CBS Sports (Dec 23: Oregon State QB Braden Atkinson a game-time decision). Updated Wed Dec 23, 2026, 1:25 PM ET (scheduled 1:13 PM run).",
  "T": {
   "Miami (Ohio)": {
    "n": "Miami (Ohio)",
@@ -3026,7 +3026,7 @@
    "so": -2.5,
    "to": 48.5,
    "bets": null,
-   "src": "VegasInsider odds board (Dec 23 ~10:20 AM ET): consensus, DraftKings and FanDuel Louisiana -3.5; total 48.5 at VegasInsider consensus/DK and FanDuel Research (Dec 23 6:46 AM ET) -> -3.5, 48.5; prior: TheSpread -3.5/49, Circa -3/49 (Dec 23 7:05 AM ET); open FanDuel Research Dec 7 (SBD opener total listed 54.5 — conflicting)",
+   "src": "SI/DraftKings (Dec 23 9:22 AM ET) confirms; FanDuel odds table (Dec 23 ~11:30 AM ET) -> unchanged; VegasInsider odds board (Dec 23 ~10:20 AM ET): consensus, DraftKings and FanDuel Louisiana -3.5; total 48.5 at VegasInsider consensus/DK and FanDuel Research (Dec 23 6:46 AM ET) -> -3.5, 48.5; prior: TheSpread -3.5/49, Circa -3/49 (Dec 23 7:05 AM ET); open FanDuel Research Dec 7 (SBD opener total listed 54.5 — conflicting)",
    "story": "Rematch of the 2023 New Orleans Bowl, which Jacksonville State won in overtime. Jacksonville State (10-3) won the CUSA title 20-17 at Liberty but loses title-game MVP QB Caden Creel to the portal. Louisiana (9-3, 6-2 Sun Belt) is 6-0 at home and on a four-game win streak.",
    "read": "Louisiana moved from −2.5 to −3.5 by game morning, a modest move for losing Jacksonville State QB Caden Creel to the portal; the opening total is disputed between books.",
    "w": {
@@ -3040,7 +3040,7 @@
    "rh": 25,
    "ra": 19,
    "mg": 4.0,
-   "tt": 56.3,
+   "tt": 56.4,
    "mu": 3.6,
    "tmu": 50.5,
    "pcov": 51.4,
@@ -3061,7 +3061,7 @@
    "so": -6.5,
    "to": 51.5,
    "bets": null,
-   "src": "VegasInsider odds board (Dec 23 ~10:20 AM ET) confirms spread; TheSpread consensus board (Dec 23 7:05 AM ET): Air Force -10, 54; ESPN/DK -10/54.5, Covers -9.5/54.5 -> unchanged; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 AF -9.5/54.5; open SBD Dec 9",
+   "src": "SI/DraftKings (Dec 23 9:22 AM ET) confirms; FanDuel odds table (Dec 23 ~11:30 AM ET) -> unchanged; VegasInsider odds board (Dec 23 ~10:20 AM ET) confirms spread; TheSpread consensus board (Dec 23 7:05 AM ET): Air Force -10, 54; ESPN/DK -10/54.5, Covers -9.5/54.5 -> unchanged; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 AF -9.5/54.5; open SBD Dec 9",
    "story": "First-ever meeting. UTSA (11-2) won its first AAC title and is coached by interim Jess Loepp after Jeff Traylor left for Baylor; Zach Kittley is the incoming coach. Air Force (9-3) has won five straight bowls and leads the nation in rushing (335.9 ypg), and this is its record eighth Armed Forces Bowl appearance.",
    "read": "Air Force went from −6.5 to −10, through 7, and the total rose 3. UTSA plays under an interim coach; Air Force starts QB Evan Medders, and RB Rocco Conti, CB Jerome Drain and G Jon Ashford are expected back.",
    "w": {
@@ -3075,11 +3075,11 @@
    "rh": 25,
    "ra": 18,
    "mg": 0.2,
-   "tt": 58.2,
+   "tt": 58.3,
    "mu": 7.5,
    "tmu": 55.4,
    "pcov": 44.1,
-   "pover": 52.4,
+   "pover": 52.5,
    "gap": 9.8
   },
   {
@@ -3096,7 +3096,7 @@
    "so": -1.5,
    "to": 60.5,
    "bets": null,
-   "src": "VegasInsider odds board (Dec 23 ~10:20 AM ET): consensus, DraftKings and FanDuel Oregon State -1.5; total 64.5 (VegasInsider consensus, TheSpread Dec 23 7:05 AM ET; Circa 64) -> -1.5, 64.5; open SBD Dec 9",
+   "src": "SI/DraftKings (Dec 23 9:22 AM ET) confirms; FanDuel odds table (Dec 23 ~11:30 AM ET) -> unchanged; VegasInsider odds board (Dec 23 ~10:20 AM ET): consensus, DraftKings and FanDuel Oregon State -1.5; total 64.5 (VegasInsider consensus, TheSpread Dec 23 7:05 AM ET; Circa 64) -> -1.5, 64.5; open SBD Dec 9",
    "story": "Former Pac-12 rivals meet for the 91st time and the first time on a true neutral field. Stanford leads the series 59-28-3, but Oregon State has won the last three. Both teams are 7-5. Stanford is in its first bowl since 2018 and has won five of its last six; Oregon State is in its first bowl since 2023.",
    "read": "The spread hasn't moved, but the total jumped 4 to 64.5 even with Oregon State QB Braden Atkinson likely out.",
    "w": {
@@ -3110,9 +3110,9 @@
    "rh": 26,
    "ra": 26,
    "mg": 13.0,
-   "tt": 67.5,
+   "tt": 67.6,
    "mu": 4.4,
-   "tmu": 65.2,
+   "tmu": 65.3,
    "pcov": 57.7,
    "pover": 52.0,
    "gap": 11.5
@@ -3127,13 +3127,13 @@
    "h": "New Mexico",
    "hfa": 0,
    "sp": 3.5,
-   "tot": 44,
+   "tot": 45.5,
    "so": 3.5,
    "to": 40.5,
    "bets": null,
-   "src": "VegasInsider odds board (Dec 23 ~10:20 AM ET) confirms spread; TheSpread consensus board (Dec 23 7:05 AM ET): Liberty -3.5, 44; Covers 44.5, ESPN/DK 43.5 -> 44; prior: ESPN/DraftKings and Covers, Dec 22 2026 evening: Liberty -3.5, 43.5 (Covers 44.5); open SBD Dec 9",
+   "src": "SI/DraftKings (Dec 23 9:22 AM ET) and FanDuel odds table (Dec 23 ~11:30 AM ET): Liberty -3.5, 45.5 -> total up to 45.5; prior: VegasInsider/TheSpread Dec 23 7:05-10:20 AM ET Liberty -3.5, 44 (Covers 44.5, ESPN/DK 43.5); open SBD Dec 9",
    "story": "Two 11-2 teams. No. 25 New Mexico won the Mountain West title but is led by interim Spence Nowinsky after Jason Eck left for TCU. Liberty went 8-0 in CUSA, then blew a 14-point lead in a 20-17 title-game loss to Jacksonville State.",
-   "read": "Spread steady near Liberty −3; the total rose 3 in a game played indoors.",
+   "read": "Spread steady at Liberty −3.5; the total climbed 5 from the 40.5 opener in a game played indoors.",
    "w": {
     "d": 1,
     "t": 72,
@@ -3145,11 +3145,11 @@
    "rh": 20,
    "ra": 20,
    "mg": -5.3,
-   "tt": 42.9,
+   "tt": 43.0,
    "mu": -4.0,
-   "tmu": 43.7,
-   "pcov": 47.6,
-   "pover": 49.3,
+   "tmu": 44.9,
+   "pcov": 47.7,
+   "pover": 48.3,
    "gap": 1.8
   },
   {
@@ -3180,11 +3180,11 @@
    "rh": 26,
    "ra": 26,
    "mg": -2.7,
-   "tt": 40.8,
+   "tt": 40.9,
    "mu": -1.8,
    "tmu": 45.1,
    "pcov": 47.9,
-   "pover": 46.2,
+   "pover": 46.3,
    "gap": 1.2
   },
   {
@@ -3215,11 +3215,11 @@
    "rh": 27,
    "ra": 21,
    "mg": 6.5,
-   "tt": 48.9,
+   "tt": 49.0,
    "mu": 3.5,
    "tmu": 50.5,
    "pcov": 53.8,
-   "pover": 48.6,
+   "pover": 48.7,
    "gap": 4.0
   },
   {
@@ -3250,11 +3250,11 @@
    "rh": 28,
    "ra": 28,
    "mg": 1.8,
-   "tt": 46.6,
+   "tt": 46.7,
    "mu": 2.3,
    "tmu": 43.5,
    "pcov": 50.8,
-   "pover": 52.7,
+   "pover": 52.8,
    "gap": 0.7
   },
   {
@@ -3285,7 +3285,7 @@
    "rh": 28,
    "ra": 28,
    "mg": -12.0,
-   "tt": 45.0,
+   "tt": 45.1,
    "mu": -6.4,
    "tmu": 49.9,
    "pcov": 44.1,
@@ -3320,11 +3320,11 @@
    "rh": 28,
    "ra": 28,
    "mg": 2.9,
-   "tt": 46.3,
+   "tt": 46.4,
    "mu": 5.6,
    "tmu": 47.2,
    "pcov": 48.4,
-   "pover": 49.2,
+   "pover": 49.3,
    "gap": 3.6
   },
   {
@@ -3355,11 +3355,11 @@
    "rh": 28,
    "ra": 28,
    "mg": -6.0,
-   "tt": 44.4,
+   "tt": 44.5,
    "mu": -4.1,
    "tmu": 46.0,
    "pcov": 47.2,
-   "pover": 48.6,
+   "pover": 48.7,
    "gap": 2.5
   },
   {
@@ -3425,11 +3425,11 @@
    "rh": 30,
    "ra": 30,
    "mg": 0.9,
-   "tt": 58.7,
+   "tt": 58.8,
    "mu": 2.1,
    "tmu": 51.8,
    "pcov": 50.1,
-   "pover": 56.1,
+   "pover": 56.2,
    "gap": 1.6
   },
   {
@@ -3460,11 +3460,11 @@
    "rh": 30,
    "ra": 30,
    "mg": 11.1,
-   "tt": 54.8,
+   "tt": 54.9,
    "mu": 6.9,
-   "tmu": 52.3,
+   "tmu": 52.4,
    "pcov": 54.5,
-   "pover": 52.2,
+   "pover": 52.3,
    "gap": 5.6
   },
   {
@@ -3495,11 +3495,11 @@
    "rh": 31,
    "ra": 31,
    "mg": 11.7,
-   "tt": 41.6,
+   "tt": 41.7,
    "mu": 13.8,
    "tmu": 45.3,
    "pcov": 48.3,
-   "pover": 46.7,
+   "pover": 46.8,
    "gap": 2.8
   },
   {
@@ -3530,11 +3530,11 @@
    "rh": 31,
    "ra": 31,
    "mg": 11.5,
-   "tt": 46.6,
+   "tt": 46.7,
    "mu": 1.0,
    "tmu": 50.3,
    "pcov": 57.9,
-   "pover": 46.7,
+   "pover": 46.8,
    "gap": 14.0
   },
   {
@@ -3565,11 +3565,11 @@
    "rh": 32,
    "ra": 32,
    "mg": 6.3,
-   "tt": 62.2,
+   "tt": 62.3,
    "mu": 3.8,
-   "tmu": 57.9,
+   "tmu": 58.0,
    "pcov": 53.2,
-   "pover": 53.8,
+   "pover": 53.9,
    "gap": 3.3
   },
   {
@@ -3600,11 +3600,11 @@
    "rh": 32,
    "ra": 32,
    "mg": -1.1,
-   "tt": 53.9,
+   "tt": 54.0,
    "mu": 5.4,
-   "tmu": 51.3,
+   "tmu": 51.4,
    "pcov": 45.2,
-   "pover": 52.2,
+   "pover": 52.3,
    "gap": 8.6
   },
   {
@@ -3635,7 +3635,7 @@
    "rh": 32,
    "ra": 32,
    "mg": -2.8,
-   "tt": 48.6,
+   "tt": 48.7,
    "mu": 1.6,
    "tmu": 46.3,
    "pcov": 47.1,
@@ -3670,7 +3670,7 @@
    "rh": 33,
    "ra": 33,
    "mg": 3.7,
-   "tt": 45.5,
+   "tt": 45.6,
    "mu": -1.3,
    "tmu": 47.0,
    "pcov": 53.5,
@@ -3705,11 +3705,11 @@
    "rh": 26,
    "ra": 33,
    "mg": 9.5,
-   "tt": 46.7,
+   "tt": 46.8,
    "mu": 5.7,
    "tmu": 48.8,
    "pcov": 54.3,
-   "pover": 48.1,
+   "pover": 48.2,
    "gap": 5.0
   },
   {
@@ -3740,11 +3740,11 @@
    "rh": 33,
    "ra": 33,
    "mg": 0.3,
-   "tt": 63.3,
+   "tt": 63.4,
    "mu": -1.0,
    "tmu": 62.0,
    "pcov": 49.9,
-   "pover": 51.2,
+   "pover": 51.3,
    "gap": 1.8
   },
   {
@@ -3775,11 +3775,11 @@
    "rh": 34,
    "ra": 34,
    "mg": 2.2,
-   "tt": 39.5,
+   "tt": 39.6,
    "mu": 2.8,
    "tmu": 41.8,
    "pcov": 50.6,
-   "pover": 48.0,
+   "pover": 48.1,
    "gap": 0.8
   },
   {
@@ -3810,11 +3810,11 @@
    "rh": 35,
    "ra": 35,
    "mg": 4.8,
-   "tt": 28.4,
+   "tt": 28.5,
    "mu": -1.0,
-   "tmu": 35.2,
+   "tmu": 35.3,
    "pcov": 54.8,
-   "pover": 44.0,
+   "pover": 44.1,
    "gap": 7.8
   },
   {
@@ -3845,9 +3845,9 @@
    "rh": 29,
    "ra": 35,
    "mg": -9.3,
-   "tt": 58.5,
+   "tt": 58.6,
    "mu": -7.9,
-   "tmu": 56.2,
+   "tmu": 56.3,
    "pcov": 48.2,
    "pover": 52.0,
    "gap": 1.8
@@ -3882,7 +3882,7 @@
    "mg": 12.9,
    "tt": 43.9,
    "mu": 11.1,
-   "tmu": 44.3,
+   "tmu": 44.4,
    "pcov": 52.1,
    "pover": 49.6,
    "gap": 2.4
@@ -3915,11 +3915,11 @@
    "rh": 36,
    "ra": 36,
    "mg": 19.2,
-   "tt": 50.8,
+   "tt": 50.9,
    "mu": 10.0,
    "tmu": 52.1,
    "pcov": 58.9,
-   "pover": 48.8,
+   "pover": 48.9,
    "gap": 12.2
   }
  ],
