@@ -1,6 +1,6 @@
 {
  "kind": "bowls",
- "made": "Tue Dec 22, 2026, 7:35 PM ET",
+ "made": "Tue Dec 22, 2026, 7:50 PM ET",
  "P": {
   "W": 0.25,
   "SDM": 15.5,
@@ -9,7 +9,7 @@
   "TB": -5.1,
   "MIN": 55
  },
- "source": "Lines: CBS Sports consensus (Dec 22, 10:08 AM ET), checked against ESPN/DraftKings, VegasInsider and Circa; openers from VegasInsider or SportsBettingDime (Dec 6–9); betting splits from VegasInsider. Final scores: CBS Sports and ESPN. Ratings: ESPN SP+ (Dec 6). Absences: Covers bowl opt-out tracker (Dec 21) plus team and local news through Dec 22. Weather: AccuWeather and weather.com forecasts (Dec 22); games from Dec 30 on use extended forecasts. Updated 7:35 PM ET Dec 22: Puerto Rico Bowl graded (Miami (Ohio) 28, Delaware 9); Frisco and Independence lines re-checked.",
+ "source": "Lines: CBS Sports consensus (Dec 22, 10:08 AM ET), checked against ESPN/DraftKings, VegasInsider and Circa; openers from VegasInsider or SportsBettingDime (Dec 6–9); betting splits from VegasInsider. Final scores: CBS Sports and ESPN. Ratings: ESPN SP+ (Dec 6). Absences: Covers bowl opt-out tracker (Dec 21) plus team and local news through Dec 22. Weather: AccuWeather and weather.com forecasts (Dec 22); games from Dec 30 on use extended forecasts. Updated 7:50 PM ET Dec 22 (manual full run): Independence Bowl re-checked (CBS Sports 6:56 PM ET, VegasInsider); Washington LB Jacob Manu ruled out; New Mexico LB Jaxton Eck ruled out (SportsBettingDime opt-out tracker, Dec 22). Other lines unchanged vs CBS Sports/VegasInsider consensus.",
  "T": {
   "Miami (Ohio)": {
    "n": "Miami (Ohio)",
@@ -161,6 +161,27 @@
      "Out",
      0.25,
      "o"
+    ],
+    [
+     "Jacob Manu (LB)",
+     "injury; team captain, ruled out by Jedd Fisch Dec 21",
+     "Out",
+     0.5,
+     "d"
+    ],
+    [
+     "Quaid Carr (RB)",
+     "not with team",
+     "Out",
+     0.15,
+     "o"
+    ],
+    [
+     "Derek Colman-Brusa (DT)",
+     "not with team",
+     "Out",
+     0.2,
+     "d"
     ]
    ]
   },
@@ -513,8 +534,8 @@
     ],
     [
      "Jaxton Eck (LB)",
-     "injury",
-     "Questionable",
+     "shoulder injury, out per Albuquerque Journal Dec 21",
+     "Out",
      0.25,
      "d"
     ],
@@ -3054,7 +3075,7 @@
    "so": -4.5,
    "to": 49.5,
    "bets": "VI: 55% of spread tickets on Arizona State, 97% of early spread money on Washington",
-   "src": "CBS Sports Dec 22 evening: Washington -9.5, 47.5 (total down 1 for storms); VegasInsider -9.5/49.5; open VegasInsider",
+   "src": "CBS Sports Dec 22 6:56 PM ET: Washington -9.5, 47.5 (ML -345/+290); VegasInsider consensus -9.5; open VegasInsider",
    "story": "No. 22 Washington (8-4) won five of its last six, including upsets of Indiana and Oregon. Arizona State (6-6, 4-5 Big 12) plays without its top two receivers, Reed Harris and Omarion Miller, and starts freshman QB Jake Fette. Kenny Dillingham faces former Arizona coach Jedd Fisch.",
    "read": "Washington went from −4.5 to −9.5, through 7, after Arizona State lost its top two receivers (Reed Harris and Omarion Miller). Tickets leaned Arizona State but 97% of early money was on Washington, a sign the bigger bets drove it.",
    "w": {
@@ -3067,13 +3088,13 @@
    },
    "rh": 25,
    "ra": 25,
-   "mg": 12.1,
-   "tt": 42.8,
-   "mu": 10.1,
-   "tmu": 46.3,
-   "pcov": 52.3,
-   "pover": 46.9,
-   "gap": 2.6
+   "mg": 11.3,
+   "tt": 43.3,
+   "mu": 9.9,
+   "tmu": 46.5,
+   "pcov": 51.8,
+   "pover": 47.2,
+   "gap": 1.8
   },
   {
    "id": "neworleans",
@@ -3207,13 +3228,13 @@
    },
    "rh": 20,
    "ra": 20,
-   "mg": -5.1,
-   "tt": 43.1,
-   "mu": -3.9,
-   "tmu": 43.4,
-   "pcov": 47.7,
-   "pover": 49.7,
-   "gap": 1.6
+   "mg": -5.3,
+   "tt": 43.3,
+   "mu": -4.0,
+   "tmu": 43.5,
+   "pcov": 47.6,
+   "pover": 49.9,
+   "gap": 1.8
   },
   {
    "id": "newmexico",
