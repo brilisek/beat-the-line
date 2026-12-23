@@ -1,6 +1,6 @@
 {
  "kind": "bowls",
- "made": "Tue Dec 22, 2026, 2:43 PM ET",
+ "made": "Tue Dec 22, 2026, 7:35 PM ET",
  "P": {
   "W": 0.25,
   "SDM": 15.5,
@@ -9,7 +9,7 @@
   "TB": -5.1,
   "MIN": 55
  },
- "source": "Lines: CBS Sports consensus (Dec 22, 10:08 AM ET), checked against ESPN/DraftKings, VegasInsider and Circa; openers from VegasInsider or SportsBettingDime (Dec 6–9); betting splits from VegasInsider. Final scores: CBS Sports and ESPN. Ratings: ESPN SP+ (Dec 6). Absences: Covers bowl opt-out tracker (Dec 21) plus team and local news through Dec 22. Weather: AccuWeather and weather.com forecasts (Dec 22); games from Dec 30 on use extended forecasts.",
+ "source": "Lines: CBS Sports consensus (Dec 22, 10:08 AM ET), checked against ESPN/DraftKings, VegasInsider and Circa; openers from VegasInsider or SportsBettingDime (Dec 6–9); betting splits from VegasInsider. Final scores: CBS Sports and ESPN. Ratings: ESPN SP+ (Dec 6). Absences: Covers bowl opt-out tracker (Dec 21) plus team and local news through Dec 22. Weather: AccuWeather and weather.com forecasts (Dec 22); games from Dec 30 on use extended forecasts. Updated 7:35 PM ET Dec 22: Puerto Rico Bowl graded (Miami (Ohio) 28, Delaware 9); Frisco and Independence lines re-checked.",
  "T": {
   "Miami (Ohio)": {
    "n": "Miami (Ohio)",
@@ -3006,41 +3006,6 @@
  },
  "games": [
   {
-   "id": "puertorico",
-   "lab": "Puerto Rico Bowl",
-   "ko": "2026-12-22T18:30:00Z",
-   "v": "Juan Ramon Loubriel Stadium, Bayamon, PR",
-   "tv": "ESPN",
-   "a": "Miami (Ohio)",
-   "h": "Delaware",
-   "hfa": 0,
-   "sp": -2.5,
-   "tot": 57.5,
-   "so": 2.5,
-   "to": 54.5,
-   "bets": null,
-   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN gamecast DK Delaware -2.5/56.5; VSiN Circa Mon night Delaware -2, 55.5; open SBD Dec 9 (Miami OH -2.5). Kickoff 6:30 PM ET, not final",
-   "story": "Miami (Ohio), 8-4 out of the MAC, faces Delaware (6-6), which is in only its second FBS season. The line has flipped toward Delaware since it opened, without injury news to explain it. Warm and humid in Bayamón, with little rain expected.",
-   "read": "Flipped from Miami (Ohio) −2.5 to Delaware −2.5, and the total is up 3. No quarterback or opt-out news found that explains it, so it is likely betting-driven.",
-   "w": {
-    "d": 0,
-    "t": 81,
-    "wd": 10,
-    "pp": 3,
-    "ty": "rain",
-    "c": "Forecast: 81°F, SE wind 10 mph, mostly clear, warm/humid"
-   },
-   "rh": 24,
-   "ra": 24,
-   "mg": -5.8,
-   "tt": 60.6,
-   "mu": 0.4,
-   "tmu": 58.3,
-   "pcov": 46.0,
-   "pover": 52.1,
-   "gap": 8.3
-  },
-  {
    "id": "cure",
    "lab": "Cure Bowl",
    "ko": "2026-12-22T22:00:00Z",
@@ -3085,11 +3050,11 @@
    "h": "Washington",
    "hfa": 0,
    "sp": -9.5,
-   "tot": 48.5,
+   "tot": 47.5,
    "so": -4.5,
    "to": 49.5,
    "bets": "VI: 55% of spread tickets on Arizona State, 97% of early spread money on Washington",
-   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VegasInsider consensus -9.5/49.5; open VegasInsider",
+   "src": "CBS Sports Dec 22 evening: Washington -9.5, 47.5 (total down 1 for storms); VegasInsider -9.5/49.5; open VegasInsider",
    "story": "No. 22 Washington (8-4) won five of its last six, including upsets of Indiana and Oregon. Arizona State (6-6, 4-5 Big 12) plays without its top two receivers, Reed Harris and Omarion Miller, and starts freshman QB Jake Fette. Kenny Dillingham faces former Arizona coach Jedd Fisch.",
    "read": "Washington went from −4.5 to −9.5, through 7, after Arizona State lost its top two receivers (Reed Harris and Omarion Miller). Tickets leaned Arizona State but 97% of early money was on Washington, a sign the bigger bets drove it.",
    "w": {
@@ -3104,10 +3069,10 @@
    "ra": 25,
    "mg": 12.1,
    "tt": 42.8,
-   "mu": 10.2,
-   "tmu": 47.1,
+   "mu": 10.1,
+   "tmu": 46.3,
    "pcov": 52.3,
-   "pover": 46.2,
+   "pover": 46.9,
    "gap": 2.6
   },
   {
@@ -3224,12 +3189,12 @@
    "a": "Liberty",
    "h": "New Mexico",
    "hfa": 0,
-   "sp": 3,
+   "sp": 3.5,
    "tot": 43.5,
    "so": 3.5,
    "to": 40.5,
    "bets": null,
-   "src": "CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "src": "ESPN/DraftKings and Covers, Dec 22 2026 evening: Liberty -3.5, 43.5 (Covers 44.5); open SBD Dec 9",
    "story": "Two 11-2 teams. No. 25 New Mexico won the Mountain West title but is led by interim Spence Nowinsky after Jason Eck left for TCU. Liberty went 8-0 in CUSA, then blew a 14-point lead in a 20-17 title-game loss to Jacksonville State.",
    "read": "Spread steady near Liberty −3; the total rose 3 in a game played indoors.",
    "w": {
@@ -3244,11 +3209,11 @@
    "ra": 20,
    "mg": -5.1,
    "tt": 43.1,
-   "mu": -3.5,
+   "mu": -3.9,
    "tmu": 43.4,
-   "pcov": 47.3,
+   "pcov": 47.7,
    "pover": 49.7,
-   "gap": 2.1
+   "gap": 1.6
   },
   {
    "id": "newmexico",
@@ -4129,6 +4094,22 @@
    "pover": 54.2,
    "sa": 17,
    "sh": 65
+  },
+  {
+   "lab": "Puerto Rico Bowl",
+   "ko": "2026-12-22T18:30:00Z",
+   "sp": -2.5,
+   "tot": 57.5,
+   "mg": -5.8,
+   "tt": 60.6,
+   "mu": 0.4,
+   "tmu": 58.3,
+   "pcov": 46.0,
+   "pover": 52.1,
+   "an": "Miami (Ohio)",
+   "hn": "Delaware",
+   "sa": 28,
+   "sh": 9
   }
  ]
 }
