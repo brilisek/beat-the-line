@@ -1,15 +1,15 @@
 {
  "kind": "bowls",
- "made": "Wed Dec 23, 2026, 6:25 PM ET",
+ "made": "Thu Dec 24, 2026, 7:35 AM ET",
  "P": {
   "W": 0.25,
   "SDM": 15.5,
   "SDT": 15.0,
   "BASE": 28.0,
-  "TB": -5.1,
+  "TB": -5.3,
   "MIN": 55
  },
- "source": "6:25 PM ET check: New Orleans Bowl final Louisiana 31, Jacksonville State 25 (ESPN, Field Level Media); Poinsettia line rechecked at Fox Sports and Express-Gazette/NY Post (Oregon State -1.5, 64.5; Atkinson still a game-time decision); Frisco and Armed Forces lines unchanged. 3:30 PM ET check: SportsBettingDime opt-out tracker (Dec 23 12:50 AM ET), VSiN, Oddspedia and Covers boards rechecked, no line or availability change confirmed by two sources. Lines: VegasInsider odds board with DraftKings and FanDuel columns (Dec 23 ~10:20 AM ET) and FanDuel Research (Dec 23), on top of TheSpread consensus (Dec 23, 7:05 AM ET), Circa via VSiN, ESPN/DraftKings and Covers; a line moves only when two sources agree. Openers from VegasInsider or SportsBettingDime (Dec 6–9). Final scores: ESPN, AP via Fox Sports/Yahoo (Cure Bowl: Georgia Southern 21, Toledo 13; Independence Bowl: Washington 41, Arizona State 23). Ratings: ESPN SP+ (Dec 6). Absences: Covers and SportsbookReview bowl opt-out trackers plus team and local news through Dec 23 (Colorado Springs Gazette: Air Force QB Evan Medders starts; Wyoming Tribune Eagle: Wyoming QB Tyler Hughes set to start; Oregon State QB Braden Atkinson still in limbo). Weather: AccuWeather and weather.com forecasts (Dec 22); games from Dec 30 on use extended forecasts. Midday check: SI/DraftKings bowl board (Dec 23 9:22 AM ET) and FanDuel odds table (Dec 23 ~11:30 AM ET); SportsbookReview opt-out tracker (Dec 22) and CBS Sports (Dec 23: Oregon State QB Braden Atkinson a game-time decision). Updated Wed Dec 23, 2026, 1:25 PM ET (scheduled 1:13 PM run).",
+ "source": "7:35 AM ET Dec 24 refresh (scheduled 7:13 AM run): finals Air Force 31, UTSA 7 (ESPN, Air Force/UTSA athletics); Stanford 50, Oregon State 35 (ESPN, CBS Sports); New Mexico 34, Liberty 20 (Albuquerque Journal, VAVEL). Lines: ESPN bowl odds list (Dec 23 12:19 PM ET) checked against CBS Sports/FanDuel list (Dec 23 9:10 PM ET); moved only where both agree (Hawai'i UNLV -3/50.5, also TheLines; Alamo Oregon -3.5). Availability: SportsBettingDime opt-out tracker (modified Dec 24 ~2 AM ET), Fox Sports portal/opt-out tracker (Dec 22), VSiN previews (Dec 22–23). Earlier: 6:25 PM ET check: New Orleans Bowl final Louisiana 31, Jacksonville State 25 (ESPN, Field Level Media); Poinsettia line rechecked at Fox Sports and Express-Gazette/NY Post (Oregon State -1.5, 64.5; Atkinson still a game-time decision); Frisco and Armed Forces lines unchanged. 3:30 PM ET check: SportsBettingDime opt-out tracker (Dec 23 12:50 AM ET), VSiN, Oddspedia and Covers boards rechecked, no line or availability change confirmed by two sources. Lines: VegasInsider odds board with DraftKings and FanDuel columns (Dec 23 ~10:20 AM ET) and FanDuel Research (Dec 23), on top of TheSpread consensus (Dec 23, 7:05 AM ET), Circa via VSiN, ESPN/DraftKings and Covers; a line moves only when two sources agree. Openers from VegasInsider or SportsBettingDime (Dec 6–9). Final scores: ESPN, AP via Fox Sports/Yahoo (Cure Bowl: Georgia Southern 21, Toledo 13; Independence Bowl: Washington 41, Arizona State 23). Ratings: ESPN SP+ (Dec 6). Absences: Covers and SportsbookReview bowl opt-out trackers plus team and local news through Dec 23 (Colorado Springs Gazette: Air Force QB Evan Medders starts; Wyoming Tribune Eagle: Wyoming QB Tyler Hughes set to start; Oregon State QB Braden Atkinson still in limbo). Weather: AccuWeather and weather.com forecasts (Dec 22); games from Dec 30 on use extended forecasts. Midday check: SI/DraftKings bowl board (Dec 23 9:22 AM ET) and FanDuel odds table (Dec 23 ~11:30 AM ET); SportsbookReview opt-out tracker (Dec 22) and CBS Sports (Dec 23: Oregon State QB Braden Atkinson a game-time decision). Updated Wed Dec 23, 2026, 1:25 PM ET (scheduled 1:13 PM run).",
  "T": {
   "Miami (Ohio)": {
    "n": "Miami (Ohio)",
@@ -628,6 +628,27 @@
      "Out",
      0.25,
      "o"
+    ],
+    [
+     "Nico Hamilton (RB)",
+     "transfer portal",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Braylon Jenkins (OT)",
+     "transfer portal",
+     "Out",
+     0.3,
+     "o"
+    ],
+    [
+     "Markell Holman (RB)",
+     "status uncertain",
+     "Questionable",
+     0.25,
+     "o"
     ]
    ]
   },
@@ -669,6 +690,20 @@
      "Out",
      0.25,
      "o"
+    ],
+    [
+     "Anthony Brown-Stephens (WR)",
+     "not with team",
+     "Out",
+     0.25,
+     "o"
+    ],
+    [
+     "Warren Roberts Jr. (EDGE)",
+     "not with team",
+     "Out",
+     0.25,
+     "d"
     ]
    ]
   },
@@ -737,6 +772,13 @@
      "injury",
      "Out",
      0.25,
+     "o"
+    ],
+    [
+     "Kalan Ellis (OL)",
+     "expected to miss",
+     "Out",
+     0.15,
      "o"
     ]
    ]
@@ -3013,111 +3055,6 @@
  },
  "games": [
   {
-   "id": "armedforces",
-   "lab": "Armed Forces Bowl",
-   "ko": "2026-12-23T22:30:00Z",
-   "v": "Amon G. Carter Stadium, Fort Worth, TX",
-   "tv": "ESPN",
-   "a": "UTSA",
-   "h": "Air Force",
-   "hfa": 0,
-   "sp": -10,
-   "tot": 54.5,
-   "so": -6.5,
-   "to": 51.5,
-   "bets": null,
-   "src": "SI/DraftKings (Dec 23 9:22 AM ET) confirms; FanDuel odds table (Dec 23 ~11:30 AM ET) -> unchanged; VegasInsider odds board (Dec 23 ~10:20 AM ET) confirms spread; TheSpread consensus board (Dec 23 7:05 AM ET): Air Force -10, 54; ESPN/DK -10/54.5, Covers -9.5/54.5 -> unchanged; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 AF -9.5/54.5; open SBD Dec 9",
-   "story": "First-ever meeting. UTSA (11-2) won its first AAC title and is coached by interim Jess Loepp after Jeff Traylor left for Baylor; Zach Kittley is the incoming coach. Air Force (9-3) has won five straight bowls and leads the nation in rushing (335.9 ypg), and this is its record eighth Armed Forces Bowl appearance.",
-   "read": "Air Force went from −6.5 to −10, through 7, and the total rose 3. UTSA plays under an interim coach; Air Force starts QB Evan Medders, and RB Rocco Conti, CB Jerome Drain and G Jon Ashford are expected back.",
-   "w": {
-    "d": 0,
-    "t": 44,
-    "wd": 15,
-    "pp": 5,
-    "ty": "rain",
-    "c": "Forecast: 44°F, NW 13-15 mph breezy, sunny, post-front chill (feels ~37)"
-   },
-   "rh": 25,
-   "ra": 18,
-   "mg": 0.2,
-   "tt": 58.3,
-   "mu": 7.5,
-   "tmu": 55.4,
-   "pcov": 44.1,
-   "pover": 52.5,
-   "gap": 9.8
-  },
-  {
-   "id": "poinsettia",
-   "lab": "Poinsettia Bowl",
-   "ko": "2026-12-24T00:30:00Z",
-   "v": "Snapdragon Stadium, San Diego, CA",
-   "tv": "The CW",
-   "a": "Stanford",
-   "h": "Oregon State",
-   "hfa": 0,
-   "sp": -1.5,
-   "tot": 64.5,
-   "so": -1.5,
-   "to": 60.5,
-   "bets": null,
-   "src": "Fox Sports odds (Dec 23 ~3:30 PM ET) and Express-Gazette/NY Post (Dec 23): Oregon State -1.5, 64.5 -> unchanged; SI/DraftKings (Dec 23 9:22 AM ET) confirms; FanDuel odds table (Dec 23 ~11:30 AM ET) -> unchanged; VegasInsider odds board (Dec 23 ~10:20 AM ET): consensus, DraftKings and FanDuel Oregon State -1.5; total 64.5 (VegasInsider consensus, TheSpread Dec 23 7:05 AM ET; Circa 64) -> -1.5, 64.5; open SBD Dec 9",
-   "story": "Former Pac-12 rivals meet for the 91st time and the first time on a true neutral field. Stanford leads the series 59-28-3, but Oregon State has won the last three. Both teams are 7-5. Stanford is in its first bowl since 2018 and has won five of its last six; Oregon State is in its first bowl since 2023.",
-   "read": "The spread hasn't moved, but the total jumped 4 to 64.5 even with Oregon State QB Braden Atkinson likely out.",
-   "w": {
-    "d": 0,
-    "t": 60,
-    "wd": 8,
-    "pp": 0,
-    "ty": "rain",
-    "c": "Forecast: ~60°F at 4:30 PM PT falling into 50s, N 8 mph, sunny"
-   },
-   "rh": 26,
-   "ra": 26,
-   "mg": 13.0,
-   "tt": 67.9,
-   "mu": 4.4,
-   "tmu": 65.3,
-   "pcov": 57.7,
-   "pover": 52.2,
-   "gap": 11.5
-  },
-  {
-   "id": "frisco",
-   "lab": "Frisco Bowl",
-   "ko": "2026-12-24T02:00:00Z",
-   "v": "Ford Center at The Star, Frisco, TX",
-   "tv": "ESPN",
-   "a": "Liberty",
-   "h": "New Mexico",
-   "hfa": 0,
-   "sp": 3.5,
-   "tot": 45.5,
-   "so": 3.5,
-   "to": 40.5,
-   "bets": null,
-   "src": "6:13 PM ET check: SI/DraftKings and FanDuel Liberty -3.5/45.5 stand (Oddspedia/FanDuel Research boards older, 44.5) -> unchanged; SI/DraftKings (Dec 23 9:22 AM ET) and FanDuel odds table (Dec 23 ~11:30 AM ET): Liberty -3.5, 45.5 -> total up to 45.5; prior: VegasInsider/TheSpread Dec 23 7:05-10:20 AM ET Liberty -3.5, 44 (Covers 44.5, ESPN/DK 43.5); open SBD Dec 9",
-   "story": "Two 11-2 teams. No. 25 New Mexico won the Mountain West title but is led by interim Spence Nowinsky after Jason Eck left for TCU. Liberty went 8-0 in CUSA, then blew a 14-point lead in a 20-17 title-game loss to Jacksonville State.",
-   "read": "Spread steady at Liberty −3.5; the total climbed 5 from the 40.5 opener in a game played indoors.",
-   "w": {
-    "d": 1,
-    "t": 72,
-    "wd": 0,
-    "pp": 0,
-    "ty": "rain",
-    "c": "Indoors (Ford Center at The Star, enclosed)"
-   },
-   "rh": 20,
-   "ra": 20,
-   "mg": -5.3,
-   "tt": 43.3,
-   "mu": -4.0,
-   "tmu": 45.0,
-   "pcov": 47.7,
-   "pover": 48.5,
-   "gap": 1.8
-  },
-  {
    "id": "newmexico",
    "lab": "New Mexico Bowl",
    "ko": "2026-12-24T19:30:00Z",
@@ -3131,7 +3068,7 @@
    "so": 3.5,
    "to": 44.5,
    "bets": null,
-   "src": "VegasInsider odds board (Dec 23 ~10:20 AM ET) confirms spread; TheSpread consensus board (Dec 23 7:05 AM ET): Wyoming -1.5, 46.5; ESPN/DK Wyoming -1.5/46.5; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (1.5, 46.5); prior: VegasInsider odds board (Dec 23 ~10:20 AM ET) confirms spread; TheSpread consensus board (Dec 23 7:05 AM ET): Wyoming -1.5, 46.5; ESPN/DK Wyoming -1.5/46.5; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
    "story": "Wyoming (7-5) is in its first bowl since 2023 and will be without 15 portal-bound players. Tulane (6-6) is in its fifth straight bowl after losing 28 players from its 2025 CFP team. QB Tyler Hughes is expected back for Wyoming.",
    "read": "Wyoming slipped from −3.5 to −2, off 3; the total rose 2. Wyoming says none of its 15 portal entrants will play. QB Tyler Hughes is now set to start.",
    "w": {
@@ -3144,13 +3081,13 @@
    },
    "rh": 26,
    "ra": 26,
-   "mg": -2.7,
-   "tt": 41.2,
+   "mg": -2.6,
+   "tt": 40.8,
    "mu": -1.8,
-   "tmu": 45.2,
-   "pcov": 47.9,
-   "pover": 46.5,
-   "gap": 1.2
+   "tmu": 45.1,
+   "pcov": 48.0,
+   "pover": 46.2,
+   "gap": 1.1
   },
   {
    "id": "hawaii",
@@ -3161,12 +3098,12 @@
    "a": "San Diego State",
    "h": "UNLV",
    "hfa": 0,
-   "sp": -2.5,
-   "tot": 51,
+   "sp": -3,
+   "tot": 50.5,
    "so": -1.5,
    "to": 52.5,
    "bets": null,
-   "src": "VegasInsider odds board (Dec 23 ~10:20 AM ET) confirms spread; TheSpread consensus board (Dec 23 7:05 AM ET): UNLV -2.5, 51; ESPN/DK -2.5/51.5 -> 51; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) UNLV -3/50.5, CBS Sports/FanDuel (Dec 23 9:10 PM ET) 3/50.5, TheLines (Dec 23) UNLV -3, DK under 50.5 -> UNLV -3, 50.5 (VSiN Dec 23 7:50 PM ET still -2.5/51.5); prior: VegasInsider odds board (Dec 23 ~10:20 AM ET) confirms spread; TheSpread consensus board (Dec 23 7:05 AM ET): UNLV -2.5, 51; ESPN/DK -2.5/51.5 -> 51; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
    "story": "Former Mountain West rivals meet. UNLV (8-4) is in a school-record fourth straight bowl and on a three-game win streak. San Diego State (6-7) reached the Pac-12 title game and leads the all-time series 22-11.",
    "read": "UNLV edged from −1.5 to −2.5 and the total fell 2.",
    "w": {
@@ -3179,13 +3116,13 @@
    },
    "rh": 27,
    "ra": 21,
-   "mg": 6.5,
-   "tt": 49.3,
-   "mu": 3.5,
-   "tmu": 50.6,
-   "pcov": 53.8,
-   "pover": 48.9,
-   "gap": 4.0
+   "mg": 6.6,
+   "tt": 49.4,
+   "mu": 3.9,
+   "tmu": 50.2,
+   "pcov": 53.6,
+   "pover": 49.2,
+   "gap": 3.6
   },
   {
    "id": "pinstripe",
@@ -3201,7 +3138,7 @@
    "so": -1.5,
    "to": 42.5,
    "bets": "VI: spread tickets roughly even; 70% of early spread money on Virginia",
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-2.5, 42.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VegasInsider consensus same; open VegasInsider",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-2.5, 42.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-2.5, 42.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VegasInsider consensus same; open VegasInsider",
    "story": "First-ever meeting, at Yankee Stadium. Both teams are 7-5. Virginia won its last three, including 37-13 over Virginia Tech. Northwestern ended a four-game losing streak to Illinois and likely starts backup QB Nicco Marchiol with Aidan Chiles injured.",
    "read": "Northwestern moved from −1.5 to −2.5 with Aidan Chiles still out; about 70% of early money is on Virginia, so the move went against the bigger bets.",
    "w": {
@@ -3215,11 +3152,11 @@
    "rh": 28,
    "ra": 28,
    "mg": 1.8,
-   "tt": 47.0,
+   "tt": 47.2,
    "mu": 2.3,
-   "tmu": 43.6,
+   "tmu": 43.7,
    "pcov": 50.8,
-   "pover": 53.0,
+   "pover": 53.1,
    "gap": 0.7
   },
   {
@@ -3236,7 +3173,7 @@
    "so": -1.5,
    "to": 53.5,
    "bets": null,
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (4.5, 51.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 JMU -5.5/51.5; open SBD Dec 9 Pitt -1.5 (FanDuel list had JMU -3.5 — open",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (4.5, 51.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (4.5, 51.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 JMU -5.5/51.5; open SBD Dec 9 Pitt -1.5 (FanDuel list had JMU -3.5 — open",
    "story": "James Madison (9-3, 6-2 Sun Belt) averages 41.2 ppg, fifth in FBS. Pitt (6-6) started 5-0 before losing QB Mason Heintschel to a torn ACL, but has the nation's No. 1 run defense (67.8 ypg).",
    "read": "Flipped from Pittsburgh −1.5 to James Madison −4.5, through 3. Pitt is without QB Mason Heintschel and hasn't named a starter.",
    "w": {
@@ -3250,11 +3187,11 @@
    "rh": 28,
    "ra": 28,
    "mg": -12.0,
-   "tt": 45.4,
+   "tt": 45.6,
    "mu": -6.4,
    "tmu": 50.0,
    "pcov": 44.1,
-   "pover": 45.9,
+   "pover": 46.1,
    "gap": 7.5
   },
   {
@@ -3271,7 +3208,7 @@
    "so": -4,
    "to": 48.5,
    "bets": "VI: ~60% of tickets on UNC, ~76% of cash on Illinois",
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-6.5, 47.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VegasInsider consensus same; open VegasInsider",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-6.5, 47.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-6.5, 47.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VegasInsider consensus same; open VegasInsider",
    "story": "Both teams are 6-6. Illinois is without QB Katin Houser (fractured hand) and several defensive and offensive starters, and has only two healthy QBs. UNC is in its first bowl since 2024 and starts backup QB Travis Burgess.",
    "read": "North Carolina went from −4 to −6.5 as Illinois fell to its third-string quarterback, even though about 76% of the cash is on Illinois. North Carolina is also on a backup QB.",
    "w": {
@@ -3285,11 +3222,11 @@
    "rh": 28,
    "ra": 28,
    "mg": 2.9,
-   "tt": 46.7,
+   "tt": 46.9,
    "mu": 5.6,
    "tmu": 47.3,
    "pcov": 48.4,
-   "pover": 49.5,
+   "pover": 49.6,
    "gap": 3.6
   },
   {
@@ -3306,7 +3243,7 @@
    "so": -1.5,
    "to": 50.5,
    "bets": null,
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (3.5, 46.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 Marshall -3.5/47.5; open SBD Dec 9 CMU -1.5 (FanDuel list had Marshall -2",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (3.5, 46.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (3.5, 46.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 Marshall -3.5/47.5; open SBD Dec 9 CMU -1.5 (FanDuel list had Marshall -2",
    "story": "Marshall (7-5) is in its first bowl since 2023, and all five of its losses came to bowl teams. Central Michigan (6-6) is in its second straight bowl and will start third-string QB Marcus Beamon, without its top receiver Langston Lewis (suspended).",
    "read": "Flipped from Central Michigan −1.5 to Marshall −3.5, through 3, and the total fell 4. Central Michigan is down to its third-string QB and its top receiver is suspended.",
    "w": {
@@ -3320,11 +3257,11 @@
    "rh": 28,
    "ra": 28,
    "mg": -6.0,
-   "tt": 44.8,
+   "tt": 45.0,
    "mu": -4.1,
    "tmu": 46.1,
    "pcov": 47.2,
-   "pover": 48.9,
+   "pover": 49.0,
    "gap": 2.5
   },
   {
@@ -3341,7 +3278,7 @@
    "so": 1.5,
    "to": 42.5,
    "bets": null,
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-3, 41.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 UCF -3/41.5; open SBD Dec 9 Minnesota -1.5 (FanDuel list had UCF -1.5 — o",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-3, 41.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-3, 41.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 UCF -3/41.5; open SBD Dec 9 Minnesota -1.5 (FanDuel list had UCF -1.5 — o",
    "story": "First-ever meeting. Minnesota (6-6) has won nine straight bowls, and P.J. Fleck is 7-0 in bowls, but it has lost its top three QBs to the portal. UCF (6-6) is in its first bowl since 2023 and seeking its first bowl win since 2021 under Scott Frost.",
    "read": "Flipped from Minnesota −1.5 to UCF −3, onto 3, after Minnesota lost all three of its quarterbacks to the portal.",
    "w": {
@@ -3355,11 +3292,11 @@
    "rh": 29,
    "ra": 29,
    "mg": 7.3,
-   "tt": 41.9,
+   "tt": 42.0,
    "mu": 4.1,
    "tmu": 41.6,
    "pcov": 54.4,
-   "pover": 50.2,
+   "pover": 50.4,
    "gap": 4.3
   },
   {
@@ -3376,7 +3313,7 @@
    "so": -2.5,
    "to": 50.5,
    "bets": null,
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-2.5, 49.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-2.5, 49.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-2.5, 49.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
    "story": "Army (7-5) is in its third straight bowl and ranks second nationally in rushing (309.2 ypg). Virginia Tech (6-6), under James Franklin, is in its first bowl since 2024 and beat Clemson this season.",
    "read": "Spread unchanged at Virginia Tech −2.5; total down a point.",
    "w": {
@@ -3390,11 +3327,11 @@
    "rh": 30,
    "ra": 30,
    "mg": 0.9,
-   "tt": 59.1,
+   "tt": 59.3,
    "mu": 2.1,
-   "tmu": 51.9,
+   "tmu": 52.0,
    "pcov": 50.1,
-   "pover": 56.4,
+   "pover": 56.5,
    "gap": 1.6
   },
   {
@@ -3411,7 +3348,7 @@
    "so": -5.5,
    "to": 51.5,
    "bets": "VI: 71% of bets on Duke, 78% of money on Arizona",
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-5.5, 51.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open VegasInsider",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-5.5, 51.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-5.5, 51.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open VegasInsider",
    "story": "Arizona (9-3) was No. 16 in the final CFP rankings, and QB Noah Fifita ranked fourth nationally in passing yards. Duke (7-5) is in its fifth straight bowl behind RB Nate Sheppard (1,508 yds, 21 TD).",
    "read": "No change at Arizona −5.5. Most bets are on Duke but most of the money is on Arizona.",
    "w": {
@@ -3425,11 +3362,11 @@
    "rh": 30,
    "ra": 30,
    "mg": 11.1,
-   "tt": 55.2,
+   "tt": 55.4,
    "mu": 6.9,
-   "tmu": 52.4,
+   "tmu": 52.5,
    "pcov": 54.5,
-   "pover": 52.5,
+   "pover": 52.6,
    "gap": 5.6
   },
   {
@@ -3446,7 +3383,7 @@
    "so": -13.5,
    "to": 46.5,
    "bets": null,
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-14.5, 46.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-14.5, 46.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-14.5, 46.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
    "story": "South Carolina (6-6) is in its first bowl since 2024 and will be without EDGE Dylan Stewart (opt-out), but LaNorris Sellers plays. East Carolina (7-5) is in its third straight bowl and lost both coordinators; it won last year's Military Bowl.",
    "read": "South Carolina edged from −13.5 to −14.5 with LaNorris Sellers confirmed to play.",
    "w": {
@@ -3460,11 +3397,11 @@
    "rh": 31,
    "ra": 31,
    "mg": 11.7,
-   "tt": 42.0,
+   "tt": 42.2,
    "mu": 13.8,
    "tmu": 45.4,
    "pcov": 48.3,
-   "pover": 47.0,
+   "pover": 47.1,
    "gap": 2.8
   },
   {
@@ -3481,7 +3418,7 @@
    "so": -2.5,
    "to": 52.5,
    "bets": "VI: 89% of spread bets and 92% of spread money on Oklahoma State (early)",
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (2.5, 51.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI article Clemson -2.5 since Dec 14; open VegasInsider (OSU -2.5)",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (2.5, 51.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (2.5, 51.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI article Clemson -2.5 since Dec 14; open VegasInsider (OSU -2.5)",
    "story": "First-ever meeting; both teams are 8-4. Oklahoma State is in its first bowl since 2023 and loses QB Drew Mestemaker (3,926 yds, 39 TD) to an opt-out, starting freshman Broderick Vehrs. Clemson is in its 22nd straight bowl and likely starts walk-on Trent Pearman.",
    "read": "Flipped from Oklahoma State −2.5 to Clemson −2.5 after Drew Mestemaker opted out, even though 89% of early bets were on Oklahoma State. Clemson is also on a walk-on QB.",
    "w": {
@@ -3495,11 +3432,11 @@
    "rh": 31,
    "ra": 31,
    "mg": 11.5,
-   "tt": 47.0,
+   "tt": 47.2,
    "mu": 1.0,
    "tmu": 50.4,
    "pcov": 57.9,
-   "pover": 47.0,
+   "pover": 47.1,
    "gap": 14.0
   },
   {
@@ -3511,12 +3448,12 @@
    "a": "Houston",
    "h": "Oregon",
    "hfa": 0,
-   "sp": -3,
+   "sp": -3.5,
    "tot": 56.5,
    "so": -4,
    "to": 55.5,
    "bets": "VI: 86% of spread bets on Oregon, 94% of spread money on Houston",
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET): Oregon -3, 57.5; VegasInsider consensus -3/56.5, ESPN/DK -3/56.5 -> -3, 56.5; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus same; open VegasInsider",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET): Oregon -3.5, 56.5 -> spread to -3.5; prior: TheSpread consensus board (Dec 23 7:05 AM ET): Oregon -3, 57.5; VegasInsider consensus -3/56.5, ESPN/DK -3/56.5 -> -3, 56.5; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus same; open VegasInsider",
    "story": "Oregon (8-4) is in its 10th straight bowl with Dylan Raiola at QB; Dante Moore has been out since Week 4. Houston (9-3) beat six bowl teams but has been without QB Conner Weigman since Week 11 and likely starts five-star freshman Keisean Henderson.",
    "read": "Oregon slipped from −4 to −3.5, onto the hook. About 86% of bets are on Oregon but 94% of the money is on Houston, which usually points to sharper bettors on Houston.",
    "w": {
@@ -3530,12 +3467,12 @@
    "rh": 32,
    "ra": 32,
    "mg": 6.3,
-   "tt": 62.6,
-   "mu": 3.8,
-   "tmu": 58.0,
-   "pcov": 53.2,
-   "pover": 54.1,
-   "gap": 3.3
+   "tt": 62.8,
+   "mu": 4.2,
+   "tmu": 58.1,
+   "pcov": 52.8,
+   "pover": 54.2,
+   "gap": 2.8
   },
   {
    "id": "gator",
@@ -3551,7 +3488,7 @@
    "so": -7,
    "to": 49.5,
    "bets": "VI (Dec 14): 72% of early spread bets and 97% of money on Louisville",
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-7.5, 50.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus -7.5/50.5; open VegasInsider (SBD listed Auburn -1.5/51.5)",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-7.5, 50.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-7.5, 50.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus -7.5/50.5; open VegasInsider (SBD listed Auburn -1.5/51.5)",
    "story": "Auburn (8-4) is in its first Gator Bowl in 52 years and its first bowl since 2023. Louisville (8-4) is in its sixth straight bowl but is without QB Lincoln Kienholz, its leading WR, its top pass rusher and many others.",
    "read": "Auburn moved from −7 to −7.5, off 7, as Louisville lost QB Lincoln Kienholz and several starters, even though early money was heavily on Louisville.",
    "w": {
@@ -3565,11 +3502,11 @@
    "rh": 32,
    "ra": 32,
    "mg": -1.1,
-   "tt": 54.3,
+   "tt": 54.5,
    "mu": 5.4,
-   "tmu": 51.4,
+   "tmu": 51.5,
    "pcov": 45.2,
-   "pover": 52.5,
+   "pover": 52.6,
    "gap": 8.6
   },
   {
@@ -3586,7 +3523,7 @@
    "so": -3,
    "to": 46.5,
    "bets": "VI: practically all early spread tickets and money on Kentucky",
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-3, 45.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus same; open VegasInsider",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-3, 45.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-3, 45.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus same; open VegasInsider",
    "story": "Kentucky (8-4) is in its first bowl since 2023 and beat LSU, Oklahoma and Louisville. Penn State (7-5), in Matt Campbell's first season, is in its sixth straight bowl with three draft opt-outs and a banged-up RB room.",
    "read": "Kentucky steady at −3, the key number; early tickets and money are on Kentucky.",
    "w": {
@@ -3600,11 +3537,11 @@
    "rh": 32,
    "ra": 32,
    "mg": -2.8,
-   "tt": 49.0,
+   "tt": 49.2,
    "mu": 1.6,
    "tmu": 46.4,
    "pcov": 47.1,
-   "pover": 52.3,
+   "pover": 52.4,
    "gap": 5.8
   },
   {
@@ -3621,7 +3558,7 @@
    "so": 2.5,
    "to": 47.5,
    "bets": "VI: early DK spread tickets dead even, nearly all early money on Florida",
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET): Florida -3, 47; VegasInsider consensus Florida -3/47.5 -> Florida -3, 47.5; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus Florida -3/46.5; open VegasInsider",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (3, 47.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET): Florida -3, 47; VegasInsider consensus Florida -3/47.5 -> Florida -3, 47.5; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus Florida -3/46.5; open VegasInsider",
    "story": "Florida (8-4) beat five bowl teams, and all four of its losses came to bowl teams. Nebraska (7-5) has the No. 14 scoring defense (17.3 ppg) and an interim OC after Dana Holgorsen was fired.",
    "read": "Florida steady at −2.5; early money is mostly on Florida.",
    "w": {
@@ -3635,11 +3572,11 @@
    "rh": 33,
    "ra": 33,
    "mg": 3.7,
-   "tt": 45.9,
+   "tt": 46.1,
    "mu": -1.3,
    "tmu": 47.1,
    "pcov": 53.5,
-   "pover": 48.9,
+   "pover": 49.1,
    "gap": 6.7
   },
   {
@@ -3656,7 +3593,7 @@
    "so": -4.5,
    "to": 50.5,
    "bets": null,
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-4.5, 49.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-4.5, 49.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-4.5, 49.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
    "story": "UCLA (10-3) is in its first bowl since 2023 with backup Ty Dieffenbach at QB in place of Nico Iamaleava. SMU (7-5) is in its fifth straight bowl, but QB Kevin Jennings (3,514 yds, 28 TD) is questionable with an ankle injury.",
    "read": "UCLA steady at −4.5; total down a point. SMU QB Kevin Jennings (ankle) is still questionable.",
    "w": {
@@ -3670,11 +3607,11 @@
    "rh": 26,
    "ra": 33,
    "mg": 9.5,
-   "tt": 47.1,
+   "tt": 47.3,
    "mu": 5.7,
    "tmu": 48.9,
    "pcov": 54.3,
-   "pover": 48.4,
+   "pover": 48.5,
    "gap": 5.0
   },
   {
@@ -3691,7 +3628,7 @@
    "so": 1.5,
    "to": 58.5,
    "bets": "VI: 67% of early spread bets and 90% of money on USC",
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (1.5, 61.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus same; open VegasInsider",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (1.5, 61.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (1.5, 61.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus same; open VegasInsider",
    "story": "USC (9-3) is in its fifth straight bowl and Ole Miss (8-4) its seventh straight. USC has lost multiple defensive linemen to opt-outs and the portal; Ole Miss is without RB Kewan Lacy.",
    "read": "USC steady at −1.5, but the total climbed 3 to 61.5. Most early bets and money are on USC.",
    "w": {
@@ -3705,11 +3642,11 @@
    "rh": 33,
    "ra": 33,
    "mg": 0.3,
-   "tt": 63.7,
+   "tt": 63.9,
    "mu": -1.0,
    "tmu": 62.1,
    "pcov": 49.9,
-   "pover": 51.5,
+   "pover": 51.6,
    "gap": 1.8
   },
   {
@@ -3726,7 +3663,7 @@
    "so": -7.5,
    "to": 45.5,
    "bets": null,
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET): Missouri -3, 43.5; ESPN/DK -3/42.5 -> 42.5; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 Mizzou -3/41.5; open SBD Dec 9",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-3, 42.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET): Missouri -3, 43.5; ESPN/DK -3/42.5 -> 42.5; prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; ESPN/DK Dec 19 Mizzou -3/41.5; open SBD Dec 9",
    "story": "Both teams start backup QBs: Baylor (6-6) starts Nate Bennett after DJ Lagway's transfer, and Missouri (7-5) starts Matt Zollers after Austin Simmons' opt-out. Baylor is led by interim Joe Klanderman after Dave Aranda was fired; Missouri is in its sixth straight bowl.",
    "read": "Missouri fell from −7.5 to −3, through 7 and onto 3, after Austin Simmons opted out; the total dropped 4.",
    "w": {
@@ -3740,11 +3677,11 @@
    "rh": 34,
    "ra": 34,
    "mg": 2.2,
-   "tt": 39.9,
+   "tt": 40.1,
    "mu": 2.8,
    "tmu": 41.9,
    "pcov": 50.6,
-   "pover": 48.3,
+   "pover": 48.4,
    "gap": 0.8
   },
   {
@@ -3761,7 +3698,7 @@
    "so": 5.5,
    "to": 37.5,
    "bets": "VI: 55% of early spread bets on Wisconsin, 89% of money on Oklahoma",
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (3, 37.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus OU -3/37.5; open VegasInsider",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (3, 37.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (3, 37.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus OU -3/37.5; open VegasInsider",
    "story": "Oklahoma (8-4) is making its 28th straight bowl appearance. Wisconsin (8-4) is in its first bowl since 2023 with the No. 7 scoring defense (15.5 ppg). Both teams lose a top pass rusher to an opt-out (David Stone, Sebastian Cheecks).",
    "read": "Wisconsin moved from +5.5 to +3, onto 3, even though 89% of the money is on Oklahoma, a move against the bigger bets.",
    "w": {
@@ -3775,11 +3712,11 @@
    "rh": 35,
    "ra": 35,
    "mg": 4.8,
-   "tt": 28.8,
+   "tt": 29.0,
    "mu": -1.0,
-   "tmu": 35.3,
+   "tmu": 35.4,
    "pcov": 54.8,
-   "pover": 44.3,
+   "pover": 44.4,
    "gap": 7.8
   },
   {
@@ -3796,7 +3733,7 @@
    "so": -2.5,
    "to": 58.5,
    "bets": null,
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (7.5, 55.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET (Memphis -7.5 per CBS sign convention; ESPN Dec 19 article labels Louisiana Tech -7.5 — F",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (7.5, 55.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (7.5, 55.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET (Memphis -7.5 per CBS sign convention; ESPN Dec 19 article labels Louisiana Tech -7.5 — F",
    "story": "Both teams lose their starting QB to the portal: Memphis (8-4) starts Air Noland and Louisiana Tech (9-4) starts third-stringer Jackson Bradley. Louisiana Tech lost head coach Sonny Cumbie to New Mexico plus around 10 players to the portal.",
    "read": "Swung about 10 points to Memphis −7.5 after Louisiana Tech lost both quarterbacks and its coach. Books disagree on who is favored, so treat this line with care.",
    "w": {
@@ -3810,11 +3747,11 @@
    "rh": 29,
    "ra": 35,
    "mg": -9.3,
-   "tt": 58.9,
+   "tt": 59.1,
    "mu": -7.9,
-   "tmu": 56.3,
+   "tmu": 56.4,
    "pcov": 48.2,
-   "pover": 52.2,
+   "pover": 52.4,
    "gap": 1.8
   },
   {
@@ -3831,7 +3768,7 @@
    "so": -9.5,
    "to": 43.5,
    "bets": null,
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-10.5, 44.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-10.5, 44.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-10.5, 44.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; open SBD Dec 9",
    "story": "North Dakota State (10-3) makes a bowl in its first FBS season and has the No. 8 scoring defense. Ohio (8-4) is in its fifth straight bowl but may be without QB Nick Poulos, who was hurt in the finale.",
    "read": "North Dakota State edged from −9.5 to −10.5. Ohio QB Nick Poulos is doubtful.",
    "w": {
@@ -3845,11 +3782,11 @@
    "rh": 29,
    "ra": 35,
    "mg": 12.9,
-   "tt": 44.2,
+   "tt": 44.4,
    "mu": 11.1,
-   "tmu": 44.4,
+   "tmu": 44.5,
    "pcov": 52.1,
-   "pover": 49.8,
+   "pover": 50.0,
    "gap": 2.4
   },
   {
@@ -3866,7 +3803,7 @@
    "so": -6.5,
    "to": 52.5,
    "bets": "VI: 60% of early spread bets on Iowa State, nearly all money on LSU",
-   "src": "TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-7, 52.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus -7/52.5; open VegasInsider",
+   "src": "Dec 24 7:13 AM ET check: ESPN odds list (Dec 23 12:19 PM ET) and CBS Sports/FanDuel (Dec 23 9:10 PM ET) checked: within a half point, unchanged (-7, 52.5); prior: TheSpread consensus board (Dec 23 7:05 AM ET) checked vs VegasInsider/ESPN-DK: within a half point, unchanged (-7, 52.5); prior: CBS Sports consensus list, Dec 22 2026 10:08 AM ET; VI consensus -7/52.5; open VegasInsider",
    "story": "LSU (7-5) is in its sixth straight bowl, lost both coordinators, and loses three draft opt-outs, but has the No. 7 passing offense with Sam Leavitt. Iowa State (6-6) is in its first bowl since 2024 behind RB Aiden Flora (1,714 yds, 17 TD).",
    "read": "LSU moved from −6.5 to −7, onto 7, with nearly all the money on LSU and 60% of tickets on Iowa State.",
    "w": {
@@ -3880,11 +3817,11 @@
    "rh": 36,
    "ra": 36,
    "mg": 19.2,
-   "tt": 51.2,
+   "tt": 51.4,
    "mu": 10.0,
    "tmu": 52.2,
    "pcov": 58.9,
-   "pover": 49.1,
+   "pover": 49.2,
    "gap": 12.2
   }
  ],
@@ -4060,6 +3997,54 @@
    "hn": "Louisiana",
    "sa": 25,
    "sh": 31
+  },
+  {
+   "lab": "Armed Forces Bowl",
+   "ko": "2026-12-23T22:30:00Z",
+   "sp": -10,
+   "tot": 54.5,
+   "mg": 0.2,
+   "tt": 58.3,
+   "mu": 7.5,
+   "tmu": 55.4,
+   "pcov": 44.1,
+   "pover": 52.5,
+   "an": "UTSA",
+   "hn": "Air Force",
+   "sa": 7,
+   "sh": 31
+  },
+  {
+   "lab": "Poinsettia Bowl",
+   "ko": "2026-12-24T00:30:00Z",
+   "sp": -1.5,
+   "tot": 64.5,
+   "mg": 13.0,
+   "tt": 67.9,
+   "mu": 4.4,
+   "tmu": 65.3,
+   "pcov": 57.7,
+   "pover": 52.2,
+   "an": "Stanford",
+   "hn": "Oregon State",
+   "sa": 50,
+   "sh": 35
+  },
+  {
+   "lab": "Frisco Bowl",
+   "ko": "2026-12-24T02:00:00Z",
+   "sp": 3.5,
+   "tot": 45.5,
+   "mg": -5.3,
+   "tt": 43.3,
+   "mu": -4.0,
+   "tmu": 45.0,
+   "pcov": 47.7,
+   "pover": 48.5,
+   "an": "Liberty",
+   "hn": "New Mexico",
+   "sa": 20,
+   "sh": 34
   }
  ]
 }
