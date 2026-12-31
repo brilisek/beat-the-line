@@ -1,32 +1,134 @@
 {
 "season": 2026,
 "week": 17,
-"source": "DraftKings openers via SportsBettingDime (as of Sun Dec 27, article 5:56 PM ET), cross-checked with nflverse games.csv consensus (Sun night). Lookahead lines: BetOnline via VegasOdds (Wed Dec 23). NYG-DAL and NYG's line posted before Sunday night's JAX-DAL and Monday's NYG-DET games. Player props not posted yet. QB assumptions: PHI Tanner McKee (Milton out for season), PIT Drew Allar (named starter over Will Howard), NYJ Cade Klubnik (Geno Smith knee injury Sunday), NE Tommy DeVito (benched Sunday; Drake Maye fibula, starter unannounced), ARI Carson Beck, MIA Malik Willis, BAL Jacoby Brissett.",
-"made": "Sun Dec 27, 9:16 PM ET",
+"source": "Spreads/totals: current consensus Wed Dec 30 evening \u2014 nflverse games.csv (DraftKings-based) cross-checked with VegasInsider (updated 12/30), RotoWire/BetMGM line-move report (Dec 30) and the Albuquerque Journal's Wed-afternoon numbers; where books split, the midpoint/majority was used (CIN -10.5, BUF -16.5, CLE -4.5, SF -16.5). Openers carried from Sunday's archive (DraftKings via SportsBettingDime, Sun Dec 27). Props: EndZoneAPI median lines across books (stored snapshot Wed Dec 30, ~9:30 AM ET) for BAL-CIN, WAS-JAX, KC-LAC; Covers player-props page (Wed Dec 30) for Sunday/Monday games plus Novig via SportsBettingDime (Dec 28) for McMillan. Sunday/Monday props are thin (main QB/RB lines only for most games; none found for SEA-CAR QBs, BUF-MIA receivers, HOU-GB passing). QB assumptions: NYG Jameis Winston (McCarthy thumb fracture), PIT Drew Allar, NYJ Cade Klubnik (Geno Smith knee), PHI Tanner McKee, NE Tommy DeVito (Maye out), MIA Kyle McCord (Willis on IR), ARI Carson Beck, JAX Trevor Lawrence, NO Spencer Rattler, ATL Daniel Jones, BAL Jacoby Brissett. Weather: DEN-NE ~27F and DET-CHI ~40F forecasts (Albuquerque Journal); heavy rain forecast for PHI-SF (rain is not modelled); KC-LAC indoors.",
+"wx_model": {
+"passing_yards": {
+"base": 1.01,
+"effects_pct": {
+"dome": 0.4,
+"wind15_20": -8.1,
+"wind20plus": -9.5,
+"temp_below32": -1.6,
+"temp32_45": -5.0
+}
+},
+"rushing_yards": {
+"base": 0.981,
+"effects_pct": {
+"dome": 1.9,
+"wind15_20": -2.3,
+"wind20plus": 4.5,
+"temp_below32": 6.8,
+"temp32_45": 6.7
+}
+},
+"receiving_yards": {
+"base": 1.003,
+"effects_pct": {
+"dome": 1.4,
+"wind15_20": -10.4,
+"wind20plus": -13.0,
+"temp_below32": -1.9,
+"temp32_45": -4.9
+}
+},
+"receptions": {
+"base": 1.004,
+"effects_pct": {
+"dome": 0.4,
+"wind15_20": -6.2,
+"wind20plus": -9.1,
+"temp_below32": -1.3,
+"temp32_45": -2.2
+}
+}
+},
+"made": "Wed Dec 30, 9:18 PM ET",
 "rows": [
 {
-"market": "Spread",
-"game": "BUF @ MIA",
-"qbs": "Josh Allen vs Malik Willis",
-"qb_adj": 0.2,
-"pick": "MIA +15.5",
-"line": 15.5,
-"proj": "BUF by 9.6",
-"gap": 5.9,
-"z": 0.45,
-"prob": 67.6,
-"note": "Buffalo (13-2) clinches the AFC's No. 1 seed with a win or a Jacksonville loss, and JAX plays at DAL tonight; if the seed is locked before kickoff, Bills starters could rest, which the engine can't see. Malik Willis started Week 16 for Miami (1-14)."
+"market": "Passing yards",
+"game": "Jameis Winston (NYG)",
+"pick": "Under 226.5",
+"line": 226.5,
+"proj": "45.1",
+"gap": 181.4,
+"z": 3.86,
+"prob": 100.0,
+"games": 14,
+"note": "Data artifact, ignore the size: Winston has mostly been the backup since Week 7, so zero-yard games drag his average to 45. He starts Sunday for J.J. McCarthy (fractured right thumb). In his Week 2-6 starts he threw 111, 118, 250, 326 and 152."
 },
 {
-"market": "Total",
-"game": "KC @ LAC",
-"pick": "Under 45.5",
-"line": 45.5,
-"proj": "39.7 points",
-"gap": 5.8,
-"z": 0.43,
+"market": "Passing yards",
+"game": "Shedeur Sanders (CLE)",
+"pick": "Under 218.5",
+"line": 218.5,
+"proj": "164.1",
+"gap": 54.4,
+"z": 0.77,
+"prob": 77.9,
+"games": 8,
+"note": "Mostly a data artifact: three cameos (0, 2, 0 yards) pull the average down. His last five starts: 297, 209, 235, 208, 232. No QB injury news found."
+},
+{
+"market": "Passing yards",
+"game": "Anthony Richardson (IND)",
+"pick": "Under 178.5",
+"line": 178.5,
+"proj": "132.1",
+"gap": 46.4,
+"z": 0.72,
+"prob": 76.5,
+"games": 6,
+"note": "Partly an artifact: two early cameos (8 and 0 yards). His last four starts were 198, 210, 145 and 203. He threw four interceptions last week; no change of starter announced."
+},
+{
+"market": "Receptions",
+"game": "Jakobi Meyers (JAX)",
+"pick": "Over 3.5",
+"line": 3.5,
+"proj": "5.0",
+"gap": 1.5,
+"z": 0.54,
+"prob": 70.6,
+"games": 15,
+"note": "Four or more catches in 6 of his last 8 games (Week 15 was a zero). No injury news found. Washington is a 6.5-point underdog."
+},
+{
+"market": "Passing yards",
+"game": "Tanner McKee (PHI)",
+"pick": "Under 154.5",
+"line": 154.5,
+"proj": "122.7",
+"gap": 31.8,
+"z": 0.51,
+"prob": 69.5,
+"games": 6,
+"note": "Partly an artifact: Weeks 14-15 were short relief stints (47 and 19 yards). As a starter he threw 215, 211, 212 and 119. Heavy rain is forecast in Santa Clara (rain isn't modelled) and SF is a 16.5-point favorite."
+},
+{
+"market": "Receiving yards",
+"game": "DeVonta Smith (PHI)",
+"pick": "Over 50.5",
+"line": 50.5,
+"proj": "71.1",
+"gap": 20.6,
+"z": 0.42,
 "prob": 66.5,
-"note": "No injury news found. Indoors at SoFi; the Chargers (3-12) are eliminated, Kansas City (10-5) is chasing the AFC West."
+"games": 10,
+"note": "The engine doesn't know Tanner McKee starts (Smith had 44 yards with him last week) or that heavy rain is forecast. Saquon Barkley is on IR."
+},
+{
+"market": "Receiving yards",
+"game": "Dallas Goedert (PHI)",
+"pick": "Over 25.5",
+"line": 25.5,
+"proj": "37.9",
+"gap": 12.4,
+"z": 0.39,
+"prob": 65.1,
+"games": 10,
+"note": "Same caveats as Smith: McKee at QB and heavy rain forecast. No injury news found for Goedert."
 },
 {
 "market": "Total",
@@ -36,8 +138,100 @@
 "proj": "43.7 points",
 "gap": 5.2,
 "z": 0.38,
-"prob": 64.8,
-"note": "Patriots benched Tommy DeVito in Sunday's 34-0 loss (96 total yards); Drake Maye (fibula) could practice this week and NE hasn't named a starter. Sunday night in Foxborough in January."
+"prob": 64.9,
+"note": "The engine only partly sees New England's QB problem: Tommy DeVito starts after being benched in a 34-0 loss, with Drake Maye (fibula) out. About 27F forecast, the coldest game of the week. About 70% of tickets are on the Under."
+},
+{
+"market": "Total",
+"game": "PHI @ SF",
+"pick": "Over 40.5",
+"line": 40.5,
+"proj": "45.5 points",
+"gap": 5.0,
+"z": 0.37,
+"prob": 64.4,
+"note": "Heavy rain is forecast (99% chance as of midweek), which likely explains most of the drop from 46.5 to 40.5. Rain isn't in the model."
+},
+{
+"market": "Passing yards",
+"game": "Jayden Daniels (WAS)",
+"pick": "Under 208.5",
+"line": 208.5,
+"proj": "180.9",
+"gap": 27.6,
+"z": 0.37,
+"prob": 64.5,
+"games": 13,
+"note": "Short games in Weeks 13-14 (0 and 79 yards) pull the average down; otherwise he's mostly thrown 160-300. No QB injury news found. WR Treylon Burks (quad) is uncertain."
+},
+{
+"market": "Receiving yards",
+"game": "Emeka Egbuka (TB)",
+"pick": "Over 30.5",
+"line": 30.5,
+"proj": "43.2",
+"gap": 12.7,
+"z": 0.37,
+"prob": 64.3,
+"games": 13
+},
+{
+"market": "Spread",
+"game": "WAS @ JAX",
+"qbs": "Jayden Daniels vs Trevor Lawrence",
+"qb_adj": -0.1,
+"pick": "JAX -6.5",
+"line": -6.5,
+"proj": "JAX by 11.1",
+"gap": 4.6,
+"z": 0.35,
+"prob": 63.7
+},
+{
+"market": "Rushing yards",
+"game": "Derrick Henry (BAL)",
+"pick": "Over 46.5",
+"line": 46.5,
+"proj": "61.8",
+"gap": 15.3,
+"z": 0.35,
+"prob": 63.6,
+"games": 15
+},
+{
+"market": "Rushing yards",
+"game": "Aaron Jones (MIN)",
+"pick": "Over 36.5",
+"line": 36.5,
+"proj": "50.1",
+"gap": 13.6,
+"z": 0.35,
+"prob": 63.8,
+"games": 15
+},
+{
+"market": "Spread",
+"game": "LV @ ARI",
+"qbs": "Fernando Mendoza vs Carson Beck",
+"qb_adj": -1.0,
+"pick": "ARI +5.5",
+"line": 5.5,
+"proj": "LV by 1.1",
+"gap": 4.4,
+"z": 0.33,
+"prob": 62.6
+},
+{
+"market": "Passing yards",
+"game": "Justin Herbert (LAC)",
+"pick": "Under 219.5",
+"line": 219.5,
+"proj": "194.6",
+"gap": 24.9,
+"z": 0.32,
+"prob": 62.7,
+"games": 14,
+"wx_adj": 0.4
 },
 {
 "market": "Spread",
@@ -49,8 +243,40 @@
 "proj": "ATL by 1.6",
 "gap": 4.1,
 "z": 0.31,
-"prob": 60.1,
-"note": "Daniel Jones started Week 16 for Atlanta after Andy Dalton started Week 15; ATL's Week 17 starter isn't confirmed. Bijan Robinson (knee) and Drake London (concussion) were hurt in Week 15. Could explain part of the gap."
+"prob": 60.1
+},
+{
+"market": "Total",
+"game": "BUF @ MIA",
+"pick": "Over 43.5",
+"line": 43.5,
+"proj": "47.7 points",
+"gap": 4.2,
+"z": 0.31,
+"prob": 62.2
+},
+{
+"market": "Passing yards",
+"game": "Jacoby Brissett (BAL)",
+"pick": "Over 234.5",
+"line": 234.5,
+"proj": "262.4",
+"gap": 27.9,
+"z": 0.31,
+"prob": 62.1,
+"games": 6
+},
+{
+"market": "Receiving yards",
+"game": "Evan Engram (DEN)",
+"pick": "Over 12.5",
+"line": 12.5,
+"proj": "19.5",
+"gap": 7.0,
+"z": 0.31,
+"prob": 62.2,
+"games": 15,
+"wx_adj": -1.9
 },
 {
 "market": "Total",
@@ -60,58 +286,84 @@
 "proj": "50.5 points",
 "gap": 4.0,
 "z": 0.29,
-"prob": 61.4,
-"note": "Carson Beck started Week 16 for Arizona (Kedon Slovis was hurt in Week 15). No other news found."
+"prob": 61.5
+},
+{
+"market": "Total",
+"game": "KC @ LAC",
+"pick": "Under 43.5",
+"line": 43.5,
+"proj": "39.7 points",
+"gap": 3.8,
+"z": 0.28,
+"prob": 60.9
 },
 {
 "market": "Total",
 "game": "LA @ TB",
 "pick": "Over 40.5",
 "line": 40.5,
-"proj": "44.2 points",
-"gap": 3.7,
-"z": 0.27,
-"prob": 60.8,
-"note": "No news found that explains the gap."
+"proj": "44.3 points",
+"gap": 3.8,
+"z": 0.28,
+"prob": 60.9
+},
+{
+"market": "Receptions",
+"game": "Ladd McConkey (LAC)",
+"pick": "Under 4.5",
+"line": 4.5,
+"proj": "3.8",
+"gap": 0.7,
+"z": 0.28,
+"prob": 61.2,
+"games": 12,
+"wx_adj": 0.4
+},
+{
+"market": "Rushing yards",
+"game": "Breece Hall (NYJ)",
+"pick": "Over 40.5",
+"line": 40.5,
+"proj": "51.7",
+"gap": 11.2,
+"z": 0.28,
+"prob": 61.2,
+"games": 10
+},
+{
+"market": "Receiving yards",
+"game": "Jakobi Meyers (JAX)",
+"pick": "Over 45.5",
+"line": 45.5,
+"proj": "56.0",
+"gap": 10.5,
+"z": 0.26,
+"prob": 60.1,
+"games": 15
 },
 {
 "market": "Spread",
-"game": "LV @ ARI",
-"qbs": "Fernando Mendoza vs Carson Beck",
-"qb_adj": -1.0,
-"pick": "ARI +4.5",
-"line": 4.5,
-"proj": "LV by 1.1",
-"gap": 3.4,
-"z": 0.25,
-"prob": 60.0,
-"note": "Arizona lost 41-16 at New Orleans with Carson Beck; the Raiders were without Maxx Crosby in Week 16. No other news found."
-},
-{
-"market": "Spread",
-"game": "HOU @ GB",
-"qbs": "C.J. Stroud vs Jordan Love",
-"qb_adj": -0.2,
-"pick": "HOU +4.5",
-"line": 4.5,
-"proj": "GB by 1.2",
+"game": "BUF @ MIA",
+"qbs": "Josh Allen vs Kyle McCord",
+"qb_adj": -3.4,
+"pick": "MIA +16.5",
+"line": 16.5,
+"proj": "BUF by 13.2",
 "gap": 3.3,
 "z": 0.25,
-"prob": 59.8,
-"note": "Houston is eliminated (6-9) while Green Bay (8-7) needs wins for a wild card \u2014 motivation the engine doesn't see. No injury news found."
+"prob": 60.0
 },
 {
-"market": "Spread",
-"game": "PHI @ SF",
-"qbs": "Tanner McKee vs Brock Purdy",
-"qb_adj": 3.6,
-"pick": "PHI +17.5",
-"line": 17.5,
-"proj": "SF by 14.3",
-"gap": 3.2,
-"z": 0.24,
-"prob": 60.0,
-"note": "Tanner McKee starts for PHI (Joe Milton III out for the season); the engine already uses McKee. SF (13-2) is still playing for the NFC's No. 1 seed."
+"market": "Rushing yards",
+"game": "Travis Etienne (NO)",
+"pick": "Over 44.5",
+"line": 44.5,
+"proj": "54.7",
+"gap": 10.2,
+"z": 0.25,
+"prob": 59.9,
+"games": 10
 },
 {
 "market": "Total",
@@ -121,30 +373,19 @@
 "proj": "41.6 points",
 "gap": 3.1,
 "z": 0.23,
-"prob": 58.9,
-"note": "Pittsburgh is switching to rookie Drew Allar after Will Howard's four-interception game; the engine uses Allar's small sample."
+"prob": 59.0
 },
 {
 "market": "Spread",
-"game": "BAL @ CIN",
-"qbs": "Jacoby Brissett vs Joe Burrow",
-"qb_adj": 4.7,
-"pick": "CIN -7",
-"line": -7.0,
-"proj": "CIN by 9.9",
-"gap": 2.9,
-"z": 0.22,
-"prob": 58.5
-},
-{
-"market": "Total",
-"game": "NYG @ DAL",
-"pick": "Over 52.5",
-"line": 52.5,
-"proj": "55.3 points",
-"gap": 2.8,
-"z": 0.21,
-"prob": 58.2
+"game": "DET @ CHI",
+"qbs": "Jared Goff vs Caleb Williams",
+"qb_adj": 0.2,
+"pick": "DET +5.5",
+"line": 5.5,
+"proj": "CHI by 2.8",
+"gap": 2.7,
+"z": 0.2,
+"prob": 57.5
 },
 {
 "market": "Spread",
@@ -159,14 +400,38 @@
 "prob": 59.0
 },
 {
-"market": "Total",
-"game": "HOU @ GB",
-"pick": "Under 45.5",
-"line": 45.5,
-"proj": "42.9 points",
-"gap": 2.6,
+"market": "Receiving yards",
+"game": "Antonio Williams (WAS)",
+"pick": "Over 49.5",
+"line": 49.5,
+"proj": "57.3",
+"gap": 7.8,
 "z": 0.19,
-"prob": 57.5
+"prob": 57.4,
+"games": 13
+},
+{
+"market": "Receiving yards",
+"game": "Ladd McConkey (LAC)",
+"pick": "Under 55.5",
+"line": 55.5,
+"proj": "48.5",
+"gap": 7.0,
+"z": 0.19,
+"prob": 57.4,
+"games": 12,
+"wx_adj": 1.4
+},
+{
+"market": "Rushing yards",
+"game": "Woody Marks (HOU)",
+"pick": "Over 39.5",
+"line": 39.5,
+"proj": "46.5",
+"gap": 7.0,
+"z": 0.19,
+"prob": 57.5,
+"games": 14
 },
 {
 "market": "Total",
@@ -176,7 +441,18 @@
 "proj": "43.0 points",
 "gap": 2.5,
 "z": 0.18,
-"prob": 57.2
+"prob": 57.3
+},
+{
+"market": "Rushing yards",
+"game": "Bhayshul Tuten (JAX)",
+"pick": "Over 49.5",
+"line": 49.5,
+"proj": "56.9",
+"gap": 7.4,
+"z": 0.18,
+"prob": 57.1,
+"games": 13
 },
 {
 "market": "Spread",
@@ -188,29 +464,132 @@
 "proj": "MIN by 2.3",
 "gap": 2.2,
 "z": 0.17,
-"prob": 56.7
+"prob": 56.6
 },
 {
 "market": "Spread",
-"game": "IND @ CLE",
-"qbs": "Anthony Richardson vs Shedeur Sanders",
-"qb_adj": 0.8,
-"pick": "IND +6",
-"line": 6.0,
-"proj": "CLE by 3.9",
-"gap": 2.1,
+"game": "PHI @ SF",
+"qbs": "Tanner McKee vs Brock Purdy",
+"qb_adj": 3.6,
+"pick": "PHI +16.5",
+"line": 16.5,
+"proj": "SF by 14.3",
+"gap": 2.2,
+"z": 0.17,
+"prob": 56.9
+},
+{
+"market": "Spread",
+"game": "HOU @ GB",
+"qbs": "C.J. Stroud vs Jordan Love",
+"qb_adj": -0.2,
+"pick": "HOU +3.5",
+"line": 3.5,
+"proj": "GB by 1.2",
+"gap": 2.3,
+"z": 0.17,
+"prob": 56.8
+},
+{
+"market": "Passing yards",
+"game": "Joe Burrow (CIN)",
+"pick": "Under 279.5",
+"line": 279.5,
+"proj": "263.9",
+"gap": 15.6,
+"z": 0.17,
+"prob": 56.8,
+"games": 15
+},
+{
+"market": "Rushing yards",
+"game": "Kenneth Walker III (KC)",
+"pick": "Over 83.5",
+"line": 83.5,
+"proj": "93.3",
+"gap": 9.8,
+"z": 0.17,
+"prob": 56.6,
+"games": 12,
+"wx_adj": 1.9
+},
+{
+"market": "Receiving yards",
+"game": "Parker Washington (JAX)",
+"pick": "Under 74.5",
+"line": 74.5,
+"proj": "67.0",
+"gap": 7.5,
 "z": 0.16,
-"prob": 56.2
+"prob": 56.4,
+"games": 12
+},
+{
+"market": "Receptions",
+"game": "Quentin Johnston (LAC)",
+"pick": "Under 3.5",
+"line": 3.5,
+"proj": "3.2",
+"gap": 0.3,
+"z": 0.16,
+"prob": 56.4,
+"games": 14,
+"wx_adj": 0.4
 },
 {
 "market": "Total",
-"game": "WAS @ JAX",
-"pick": "Under 46.5",
-"line": 46.5,
-"proj": "44.7 points",
-"gap": 1.8,
+"game": "DET @ CHI",
+"pick": "Over 49.5",
+"line": 49.5,
+"proj": "51.5 points",
+"gap": 2.0,
+"z": 0.15,
+"prob": 55.9
+},
+{
+"market": "Receiving yards",
+"game": "Ja'Kobi Lane (BAL)",
+"pick": "Over 45.5",
+"line": 45.5,
+"proj": "51.1",
+"gap": 5.6,
+"z": 0.15,
+"prob": 55.8,
+"games": 9
+},
+{
+"market": "Receiving yards",
+"game": "Chig Okonkwo (WAS)",
+"pick": "Under 32.5",
+"line": 32.5,
+"proj": "28.6",
+"gap": 3.9,
+"z": 0.14,
+"prob": 55.7,
+"games": 13
+},
+{
+"market": "Receiving yards",
+"game": "Mark Andrews (BAL)",
+"pick": "Over 25.5",
+"line": 25.5,
+"proj": "29.2",
+"gap": 3.7,
 "z": 0.13,
-"prob": 55.3
+"prob": 55.3,
+"games": 15
+},
+{
+"market": "Receiving yards",
+"game": "Rashee Rice (KC)",
+"pick": "Over 43",
+"line": 43.0,
+"proj": "47.9",
+"gap": 4.9,
+"z": 0.13,
+"prob": 55.2,
+"games": 12,
+"wx_adj": 1.4
 },
 {
 "market": "Spread",
@@ -219,116 +598,220 @@
 "qb_adj": 0.4,
 "pick": "TB +3.5",
 "line": 3.5,
-"proj": "LA by 1.9",
-"gap": 1.6,
+"proj": "LA by 2.0",
+"gap": 1.5,
 "z": 0.12,
 "prob": 54.5
 },
 {
+"market": "Receiving yards",
+"game": "Quentin Johnston (LAC)",
+"pick": "Under 46.5",
+"line": 46.5,
+"proj": "42.5",
+"gap": 4.0,
+"z": 0.12,
+"prob": 54.6,
+"games": 14,
+"wx_adj": 1.4
+},
+{
+"market": "Rushing yards",
+"game": "Ollie Gordon II (MIA)",
+"pick": "Over 48.5",
+"line": 48.5,
+"proj": "53.2",
+"gap": 4.7,
+"z": 0.12,
+"prob": 54.6,
+"games": 12
+},
+{
+"market": "Receiving yards",
+"game": "Tetairoa McMillan (CAR)",
+"pick": "Over 70.5",
+"line": 70.5,
+"proj": "76.8",
+"gap": 6.3,
+"z": 0.12,
+"prob": 54.9,
+"games": 15
+},
+{
 "market": "Total",
-"game": "BAL @ CIN",
-"pick": "Over 50.5",
-"line": 50.5,
-"proj": "52.0 points",
+"game": "HOU @ GB",
+"pick": "Over 41.5",
+"line": 41.5,
+"proj": "43.0 points",
 "gap": 1.5,
 "z": 0.11,
-"prob": 54.3
+"prob": 54.4
+},
+{
+"market": "Receiving yards",
+"game": "Ja'Marr Chase (CIN)",
+"pick": "Over 88",
+"line": 88.0,
+"proj": "94.3",
+"gap": 6.3,
+"z": 0.11,
+"prob": 54.2,
+"games": 15
+},
+{
+"market": "Receptions",
+"game": "Stefon Diggs (WAS)",
+"pick": "Under 4.5",
+"line": 4.5,
+"proj": "4.2",
+"gap": 0.3,
+"z": 0.11,
+"prob": 54.3,
+"games": 14
+},
+{
+"market": "Receiving yards",
+"game": "Stefon Diggs (WAS)",
+"pick": "Over 42.5",
+"line": 42.5,
+"proj": "46.4",
+"gap": 3.9,
+"z": 0.11,
+"prob": 54.3,
+"games": 14
+},
+{
+"market": "Receiving yards",
+"game": "Travis Kelce (KC)",
+"pick": "Over 57.5",
+"line": 57.5,
+"proj": "62.0",
+"gap": 4.5,
+"z": 0.1,
+"prob": 54.1,
+"games": 15,
+"wx_adj": 1.4
+},
+{
+"market": "Rushing yards",
+"game": "Jaylen Warren (PIT)",
+"pick": "Under 58.5",
+"line": 58.5,
+"proj": "54.4",
+"gap": 4.1,
+"z": 0.1,
+"prob": 54.0,
+"games": 15
 },
 {
 "market": "Total",
-"game": "BUF @ MIA",
-"pick": "Over 46.5",
-"line": 46.5,
-"proj": "47.7 points",
+"game": "WAS @ JAX",
+"pick": "Over 43.5",
+"line": 43.5,
+"proj": "44.7 points",
 "gap": 1.2,
 "z": 0.09,
-"prob": 53.5
+"prob": 53.6
 },
 {
-"market": "Total",
-"game": "MIN @ NYJ",
-"pick": "Under 39.5",
-"line": 39.5,
-"proj": "38.4 points",
-"gap": 1.1,
-"z": 0.08,
-"prob": 53.3
-},
-{
-"market": "Total",
-"game": "PHI @ SF",
-"pick": "Under 46.5",
-"line": 46.5,
-"proj": "45.5 points",
-"gap": 1.0,
-"z": 0.08,
-"prob": 53.0
-},
-{
-"market": "Spread",
-"game": "NYG @ DAL",
-"qbs": "J.J. McCarthy vs Dak Prescott",
-"qb_adj": 1.0,
-"pick": "DAL -2.5",
-"line": -2.5,
-"proj": "DAL by 3.4",
-"gap": 0.9,
-"z": 0.07,
-"prob": 55.2
-},
-{
-"market": "Spread",
-"game": "DEN @ NE",
-"qbs": "Bo Nix vs Tommy DeVito",
-"qb_adj": -4.5,
-"pick": "NE +3.5",
+"market": "Receptions",
+"game": "Brenton Strange (JAX)",
+"pick": "Under 3.5",
 "line": 3.5,
-"proj": "DEN by 2.6",
-"gap": 0.9,
+"proj": "3.3",
+"gap": 0.2,
+"z": 0.09,
+"prob": 53.7,
+"games": 14
+},
+{
+"market": "Rushing yards",
+"game": "Chase Brown (CIN)",
+"pick": "Over 44",
+"line": 44.0,
+"proj": "47.0",
+"gap": 3.0,
+"z": 0.08,
+"prob": 53.2,
+"games": 14
+},
+{
+"market": "Total",
+"game": "NYG @ DAL",
+"pick": "Over 53.5",
+"line": 53.5,
+"proj": "54.5 points",
+"gap": 1.0,
 "z": 0.07,
-"prob": 52.4
+"prob": 52.8
 },
 {
-"market": "Total",
-"game": "DET @ CHI",
-"pick": "Over 51.5",
-"line": 51.5,
-"proj": "52.4 points",
-"gap": 0.9,
+"market": "Receptions",
+"game": "Tee Higgins (CIN)",
+"pick": "Over 4.5",
+"line": 4.5,
+"proj": "4.7",
+"gap": 0.2,
+"z": 0.07,
+"prob": 52.7,
+"games": 13
+},
+{
+"market": "Receptions",
+"game": "Zay Flowers (BAL)",
+"pick": "Under 5.5",
+"line": 5.5,
+"proj": "5.3",
+"gap": 0.2,
+"z": 0.07,
+"prob": 52.9,
+"games": 14
+},
+{
+"market": "Receptions",
+"game": "Mark Andrews (BAL)",
+"pick": "Under 3.5",
+"line": 3.5,
+"proj": "3.4",
+"gap": 0.1,
 "z": 0.06,
-"prob": 52.5
+"prob": 52.3,
+"games": 15
 },
 {
-"market": "Total",
-"game": "SEA @ CAR",
-"pick": "Under 46.5",
-"line": 46.5,
-"proj": "45.9 points",
+"market": "Rushing yards",
+"game": "Tony Pollard (TEN)",
+"pick": "Under 73.5",
+"line": 73.5,
+"proj": "70.6",
+"gap": 2.9,
+"z": 0.06,
+"prob": 52.4,
+"games": 15
+},
+{
+"market": "Spread",
+"game": "IND @ CLE",
+"qbs": "Anthony Richardson vs Shedeur Sanders",
+"qb_adj": 0.8,
+"pick": "IND +4.5",
+"line": 4.5,
+"proj": "CLE by 3.9",
 "gap": 0.6,
 "z": 0.05,
-"prob": 51.8
+"prob": 51.7
 },
 {
 "market": "Spread",
-"game": "DET @ CHI",
-"qbs": "Jared Goff vs Caleb Williams",
-"qb_adj": 0.2,
-"pick": "DET +3.5",
-"line": 3.5,
-"proj": "CHI by 2.8",
-"gap": 0.7,
-"z": 0.05,
-"prob": 51.8
-},
-{
-"market": "Total",
-"game": "NO @ ATL",
-"pick": "Over 44.5",
-"line": 44.5,
-"proj": "45.0 points",
-"gap": 0.5,
+"game": "BAL @ CIN",
+"qbs": "Jacoby Brissett vs Joe Burrow",
+"qb_adj": 4.7,
+"pick": "BAL +10.5",
+"line": 10.5,
+"proj": "CIN by 9.9",
+"gap": 0.6,
 "z": 0.04,
-"prob": 51.5
+"prob": 53.0
 },
 {
 "market": "Spread",
@@ -355,107 +838,330 @@
 "prob": 54.0
 },
 {
+"market": "Receiving yards",
+"game": "Tee Higgins (CIN)",
+"pick": "Over 67.5",
+"line": 67.5,
+"proj": "69.5",
+"gap": 2.0,
+"z": 0.04,
+"prob": 51.6,
+"games": 13
+},
+{
+"market": "Passing yards",
+"game": "Trevor Lawrence (JAX)",
+"pick": "Over 239.5",
+"line": 239.5,
+"proj": "242.9",
+"gap": 3.4,
+"z": 0.04,
+"prob": 51.6,
+"games": 14
+},
+{
+"market": "Rushing yards",
+"game": "Jacory Croskey-Merritt (WAS)",
+"pick": "Over 53.5",
+"line": 53.5,
+"proj": "55.2",
+"gap": 1.7,
+"z": 0.04,
+"prob": 51.6,
+"games": 11
+},
+{
+"market": "Receptions",
+"game": "Parker Washington (JAX)",
+"pick": "Over 4.5",
+"line": 4.5,
+"proj": "4.6",
+"gap": 0.1,
+"z": 0.04,
+"prob": 51.5,
+"games": 12
+},
+{
+"market": "Receiving yards",
+"game": "Brenton Strange (JAX)",
+"pick": "Over 34",
+"line": 34.0,
+"proj": "35.3",
+"gap": 1.3,
+"z": 0.04,
+"prob": 51.7,
+"games": 14
+},
+{
+"market": "Passing yards",
+"game": "Patrick Mahomes (KC)",
+"pick": "Over 242.5",
+"line": 242.5,
+"proj": "245.7",
+"gap": 3.2,
+"z": 0.04,
+"prob": 51.4,
+"games": 15,
+"wx_adj": 0.4
+},
+{
+"market": "Receptions",
+"game": "Travis Kelce (KC)",
+"pick": "Over 4.5",
+"line": 4.5,
+"proj": "4.6",
+"gap": 0.1,
+"z": 0.04,
+"prob": 51.6,
+"games": 15,
+"wx_adj": 0.4
+},
+{
+"market": "Receptions",
+"game": "Rashee Rice (KC)",
+"pick": "Over 4.5",
+"line": 4.5,
+"proj": "4.6",
+"gap": 0.1,
+"z": 0.04,
+"prob": 51.7,
+"games": 12,
+"wx_adj": 0.4
+},
+{
+"market": "Receiving yards",
+"game": "Josh Downs (KC)",
+"pick": "Over 37.5",
+"line": 37.5,
+"proj": "38.6",
+"gap": 1.1,
+"z": 0.04,
+"prob": 51.4,
+"games": 7,
+"wx_adj": 1.4
+},
+{
+"market": "Total",
+"game": "BAL @ CIN",
+"pick": "Over 51.5",
+"line": 51.5,
+"proj": "52.0 points",
+"gap": 0.5,
+"z": 0.03,
+"prob": 51.4
+},
+{
+"market": "Total",
+"game": "SEA @ CAR",
+"pick": "Over 45.5",
+"line": 45.5,
+"proj": "45.9 points",
+"gap": 0.4,
+"z": 0.03,
+"prob": 51.1
+},
+{
 "market": "Spread",
-"game": "WAS @ JAX",
-"qbs": "Jayden Daniels vs Quinn Ewers",
-"qb_adj": -3.8,
-"pick": "WAS +7.5",
-"line": 7.5,
-"proj": "JAX by 7.4",
+"game": "NYG @ DAL",
+"qbs": "Jameis Winston vs Dak Prescott",
+"qb_adj": 0.9,
+"pick": "DAL -3",
+"line": -3.0,
+"proj": "DAL by 3.4",
+"gap": 0.4,
+"z": 0.03,
+"prob": 52.5
+},
+{
+"market": "Receiving yards",
+"game": "Zay Flowers (BAL)",
+"pick": "Over 75.5",
+"line": 75.5,
+"proj": "76.9",
+"gap": 1.4,
+"z": 0.03,
+"prob": 51.1,
+"games": 14
+},
+{
+"market": "Receptions",
+"game": "Antonio Williams (WAS)",
+"pick": "Under 4.5",
+"line": 4.5,
+"proj": "4.4",
+"gap": 0.1,
+"z": 0.02,
+"prob": 50.9,
+"games": 13
+},
+{
+"market": "Spread",
+"game": "DEN @ NE",
+"qbs": "Bo Nix vs Tommy DeVito",
+"qb_adj": -4.5,
+"pick": "DEN -2.5",
+"line": -2.5,
+"proj": "DEN by 2.6",
 "gap": 0.1,
 "z": 0.01,
-"prob": 51.7
+"prob": 52.8
+},
+{
+"market": "Passing yards",
+"game": "Dak Prescott (DAL)",
+"pick": "Over 251.5",
+"line": 251.5,
+"proj": "252.7",
+"gap": 1.2,
+"z": 0.01,
+"prob": 50.5,
+"games": 15
+},
+{
+"market": "Passing yards",
+"game": "Caleb Williams (CHI)",
+"pick": "Under 255.5",
+"line": 255.5,
+"proj": "254.8",
+"gap": 0.7,
+"z": 0.01,
+"prob": 50.3,
+"games": 12,
+"wx_adj": -5.0
+},
+{
+"market": "Total",
+"game": "NO @ ATL",
+"pick": "Over 45",
+"line": 45.0,
+"proj": "45.0 points",
+"gap": 0.0,
+"z": 0.0,
+"prob": 50.1
+},
+{
+"market": "Total",
+"game": "MIN @ NYJ",
+"pick": "Under 38.5",
+"line": 38.5,
+"proj": "38.5 points",
+"gap": 0.0,
+"z": 0.0,
+"prob": 50.1
+},
+{
+"market": "Receptions",
+"game": "Ja'Marr Chase (CIN)",
+"pick": "Under 7.5",
+"line": 7.5,
+"proj": "7.5",
+"gap": 0.0,
+"z": 0.0,
+"prob": 50.1,
+"games": 15
+},
+{
+"market": "Rushing yards",
+"game": "Omarion Hampton (LAC)",
+"pick": "Under 58.5",
+"line": 58.5,
+"proj": "58.3",
+"gap": 0.2,
+"z": 0.0,
+"prob": 50.2,
+"games": 15,
+"wx_adj": 1.9
 }
 ],
 "stories": {
-"BAL @ CIN": "Thursday night. Cincinnati (10-5) leads the AFC North and can take a big step toward the title at home; Pittsburgh (8-6-1) and Cleveland (8-7) both lost Sunday. Baltimore (5-9-1) is eliminated and Jacoby Brissett is expected to keep starting.",
-"WAS @ JAX": "Saturday 4:30 p.m. ET. Washington (7-7-1) beat Minnesota 17-7 to stay alive in the NFC East behind the Giants (8-5-1). Jacksonville (10-4) has clinched the AFC South and plays at Dallas tonight; Trevor Lawrence is back after Quinn Ewers started Week 15.",
-"KC @ LAC": "Saturday 8 p.m. ET, indoors at SoFi. Kansas City (10-5) beat San Francisco 20-9 and trails Denver (11-4) by a game in the AFC West. The Chargers (3-12) are eliminated.",
-"NO @ ATL": "NFC South rivals, both eliminated. New Orleans (5-10) routed Arizona 41-16; Atlanta (4-11) lost 26-9 to Tampa Bay with Daniel Jones at quarterback. Bijan Robinson (knee) and Drake London (concussion) were hurt in Week 15.",
-"SEA @ CAR": "Seattle (10-5) clinches a playoff spot with a win or a Packers loss, and is still alive in the NFC West race with San Francisco (13-2). Carolina (9-6) beat Pittsburgh 16-6 and leads the NFC South.",
-"IND @ CLE": "Cleveland (8-7) needs to win out to keep AFC North and wild-card hopes alive after losing 23-20 at Baltimore. Indianapolis (4-11) is eliminated after a 41-23 loss to Cincinnati. Anthony Richardson vs. Shedeur Sanders.",
-"NYG @ DAL": "The Giants (8-5-1) lead the NFC East and play at Detroit on Monday before this game; Dallas (5-9) is eliminated and hosts Jacksonville tonight. This line was posted before both of those games.",
-"BUF @ MIA": "Buffalo (13-2) clinches the AFC's No. 1 seed with a win or a Jacksonville loss, and JAX plays tonight, so the seed could be settled before kickoff. Miami (1-14) has started Malik Willis. Weather in Miami is rarely a factor.",
-"MIN @ NYJ": "Minnesota (10-5) clinches a playoff spot with a win or a Rams loss, after losing 17-7 to Washington. The Jets (6-9) beat New England 34-0, but Geno Smith hurt his knee and rookie Cade Klubnik finished the game.",
-"LA @ TB": "The Rams (8-7) lost 20-13 at Seattle and need help for a wild card. Tampa Bay (6-9) beat Atlanta 26-9 and is eliminated from the NFC South race.",
-"PIT @ TEN": "Pittsburgh (8-6-1) is switching to rookie Drew Allar after Will Howard threw four interceptions in a 16-6 loss to Carolina. The Steelers hold a wild-card spot for now. Tennessee (3-12) lost 16-10 at Las Vegas.",
-"LV @ ARI": "Both teams are eliminated. Las Vegas (6-9) beat Tennessee 16-10 with Fernando Mendoza; Arizona (4-11) lost 41-16 at New Orleans with Carson Beck starting.",
-"DET @ CHI": "A big NFC North game. Chicago (12-3) has clinched a playoff berth and edged Green Bay 21-19 on Christmas; Detroit (11-3) has clinched a spot and plays the Giants on Monday. The division and seeding could hinge on this one; January weather in Chicago is worth watching.",
-"PHI @ SF": "San Francisco (13-2) won the NFC West and is chasing the No. 1 seed after losing 20-9 at Kansas City. Philadelphia (4-11) is eliminated; Tanner McKee starts with Joe Milton III out for the season and Jalen Hurts on injured reserve.",
-"DEN @ NE": "Sunday night. Denver (11-4) clinched a playoff berth when the Patriots lost and leads the AFC West by a game over Kansas City. New England (8-7) was shut out 34-0 by the Jets, benched Tommy DeVito, and is waiting on Drake Maye (fibula).",
-"HOU @ GB": "Monday night. Green Bay (8-7) lost 21-19 at Chicago on Christmas and needs wins for a wild card. Houston (6-9) is eliminated after winning 17-13 at Philadelphia."
+"BAL @ CIN": "Thursday night. Cincinnati (10-5) leads the AFC North and moves closer to the title with a win; Pittsburgh (8-6-1) and Cleveland (8-7) both lost last week. Baltimore (5-9-1) is eliminated, Jacoby Brissett starts again with Lamar Jackson (thumb) out, and safety Kyle Hamilton (groin) and cornerback Marlon Humphrey are ruled out.",
+"WAS @ JAX": "Saturday 4:30 p.m. ET. Jacksonville (11-4) won 30-24 at Dallas on Sunday night and is chasing the AFC's No. 2 seed; if the Jaguars lose, Buffalo clinches the No. 1 seed. Washington (7-7-1) is a game behind the Giants in the NFC East and holds the tiebreaker. Trevor Lawrence starts for JAX.",
+"KC @ LAC": "Saturday 8 p.m. ET, indoors at SoFi. Kansas City (10-5) trails Denver (11-4) by a game in the AFC West; Patrick Mahomes (knee/hamstring) practiced fully Tuesday, while WR Xavier Worthy (shoulder) did not. The Chargers (3-12) are eliminated and winless at home.",
+"NO @ ATL": "NFC South rivals, both eliminated. New Orleans (5-10) routed Arizona 41-16 with Spencer Rattler; Atlanta (4-11) lost 26-9 to Tampa Bay in Daniel Jones' first start. Bijan Robinson (knee) is reported out and Drake London (concussion) is uncertain.",
+"SEA @ CAR": "Seattle (10-5) is still alive in the NFC West race with San Francisco (13-2), and a Seahawks win would also eliminate Green Bay. Carolina (9-6) leads the NFC South. Seattle is 8-1 straight up in its last nine trips east; RB Zach Charbonnet (concussion) is uncertain.",
+"IND @ CLE": "Cleveland (8-7) needs to win out to keep AFC North and wild-card hopes alive. Indianapolis (4-11) is eliminated; Anthony Richardson threw four interceptions in last week's 41-23 loss to Cincinnati. Shedeur Sanders starts for the Browns.",
+"NYG @ DAL": "The Giants (8-6-1) lost 17-10 at Detroit on Monday, and J.J. McCarthy fractured his right thumb, so Jameis Winston starts; their NFC East lead over Washington is down to one game. Dallas (5-10) is eliminated after a 30-24 loss to Jacksonville; CeeDee Lamb (concussion) is uncertain and Jake Ferguson is on IR.",
+"BUF @ MIA": "Buffalo (13-2) clinches the AFC's No. 1 seed if Jacksonville loses to Washington on Saturday, so the seed could be settled before kickoff. Miami (1-14) turns to Kyle McCord with Malik Willis (core) on injured reserve. Bills WR DJ Moore (knee) and TE Dalton Kincaid (hip) are uncertain.",
+"MIN @ NYJ": "Minnesota (10-5) clinches a wild-card spot with a win or tie. The Jets (6-9) are expected to start rookie Cade Klubnik, who threw for 260 yards and two touchdowns in relief of Geno Smith (knee) in a 34-0 win over New England.",
+"LA @ TB": "The Rams (8-7) are long shots for the last NFC wild card; a Minnesota win or tie, or a Seattle loss, would end their hopes. Tampa Bay (6-9) is eliminated. Davante Adams (hamstring) is unlikely to play and Bucky Irving (personal) is uncertain.",
+"PIT @ TEN": "Pittsburgh (8-6-1) starts rookie Drew Allar, its third different starter in three weeks, after Will Howard threw four interceptions in a 16-6 loss to Carolina. The Steelers hold a wild-card spot for now. Tennessee (3-12) is eliminated; WR Carnell Tate (ankle) is unlikely to play.",
+"LV @ ARI": "Both teams are eliminated. Las Vegas (6-9) beat Tennessee 16-10 with rookie Fernando Mendoza; Arizona (4-11) lost 41-16 at New Orleans with rookie Carson Beck, and its defense has allowed an NFL-high 52 touchdowns.",
+"DET @ CHI": "Winner takes the NFC North and likely the No. 2 seed: both teams are 12-3 after Detroit beat the Giants 17-10 on Monday and Chicago edged Green Bay on Christmas. Amon-Ra St. Brown played through a rib injury Monday. Kickoff is forecast around 40F.",
+"PHI @ SF": "San Francisco (13-2) has won the NFC West and needs this one to keep the NFC's No. 1 seed. Philadelphia (4-11) starts Tanner McKee, who is 0-4 as a starter, with Jalen Hurts on IR and Saquon Barkley (neck) on IR. Heavy rain is forecast.",
+"DEN @ NE": "Sunday night. Denver (11-4) leads the AFC West by a game over Kansas City and is fighting for the No. 2 seed. New England (8-7) starts Tommy DeVito with Drake Maye (fibula) out, a week after a 34-0 loss to the Jets. About 27F is forecast at kickoff.",
+"HOU @ GB": "Monday night. Green Bay (8-7) is eliminated if Seattle beats Carolina on Sunday; otherwise the Packers stay alive for the No. 7 seed. Houston (6-9) is eliminated. Kickoff is forecast just above freezing with some chance of rain."
 },
 "moves": {
 "BAL @ CIN": {
 "so": -7.0,
-"sn": -7.0,
+"sn": -10.5,
 "to": 50.5,
-"tn": 50.5,
-"read": "The line just opened at the same number as the lookahead (-7). Our projection: CIN by 9.9.",
+"tn": 51.5,
+"read": "The biggest spread move of the week: Cincinnati went from -7 to -10.5, through both 7 and 10, with about 65-71% of spread bets on the Bengals and Baltimore's secondary banged up (Hamilton, Humphrey out). It moved toward and slightly past our projection (CIN by 9.9). The total went up a point.",
 "early": -7
 },
 "WAS @ JAX": {
 "so": -7.5,
-"sn": -7.5,
+"sn": -6.5,
 "to": 46.5,
-"tn": 46.5,
-"read": "The line just opened at the same number as the lookahead (-7.5). Our projection: JAX by 7.4.",
+"tn": 43.5,
+"read": "Jacksonville dipped from -7.5 to -6.5, off the 7, with money tilting to Washington (51% of tickets, 63% of money). That's away from our projection (JAX by 11.1). The total fell three points, 46.5 to 43.5.",
 "early": -7.5
 },
 "KC @ LAC": {
 "so": 7.5,
 "sn": 7.5,
 "to": 45.5,
-"tn": 45.5,
-"read": "The line just opened at the same number as the lookahead (+7.5). Our projection: KC by 5.0.",
+"tn": 43.5,
+"read": "The spread hasn't moved (KC -7.5) even with roughly 80% of bets on Kansas City, which may mean books are happy to hold the number; one book reported respected money on LAC +8. The total fell two points, toward our projection (39.7).",
 "early": 7.5
 },
 "NO @ ATL": {
 "so": 2.5,
 "sn": 2.5,
 "to": 44.5,
-"tn": 44.5,
-"read": "The biggest swing of the week: Atlanta was a 1-point favorite on the lookahead and opened as a 2.5-point underdog, a 3.5-point swing through pick'em. That follows New Orleans' 41-16 win and Atlanta's 26-9 loss. The move went away from our projection (ATL by 1.6).",
+"tn": 45.0,
+"read": "Mostly steady at Saints -2.5, with some books at -3 (landing on 3) as 65% of tickets back New Orleans. Small moves are away from our projection (ATL by 1.6). Total about flat.",
 "early": -1
 },
 "SEA @ CAR": {
 "so": 3.5,
 "sn": 3.5,
 "to": 46.5,
-"tn": 46.5,
-"read": "The line just opened at the same number as the lookahead (+3.5). Our projection: SEA by 4.1.",
+"tn": 45.5,
+"read": "No net move at Seattle -3.5, though early Carolina money was reported at +4. Close to our projection (SEA by 4.1). Total down a point.",
 "early": 3.5
 },
 "IND @ CLE": {
 "so": -6.0,
-"sn": -6.0,
+"sn": -4.5,
 "to": 40.5,
 "tn": 40.5,
-"read": "Cleveland moved from -5 on the lookahead to -6 at the open. Our projection: CLE by 3.9.",
+"read": "Cleveland dropped from -6 to -4.5 despite about 71-77% of bets on the Browns, which can point to sharper money on Indianapolis. It moved toward our projection (CLE by 3.9).",
 "early": -5
 },
 "NYG @ DAL": {
 "so": -2.5,
-"sn": -2.5,
+"sn": -3.0,
 "to": 52.5,
-"tn": 52.5,
-"read": "Dallas went from -2 to -2.5. Both teams still have Week 16 games to play, so this number could move a lot. Our projection: DAL by 3.4.",
+"tn": 53.5,
+"read": "Dallas moved from -2.5 to -3 and now sits on the key number, after Monday's loss and the news that J.J. McCarthy (thumb) is out and Jameis Winston starts. Toward our projection (DAL by 3.4). The total rose a point to 53.5 even with ~80% of tickets on the Under.",
 "early": -2
 },
 "BUF @ MIA": {
 "so": 15.5,
-"sn": 15.5,
+"sn": 16.5,
 "to": 46.5,
-"tn": 46.5,
-"read": "The line just opened at the same number as the lookahead (+15.5). Our projection: BUF by 9.6.",
+"tn": 43.5,
+"read": "Buffalo grew from -15.5 to about -16.5 (books range 15.5-17) after Miami lost Malik Willis and turned to Kyle McCord. Away from our projection (BUF by 13.2), and the Bills could rest starters if the No. 1 seed is locked Saturday. Total down three.",
 "early": 15.5
 },
 "MIN @ NYJ": {
 "so": 4.5,
 "sn": 4.5,
 "to": 39.5,
-"tn": 39.5,
-"read": "Minnesota went from -3.5 on the lookahead to -4.5 at the open, even after the Jets' 34-0 win. Geno Smith's knee injury likely plays a part. Our projection: MIN by 2.3.",
+"tn": 38.5,
+"read": "Unchanged at Vikings -4.5; Minnesota draws 57% of tickets but 72% of money. The line sits above our projection (MIN by 2.3), so no move either way. Total down a point.",
 "early": 3.5
 },
 "LA @ TB": {
@@ -463,7 +1169,7 @@
 "sn": 3.5,
 "to": 40.5,
 "tn": 40.5,
-"read": "The Rams dropped from -4.5 on the lookahead to -3.5 at the open after their loss at Seattle and Tampa Bay's win. Our projection: LA by 1.9.",
+"read": "Steady at Rams -3.5 (-4 at one book) with about 70% of bets on LA. Slightly away from our projection (LA by 2.0). Total unchanged.",
 "early": 4.5
 },
 "PIT @ TEN": {
@@ -471,48 +1177,49 @@
 "sn": 2.5,
 "to": 38.5,
 "tn": 38.5,
-"read": "Pittsburgh went from -1.5 to -2.5 at the open despite losing and switching QBs to Drew Allar. Our projection: PIT by 3.0.",
+"read": "Steady at Steelers -2.5 (one book dipped to -1 earlier) with Drew Allar confirmed as the starter. Near our projection (PIT by 3.0). Total unchanged at 38.5.",
 "early": 1.5
 },
 "LV @ ARI": {
 "so": 4.5,
-"sn": 4.5,
+"sn": 5.5,
 "to": 46.5,
 "tn": 46.5,
-"read": "Las Vegas went from -3 on the lookahead to -4.5 at the open, moving off 3 after Arizona's 41-16 loss. That's away from our projection (LV by 1.1).",
+"read": "Las Vegas moved from -4.5 to -5.5 with about three-quarters of bets on the Raiders. Away from our projection (LV by 1.1). Total unchanged.",
 "early": 3
 },
 "DET @ CHI": {
 "so": -3.5,
-"sn": -3.5,
+"sn": -5.5,
 "to": 51.5,
-"tn": 51.5,
-"read": "The line just opened at the same number as the lookahead (-3.5). Our projection: CHI by 2.8.",
+"tn": 49.5,
+"read": "Chicago grew from -3.5 to -5.5, off the 3 and through 4 and 5, even though about 77% of tickets and 80% of money are on Detroit, a pattern that often signals sharp money on Chicago. Away from our projection (CHI by 2.8). Total down two.",
 "early": -3.5
 },
 "PHI @ SF": {
 "so": -17.5,
-"sn": -17.5,
+"sn": -16.5,
 "to": 46.5,
-"tn": 46.5,
-"read": "San Francisco went from -16.5 to -17.5. With Tanner McKee starting for Philadelphia, our projection is SF by 14.3, so the move went away from it.",
+"tn": 40.5,
+"read": "The spread came down a point (-17.5 to -16.5), slightly toward our projection (SF by 14.3). The total crashed six points, 46.5 to 40.5, almost certainly because heavy rain is forecast.",
 "early": -16.5
 },
 "DEN @ NE": {
 "so": 3.5,
-"sn": 3.5,
+"sn": 2.5,
 "to": 38.5,
 "tn": 38.5,
-"read": "Denver went from -3 to -3.5 at the open, moving off the key number after New England's 34-0 loss and QB benching. Our projection: DEN by 2.6.",
+"read": "Denver came down from -3.5 to -2.5, back across the 3, with money roughly split (54% of money on NE +3). It moved onto our projection (DEN by 2.6). The total is unchanged at 38.5 with about 70% of bets on the Under.",
 "early": 3
 },
 "HOU @ GB": {
 "so": -4.5,
-"sn": -4.5,
+"sn": -3.5,
 "to": 45.5,
-"tn": 45.5,
-"read": "The line just opened at the same number as the lookahead (-4.5). Our projection: GB by 1.2.",
+"tn": 41.5,
+"read": "Green Bay came down from -4.5 to -3.5, toward Houston (57% of money on the Texans), and toward our projection (GB by 1.2). The total fell four points, 45.5 to 41.5, with some rain possible.",
 "early": -4.5
 }
-}
+},
+"sun_check": "Sunday's top 5 spread/total gaps: KC-LAC Under 45.5 moved toward us (now 43.5, proj 39.7). BUF-MIA (MIA +15.5) moved away (now +16.5) after Miami switched to Kyle McCord; our projection also grew to BUF by 13.2. DEN-NE Over 38.5, NO-ATL (ATL +2.5) and LV-ARI Over 46.5 haven't moved. Mixed: one good sign, one bad, three flat."
 }
