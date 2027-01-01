@@ -1,7 +1,7 @@
 {
 "season": 2026,
 "week": 17,
-"source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed). Props: FanDuel via Yahoo Sports (Wed) for Thursday night; other props not posted. Injuries: official Bengals and Ravens inactives (Thu 6:50 PM ET, via A to Z Sports and FantasyPros), NFL.com news roundup (Thu Dec 31: Thursday practice reports, Jaguars/Commanders/Chiefs/Chargers final reports), Colts/Browns reports via Sports Illustrated and Yahoo (Thu), Sportsbook Review. QB assumptions: NYG Jameis Winston, PHI Tanner McKee, PIT Drew Allar, ARI Carson Beck, MIA Kyle McCord, NYJ Cade Klubnik (Geno Smith limited Wed and Thu), NE Tommy DeVito, BAL Jacoby Brissett, NO Spencer Rattler. Weather: footballdb.com (Thu 3:20 PM ET) and Sportsbook Review/NFLWeather (Wed). Opening lines carried over.",
+"source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri). Props: Bleacher Nation (Wed) for Commanders-Jaguars only; other props not found. Injuries: Friday final injury reports via Yahoo Sports roundup, Yardbarker/49ers Webzone, Steelers Depot, SI, A to Z Sports, NBC Sports/Rotoworld and CBS Sports (Fri Jan 1). QB assumptions: NYG Jameis Winston, PHI Tanner McKee, PIT Drew Allar, ARI Carson Beck, MIA Kyle McCord, NYJ Cade Klubnik (Geno Smith questionable, game-time decision), NE Tommy DeVito (questionable, chest; expected to start), NO Spencer Rattler. Weather: footballdb.com (Fri 3:20 PM ET). Opening lines carried over.",
 "wx_model": {
 "passing_yards": {
 "base": 1.01,
@@ -44,20 +44,18 @@
 }
 }
 },
-"made": "Thu Dec 31, 6:54 PM ET",
+"made": "Fri Jan 1, 6:53 PM ET",
 "rows": [
 {
-"market": "Rushing yards",
-"game": "Justice Hill (BAL)",
-"pick": "Over 37.5",
-"line": 37.5,
-"proj": "55.7",
-"gap": 18.2,
-"z": 0.43,
-"prob": 66.7,
-"games": 15,
-"wx_adj": 6.7,
-"note": "Weather adds 7% to the projection for a cold (low 30s) night, which historically nudges rushing totals up. Baltimore's inactives include CBs Marlon Humphrey and Chidobe Awuzie and S Kyle Hamilton; LT Ronnie Stanley was ruled out and Jacoby Brissett starts for Lamar Jackson. No news found on a change in Hill's role. Line from FanDuel via Yahoo Sports (Wed)."
+"market": "Total",
+"game": "PHI @ SF",
+"pick": "Over 38.5",
+"line": 38.5,
+"proj": "45.5 points",
+"gap": 7.0,
+"z": 0.52,
+"prob": 69.7,
+"note": "The total has fallen from 46.5 to 38.5 as San Francisco ruled out Christian McCaffrey (kidney), Mike Evans, Deebo Samuel and G Dominick Puni, and Philadelphia ruled out WR DeVonta Smith, LT Jordan Mailata and CBs Quinyon Mitchell and Kenny Moore (DT Jalen Carter doubtful). Our number doesn't account for that many skill-position absences, so the gap likely overstates the Over."
 },
 {
 "market": "Total",
@@ -68,7 +66,7 @@
 "gap": 5.2,
 "z": 0.38,
 "prob": 64.9,
-"note": "Tommy DeVito is expected to start again for New England with Drake Maye (fibula) not practicing. The forecast is clear and cold (upper 20s, wind near 8-10 mph) for Sunday night; the total has held at 38.5."
+"note": "Tommy DeVito (chest) is questionable but expected to start for New England with Drake Maye out; Behren Morton is the backup. Forecast: clear, 29 F (feels like 19) with a 10 mph north wind. The total has held at 38.5."
 },
 {
 "market": "Spread",
@@ -81,20 +79,20 @@
 "gap": 4.6,
 "z": 0.35,
 "prob": 63.7,
-"note": "Jacksonville ruled out WR Brian Thomas Jr. (hamstring) and G Wyatt Milum, with CB Travis Hunter and S Jessie Bates questionable; Washington is without Terry McLaurin and Treylon Burks, and both starting safeties (Percy Butler, Quan Martin) are out. The Thomas news cuts against the Jacksonville side."
+"note": "Jacksonville is without WR Brian Thomas Jr. and G Wyatt Milum, with CB Travis Hunter and S Jessie Bates questionable; Washington is without Terry McLaurin, Treylon Burks and safeties Quan Martin and Percy Butler, and Stefon Diggs (illness) is questionable. Sports Betting Dime reports sharp money on Washington below 7, which cuts against the Jacksonville side."
 },
 {
-"market": "Spread",
-"game": "LV @ ARI",
-"qbs": "Fernando Mendoza vs Carson Beck",
-"qb_adj": -1.0,
-"pick": "ARI +5.5",
-"line": 5.5,
-"proj": "LV by 1.1",
-"gap": 4.4,
-"z": 0.33,
-"prob": 62.6,
-"note": "Carson Beck stays at quarterback for Arizona; Las Vegas is drawing roughly three-quarters of spread bets (RotoWire/BetMGM). No new injury news found that explains the gap."
+"market": "Passing yards",
+"game": "Jayden Daniels (WAS)",
+"pick": "Under 206.5",
+"line": 206.5,
+"proj": "180.9",
+"gap": 25.6,
+"z": 0.35,
+"prob": 63.5,
+"games": 13,
+"wx_adj": 0.0,
+"note": "Washington's receiving corps is thin: Terry McLaurin and Treylon Burks are out and Stefon Diggs (illness) is questionable, which supports the Under. Clear, 62 F and a 5 mph wind in Jacksonville, so no weather adjustment. Line from Bleacher Nation (Wed)."
 },
 {
 "market": "Spread",
@@ -107,29 +105,7 @@
 "gap": 4.1,
 "z": 0.31,
 "prob": 60.1,
-"note": "Drake London was upgraded to a full practice Thursday and Bijan Robinson practiced fully again, so Atlanta looks close to full strength; Kyle Pitts (foot) was limited. Spencer Rattler starts for New Orleans. The line has ticked from NO -3 to -2.5."
-},
-{
-"market": "Total",
-"game": "BUF @ MIA",
-"pick": "Over 43.5",
-"line": 43.5,
-"proj": "47.7 points",
-"gap": 4.2,
-"z": 0.31,
-"prob": 62.2,
-"note": "Buffalo's DJ Moore, Dalton Kincaid and Dawson Knox did not practice Thursday, which thins Josh Allen's targets; Kyle McCord starts for Miami. Clear and low 70s."
-},
-{
-"market": "Total",
-"game": "PHI @ SF",
-"pick": "Over 41.5",
-"line": 41.5,
-"proj": "45.5 points",
-"gap": 4.0,
-"z": 0.3,
-"prob": 61.6,
-"note": "The weather picture is mixed: Thursday's footballdb forecast shows only drizzle and light wind, after earlier forecasts called for steady rain and gusty wind. Tanner McKee starts for Philadelphia; Deebo Samuel and Mike Evans are questionable. The total has bounced from 40.5 to 41.5."
+"note": "Spencer Rattler starts for New Orleans with Tyler Shough on IR. Bijan Robinson and Drake London practiced fully Friday and carry no designation; Kyle Pitts (foot) was limited but also has none. Atlanta's DL Zach Harrison is out. Line steady at NO -2.5."
 },
 {
 "market": "Total",
@@ -140,7 +116,7 @@
 "gap": 4.0,
 "z": 0.29,
 "prob": 61.5,
-"note": "Both teams eliminated; indoor game. About 79% of total bets are on the under (RotoWire/BetMGM), yet the total has risen from 42.5 to 46.5. No news found."
+"note": "Arizona ruled out backup QB Kedon Slovis, so Carson Beck starts; OL Jedrick Wills and CB Denzel Burke are out. Las Vegas has Maxx Crosby questionable and RB Mike Washington Jr. and TE Ian Thomas out. Indoors; about 96% of total money is on the Over, yet the total has held at 46.5."
 },
 {
 "market": "Total",
@@ -151,7 +127,7 @@
 "gap": 3.8,
 "z": 0.28,
 "prob": 60.9,
-"note": "Kansas City ruled out WR Xavier Worthy; the Chargers ruled out OT Isaiah World and LB Daiyan Henley, and WR Tre' Harris is questionable. Indoors at SoFi."
+"note": "Kansas City ruled out K Harrison Butker (personal) and WR Xavier Worthy, which could cost points on field goals and extra points. The Chargers are without OT Isaiah World and LB Daiyan Henley. Indoors at SoFi; total 43.5 (BetMGM 44.5)."
 },
 {
 "market": "Total",
@@ -162,7 +138,55 @@
 "gap": 3.8,
 "z": 0.28,
 "prob": 60.9,
-"note": "Davante Adams (hamstring) is unlikely to play and Puka Nacua is out; Tampa Bay expects to be without RB Bucky Irving. Clear and near 70 in Tampa."
+"note": "The Rams ruled out Davante Adams and OLB Myles Garrett and are without Puka Nacua; Tampa Bay ruled out RB Bucky Irving, C Graham Barton and CB Jacob Parrish. The absences on both offenses cut against the Over. Clear, 68 F, light wind."
+},
+{
+"market": "Spread",
+"game": "BUF @ MIA",
+"qbs": "Josh Allen vs Kyle McCord",
+"qb_adj": -3.4,
+"pick": "MIA +16.5",
+"line": 16.5,
+"proj": "BUF by 13.2",
+"gap": 3.3,
+"z": 0.25,
+"prob": 60.0,
+"note": "Buffalo ruled out WR DJ Moore and TE Dawson Knox, and Dalton Kincaid is questionable; Kyle McCord starts for Miami, with OT Jarrett Kingston out. Buffalo moved back up to -16.5, away from our projection."
+},
+{
+"market": "Spread",
+"game": "LV @ ARI",
+"qbs": "Fernando Mendoza vs Carson Beck",
+"qb_adj": -1.0,
+"pick": "ARI +4.5",
+"line": 4.5,
+"proj": "LV by 1.1",
+"gap": 3.4,
+"z": 0.25,
+"prob": 60.0,
+"note": "Carson Beck starts for Arizona (Kedon Slovis out, chest). Las Vegas has Maxx Crosby and S Jeremy Chinn questionable. The line came down from -5.5 to -4.5, toward our projection, even with about 82% of money on the Raiders."
+},
+{
+"market": "Total",
+"game": "BUF @ MIA",
+"pick": "Over 44.5",
+"line": 44.5,
+"proj": "47.7 points",
+"gap": 3.2,
+"z": 0.24,
+"prob": 59.4
+},
+{
+"market": "Rushing yards",
+"game": "Jacory Croskey-Merritt (WAS)",
+"pick": "Over 45.5",
+"line": 45.5,
+"proj": "55.2",
+"gap": 9.7,
+"z": 0.24,
+"prob": 59.3,
+"games": 11,
+"wx_adj": 0.0
 },
 {
 "market": "Total",
@@ -211,40 +235,16 @@
 "prob": 59.0
 },
 {
-"market": "Spread",
-"game": "BUF @ MIA",
-"qbs": "Josh Allen vs Kyle McCord",
-"qb_adj": -3.4,
-"pick": "MIA +15.5",
-"line": 15.5,
-"proj": "BUF by 13.2",
-"gap": 2.3,
-"z": 0.17,
-"prob": 57.2
-},
-{
-"market": "Spread",
-"game": "MIN @ NYJ",
-"qbs": "Kirk Cousins vs Cade Klubnik",
-"qb_adj": -0.3,
-"pick": "NYJ +4.5",
-"line": 4.5,
-"proj": "MIN by 2.3",
-"gap": 2.2,
-"z": 0.17,
-"prob": 56.6
-},
-{
-"market": "Spread",
-"game": "PHI @ SF",
-"qbs": "Tanner McKee vs Brock Purdy",
-"qb_adj": 3.6,
-"pick": "PHI +16.5",
-"line": 16.5,
-"proj": "SF by 14.3",
-"gap": 2.2,
-"z": 0.17,
-"prob": 56.9
+"market": "Rushing yards",
+"game": "Bhayshul Tuten (JAX)",
+"pick": "Over 49.5",
+"line": 49.5,
+"proj": "56.9",
+"gap": 7.4,
+"z": 0.18,
+"prob": 57.1,
+"games": 13,
+"wx_adj": 0.0
 },
 {
 "market": "Spread",
@@ -301,6 +301,18 @@
 "prob": 54.4
 },
 {
+"market": "Passing yards",
+"game": "Trevor Lawrence (JAX)",
+"pick": "Over 233.5",
+"line": 233.5,
+"proj": "242.9",
+"gap": 9.4,
+"z": 0.11,
+"prob": 54.3,
+"games": 14,
+"wx_adj": 0.0
+},
+{
 "market": "Total",
 "game": "WAS @ JAX",
 "pick": "Over 43.5",
@@ -309,6 +321,30 @@
 "gap": 1.2,
 "z": 0.09,
 "prob": 53.6
+},
+{
+"market": "Spread",
+"game": "MIN @ NYJ",
+"qbs": "Kirk Cousins vs Cade Klubnik",
+"qb_adj": -0.3,
+"pick": "NYJ +3.5",
+"line": 3.5,
+"proj": "MIN by 2.3",
+"gap": 1.2,
+"z": 0.09,
+"prob": 53.5
+},
+{
+"market": "Spread",
+"game": "PHI @ SF",
+"qbs": "Tanner McKee vs Brock Purdy",
+"qb_adj": 3.6,
+"pick": "PHI +15.5",
+"line": 15.5,
+"proj": "SF by 14.3",
+"gap": 1.2,
+"z": 0.09,
+"prob": 54.0
 },
 {
 "market": "Total",
@@ -321,16 +357,28 @@
 "prob": 52.8
 },
 {
-"market": "Spread",
-"game": "BAL @ CIN",
-"qbs": "Jacoby Brissett vs Joe Burrow",
-"qb_adj": 4.7,
-"pick": "BAL +10.5",
-"line": 10.5,
-"proj": "CIN by 9.9",
-"gap": 0.6,
-"z": 0.04,
-"prob": 53.0
+"market": "Rushing yards",
+"game": "Jayden Daniels (WAS)",
+"pick": "Under 29.5",
+"line": 29.5,
+"proj": "27.6",
+"gap": 1.9,
+"z": 0.07,
+"prob": 52.8,
+"games": 13,
+"wx_adj": 0.0
+},
+{
+"market": "Rushing yards",
+"game": "Trevor Lawrence (JAX)",
+"pick": "Over 12.5",
+"line": 12.5,
+"proj": "14.0",
+"gap": 1.5,
+"z": 0.07,
+"prob": 52.7,
+"games": 14,
+"wx_adj": 0.0
 },
 {
 "market": "Spread",
@@ -355,16 +403,6 @@
 "gap": 0.5,
 "z": 0.04,
 "prob": 54.0
-},
-{
-"market": "Total",
-"game": "BAL @ CIN",
-"pick": "Over 51.5",
-"line": 51.5,
-"proj": "52.0 points",
-"gap": 0.5,
-"z": 0.03,
-"prob": 51.4
 },
 {
 "market": "Total",
@@ -399,18 +437,6 @@
 "prob": 52.5
 },
 {
-"market": "Receiving yards",
-"game": "Tee Higgins (CIN)",
-"pick": "Under 67.5",
-"line": 67.5,
-"proj": "66.0",
-"gap": 1.5,
-"z": 0.03,
-"prob": 51.3,
-"games": 13,
-"wx_adj": -4.9
-},
-{
 "market": "Spread",
 "game": "DEN @ NE",
 "qbs": "Bo Nix vs Tommy DeVito",
@@ -434,38 +460,29 @@
 }
 ],
 "stories": {
-"BAL @ CIN": "Thursday night (New Year's Eve). Cincinnati (10-5) clinches the AFC North with a win over Baltimore; Joe Burrow and RB Chase Brown are cleared, while CB Dax Hill, G Dalton Risner and DEs Shemar Stewart and Cedric Johnson are among the Bengals' inactives. Baltimore (5-9-1) is eliminated, Jacoby Brissett starts for Lamar Jackson, and S Kyle Hamilton, CBs Marlon Humphrey and Chidobe Awuzie and LT Ronnie Stanley are out. The Bengals won the first meeting 35-13; cloudy and low 30s at kickoff.",
-"WAS @ JAX": "Saturday 4:30 p.m. ET. Jacksonville (11-4) has won the AFC South and is tied with Denver at 11-4 in the race for the No. 2 seed, but WR Brian Thomas Jr. (hamstring) is out. Washington (7-7-1) needs a win and a Giants loss to stay alive in the NFC East; Terry McLaurin is out for the season, Treylon Burks won't play and both starting safeties are out.",
-"KC @ LAC": "Saturday 8 p.m. ET, indoors at SoFi. Kansas City (10-5) clinches a playoff spot with a win and trails Denver (11-4) by a game in the AFC West; WR Xavier Worthy has been ruled out. The Chargers (3-12) are eliminated and will be without OT Isaiah World and LB Daiyan Henley.",
-"NO @ ATL": "NFC South rivals, both eliminated. New Orleans (5-10) will be without QB Tyler Shough (shoulder), so Spencer Rattler starts. Atlanta (4-11) got Bijan Robinson back to full practice, and Drake London was upgraded to full on Thursday after his concussion.",
-"SEA @ CAR": "Seattle (10-5) holds the NFC's No. 7 seed and clinches a playoff spot with a win; San Francisco (13-2) has already won the NFC West. Carolina (9-6) has already won the NFC South and holds the NFC's No. 3 seed after the Giants lost. Seahawks RB Zach Charbonnet (concussion) is hoping to return.",
-"IND @ CLE": "Cleveland (8-7) sits one spot out of the AFC playoffs, behind New England on a tiebreaker, and likely needs to win out; CB Tyson Campbell is the only Brown expected to miss the game. Indianapolis (4-11) is eliminated and lost LT Bernhard Raimann (hip) for the season; Anthony Richardson is expected to play through elbow and pectoral injuries. Clear and upper 30s in Cleveland.",
-"NYG @ DAL": "The Giants (8-6-1) hold the NFC's No. 4 seed; a win plus a Washington loss clinches the NFC East. J.J. McCarthy (fractured right thumb) did not practice, so Jameis Winston starts. Dallas (5-10) is eliminated; CeeDee Lamb (concussion) did not practice Thursday, and TEs Jake Ferguson and Luke Schoonmaker and WR Jonathan Mingo are on IR.",
-"BUF @ MIA": "Buffalo (13-2) clinches the AFC's No. 1 seed and a first-round bye with a win. WR DJ Moore and TEs Dalton Kincaid and Dawson Knox did not practice Thursday. Miami (1-14) turns to Kyle McCord after Malik Willis's season-ending core muscle surgery; De'Von Achane is out for the season.",
-"MIN @ NYJ": "Minnesota (10-5) clinches a playoff spot with a win; the Vikings waived veteran QB Carson Wentz on Thursday. The Jets (6-9) say Geno Smith (low-grade MCL sprain) starts if healthy; he was limited Wednesday and Thursday, and rookie Cade Klubnik is next up. Clear and upper 30s forecast.",
-"LA @ TB": "The Rams (8-7) lost 20-13 at Seattle and are a long shot for a wild card. Davante Adams (hamstring) is unlikely to play and Puka Nacua is on IR. Tampa Bay (6-9) is eliminated, expects to be without RB Bucky Irving and put S Antoine Winfield Jr. and LB Josiah Trotter on injured reserve.",
-"PIT @ TEN": "Pittsburgh (8-6-1) holds the AFC's No. 6 seed and turns to rookie Drew Allar after Will Howard's four-interception day; Mason Rudolph (hamstring) is not practicing. Tennessee (3-12) is eliminated; WR Carnell Tate (ankle) and CB Cordale Flott (concussion) did not practice Thursday.",
-"LV @ ARI": "Both teams are eliminated. Las Vegas (6-9) beat Tennessee 16-10 behind rookie Fernando Mendoza; RB Mike Washington Jr. and TE Ian Thomas are in concussion protocol. Arizona (4-11) keeps Carson Beck at quarterback after a 41-16 loss at New Orleans.",
-"DET @ CHI": "For the NFC North title: Detroit (12-3) and Chicago (12-3) are level, and the winner at Soldier Field clinches the division. Jahmyr Gibbs and Amon-Ra St. Brown are healthy for Detroit, while the Bears are without RB Kyle Monangai and had CB Kyler Gordon, OT Darnell Wright and G Jonah Jackson miss Thursday's practice. Cloudy and about 40 with a 12 mph wind.",
-"PHI @ SF": "San Francisco (13-2) leads Chicago and Detroit by a game for the NFC's No. 1 seed. Philadelphia (4-11) is eliminated and put QB Joe Milton III and RB Saquon Barkley on injured reserve, so Tanner McKee starts. 49ers WRs Deebo Samuel (shoulder) and Mike Evans (Achilles) are questionable; rain is possible, though Thursday's forecasts disagree on how much.",
-"DEN @ NE": "Sunday night. Denver (11-4) leads the AFC West by a game over Kansas City and is tied with Jacksonville for the No. 2 seed. New England (8-7) holds the AFC's No. 7 seed on a tiebreaker over Cleveland; Drake Maye (fibula) won't practice this week, so Tommy DeVito is expected to start. Clear and upper 20s forecast.",
-"HOU @ GB": "Monday night. Green Bay (8-7) is ninth in the NFC and needs wins plus help for a wild card; TE Tucker Kraft and WR Jayden Reed are out. Houston (6-9) is eliminated. Around 40 degrees with a chance of rain."
+"WAS @ JAX": "Saturday 4:30 p.m. ET. Jacksonville (11-4) has won the AFC South and is tied with Denver at 11-4 for the No. 2 seed, but WR Brian Thomas Jr. (hamstring) and G Wyatt Milum are out and CB Travis Hunter and S Jessie Bates are questionable. Washington (7-7-1) needs a win and a Giants loss to stay alive in the NFC East; Terry McLaurin and Treylon Burks are out, both starting safeties are out and Stefon Diggs (illness) is questionable. Clear and low 60s.",
+"KC @ LAC": "Saturday 8 p.m. ET, indoors at SoFi. Kansas City (10-5) clinches a playoff spot with a win and trails Denver (11-4) by a game in the AFC West; a Chiefs loss gives the Broncos the division. K Harrison Butker and DT Bryson Eason are out for personal reasons, along with WR Xavier Worthy. The Chargers (3-12) are eliminated and without OT Isaiah World and LB Daiyan Henley.",
+"NO @ ATL": "NFC South rivals, both eliminated. New Orleans (5-10) starts Spencer Rattler with Tyler Shough on IR. Atlanta (4-11) has Bijan Robinson and Drake London back at full practice with no designation; DL Zach Harrison is out.",
+"SEA @ CAR": "Seattle (10-5) holds the NFC's No. 7 seed and clinches a playoff spot with a win; LB DeMarcus Lawrence and CB Josh Jobe are out, while RB Zach Charbonnet carries no designation after his concussion. Carolina (9-6) has won the NFC South and holds the No. 3 seed; TE Darren Waller and G Damien Lewis are out and CB Jaycee Horn is questionable.",
+"IND @ CLE": "Cleveland (8-7) sits one spot out of the AFC playoffs, behind New England on a tiebreaker; a Browns loss plus a Patriots win clinches New England a spot. CB Tyson Campbell is out and S Grant Delpit is questionable. Indianapolis (4-11) is eliminated and without LT Bernhard Raimann and WR Alec Pierce. Clear and upper 30s.",
+"NYG @ DAL": "The Giants (8-6-1) hold the NFC's No. 4 seed; a win plus a Washington loss clinches the NFC East. J.J. McCarthy (fractured thumb) is out, so Jameis Winston starts, and OL Francis Mauigoa is out. Dallas (5-10) is eliminated; CeeDee Lamb (concussion) is doubtful and TE Jake Ferguson is on IR.",
+"BUF @ MIA": "Buffalo (13-2) clinches the AFC's No. 1 seed and a first-round bye with a win. WR DJ Moore and TE Dawson Knox are out and TE Dalton Kincaid is questionable. Miami (1-14) starts Kyle McCord with Malik Willis and De'Von Achane out for the season. Clear, low 70s.",
+"MIN @ NYJ": "Minnesota (10-5) clinches a playoff spot with a win; OLB Kyle Van Noy is out and LT Christian Darrisaw is questionable. The Jets (6-9) list Geno Smith (low-grade MCL sprain) as questionable after limited practices all week; Aaron Glenn won't name a starter until game time, and rookie Cade Klubnik is next up. Clear, mid-30s, 9 mph wind.",
+"LA @ TB": "The Rams (8-7) are a long shot for a wild card and will be without Davante Adams, Puka Nacua and OLB Myles Garrett. Tampa Bay (6-9) is eliminated and without RB Bucky Irving, C Graham Barton, CB Jacob Parrish and S Antoine Winfield Jr. Clear, upper 60s.",
+"PIT @ TEN": "Pittsburgh (8-6-1) holds the AFC's No. 6 seed and clinches a playoff spot with a win plus a Patriots or Browns loss. Rookie Drew Allar starts; Mason Rudolph (hamstring) is out. Tennessee (3-12) is eliminated and ruled out WR Carnell Tate and CB Cor'Dale Flott.",
+"LV @ ARI": "Both teams are eliminated. Las Vegas (6-9) starts rookie Fernando Mendoza, with Maxx Crosby questionable and RB Mike Washington Jr. and TE Ian Thomas out. Arizona (4-11) starts Carson Beck; backup Kedon Slovis (chest), OL Jedrick Wills and CB Denzel Burke are out.",
+"DET @ CHI": "For the NFC North title: Detroit (12-3) and Chicago (12-3) are level, and the winner at Soldier Field clinches the division. The Lions ruled out safeties Brian Branch and Kerby Joseph and OT Kelvin Beachum; Jahmyr Gibbs is questionable but expected to play. The Bears ruled out CB Kyler Gordon and RB Kyle Monangai, with RT Darnell Wright questionable. Cloudy, about 40, 13 mph wind.",
+"PHI @ SF": "San Francisco (13-2) leads Chicago and Detroit by a game for the NFC's No. 1 seed but ruled out Christian McCaffrey (kidney), Mike Evans, Deebo Samuel, G Dominick Puni and DE Mykel Williams. Philadelphia (4-11) is eliminated and starts Tanner McKee; WR DeVonta Smith, LT Jordan Mailata and CBs Quinyon Mitchell and Kenny Moore are out and DT Jalen Carter is doubtful. 35% chance of rain, mid-50s.",
+"DEN @ NE": "Sunday night. Denver (11-4) has clinched a playoff spot and leads Kansas City by a game in the AFC West; it is tied with Jacksonville for the No. 2 seed. New England (8-7) holds the No. 7 seed and clinches with a win plus a Cleveland loss. Tommy DeVito (chest) is questionable but expected to start with Drake Maye out. Clear, 29 F, 10 mph wind.",
+"HOU @ GB": "Monday night. Green Bay (8-7) is ninth in the NFC and needs wins plus help for a wild card; TE Tucker Kraft and WR Jayden Reed are out. Houston (6-9) is eliminated. Cloudy, low 40s, 11 mph south wind."
 },
 "moves": {
-"BAL @ CIN": {
-"so": -7.0,
-"sn": -10.5,
-"to": 50.5,
-"tn": 51.5,
-"read": "Cincinnati has held at -10.5 into kickoff after climbing from -7, well past the key number 7, on Baltimore's long injury list (Hamilton, Humphrey, Awuzie, Stanley) and Lamar Jackson's absence. About 65% of bets and 71% of money are on the Bengals, so this looks like injury news plus public money; it sits just past our projection (CIN by 9.9).",
-"early": -7
-},
 "WAS @ JAX": {
 "so": -7.5,
 "sn": -6.5,
 "to": 46.5,
 "tn": 43.5,
-"read": "Jacksonville came down from -7.5 through 7 to -6.5 and has held there; the total has fallen 3 points from 46.5 to 43.5, likely reflecting Washington's thin receiving corps without Terry McLaurin. The spread move went away from our projection (JAX by 11.1).",
+"read": "Jacksonville has held at -6.5 after dropping from -7.5 through the key number 7; Sports Betting Dime attributes that to sharp money on Washington, and the total is down 3 to 43.5 on injuries. The spread move went away from our projection (JAX by 11.1).",
 "early": -7.5
 },
 "KC @ LAC": {
@@ -473,7 +490,7 @@
 "sn": 7.5,
 "to": 45.5,
 "tn": 43.5,
-"read": "The spread is back at the 7.5 opener after Borgata reported respected money on the Chargers at +8. The total fell 2 points to 43.5, toward our projection (39.7). Our projection: KC by 5.0.",
+"read": "Kansas City is at -7.5 at most books (some -7) after respected money on the Chargers at +8; the total fell 2 to 43.5 with Harrison Butker and Xavier Worthy out. The total move is toward our projection (39.7).",
 "early": 7.5
 },
 "NO @ ATL": {
@@ -481,7 +498,7 @@
 "sn": 2.5,
 "to": 44.5,
 "tn": 45.5,
-"read": "New Orleans has slipped from -3 back to -2.5, off the key number 3, and the total rose a point to 45.5 as Drake London was upgraded to a full practice and Bijan Robinson stayed full. Atlanta's health likely explains it; the move is toward our projection (ATL by 1.6).",
+"read": "Steady at New Orleans -2.5, off the key number 3, with the total up a point to 45.5 as Atlanta's Bijan Robinson and Drake London are cleared. About 65% of bets are on the Saints but 59% of money is on Atlanta, which usually points to bigger bettors on the Falcons; that's toward our projection (ATL by 1.6).",
 "early": -1
 },
 "SEA @ CAR": {
@@ -489,7 +506,7 @@
 "sn": 3.5,
 "to": 46.5,
 "tn": 45.5,
-"read": "Seattle is back up to -3.5 after touching -3, so books didn't want to sit on the key number; that usually means some Seahawks money at -3. The bounce moved toward our projection (SEA by 4.1). Sunny, light wind forecast.",
+"read": "No change at Seattle -3.5; books have kept it just above the key number 3. The total is a point under the opener. Our projection: SEA by 4.1.",
 "early": 3.5
 },
 "IND @ CLE": {
@@ -497,7 +514,7 @@
 "sn": -6.5,
 "to": 40.5,
 "tn": 41.5,
-"read": "Cleveland has swung back from -4.5 to -6.5, past its -6 opener, with roughly 71% of bets and 77% of money on the Browns. The Browns' injury report cleared up (only CB Tyson Campbell expected out) and Indianapolis lost LT Bernhard Raimann, which likely explains the rebound; it moved away from our projection (CLE by 3.9).",
+"read": "Cleveland has held at -6.5 with about 70% of bets and 84% of money on the Browns, likely public money plus Indianapolis losing LT Bernhard Raimann. It sits away from our projection (CLE by 3.9).",
 "early": -5
 },
 "NYG @ DAL": {
@@ -505,23 +522,23 @@
 "sn": -3.0,
 "to": 52.5,
 "tn": 53.5,
-"read": "Dallas went from -2.5 to -3.5 on J.J. McCarthy's fractured thumb and has now settled back on the key number 3, likely some Giants money at +3.5 with CeeDee Lamb still in concussion protocol. Our projection (DAL by 3.4) sits right around the current number.",
+"read": "Dallas is on the key number 3 after touching -3.5 on J.J. McCarthy's injury; CeeDee Lamb is now doubtful, which may keep it from rising. Our projection (DAL by 3.4) sits right at the number.",
 "early": -2
 },
 "BUF @ MIA": {
 "so": 15.5,
-"sn": 15.5,
+"sn": 16.5,
 "to": 46.5,
-"tn": 43.5,
-"read": "Buffalo has come back down from -16.5 to -15.5 at DraftKings (some books still -17) as WR DJ Moore and TEs Dalton Kincaid and Dawson Knox missed Thursday's practice. The dip moved toward our projection (BUF by 13.2).",
+"tn": 44.5,
+"read": "Buffalo went back up from -15.5 to -16.5 even after DJ Moore and Dawson Knox were ruled out, with about 72% of money on the Bills; the total ticked up a point to 44.5. The spread move went away from our projection (BUF by 13.2).",
 "early": 15.5
 },
 "MIN @ NYJ": {
 "so": 4.5,
-"sn": 4.5,
+"sn": 3.5,
 "to": 39.5,
 "tn": 38.5,
-"read": "The spread is steady at the 4.5 opener; the total dipped from 39.5 to 37.5 and has ticked back to 38.5 with Geno Smith limited at practice. Our projection: MIN by 2.3, total 38.5.",
+"read": "Minnesota dropped from -4.5 to -3.5, toward the key number 3, as Geno Smith stayed questionable and the Jets kept the QB decision open. The move is toward our projection (MIN by 2.3); if Smith is ruled in, it could drop further.",
 "early": 3.5
 },
 "LA @ TB": {
@@ -529,7 +546,7 @@
 "sn": 3.5,
 "to": 40.5,
 "tn": 40.5,
-"read": "No change from the 3.5 opener at most books (BetMGM touched -4). Davante Adams being unlikely and Bucky Irving doubtful roughly offset. Our projection: LA by 2.0.",
+"read": "Still at the 3.5 opener; the Rams ruling out Davante Adams and Myles Garrett and Tampa Bay losing Bucky Irving and Graham Barton roughly offset. Our projection: LA by 2.0.",
 "early": 4.5
 },
 "PIT @ TEN": {
@@ -537,15 +554,15 @@
 "sn": 2.5,
 "to": 38.5,
 "tn": 38.5,
-"read": "Pittsburgh dipped from -2.5 to -1.5 as the Drew Allar switch sank in, then went back to -2.5, likely as Titans WR Carnell Tate missed practice; the total is back at the 38.5 opener. The rebound moved toward our projection (PIT by 3.0).",
+"read": "Pittsburgh is at -2.5 (some books -3) after dipping to -1.5 on the Drew Allar news; Carnell Tate and Cor'Dale Flott being ruled out likely helped the rebound. Our projection (PIT by 3.0) is close to the number.",
 "early": 1.5
 },
 "LV @ ARI": {
 "so": 4.5,
-"sn": 5.5,
+"sn": 4.5,
 "to": 46.5,
 "tn": 46.5,
-"read": "Las Vegas went from -4.5 to -5.5 (some books -6) with about 74% of bets and 79% of money on the Raiders, so this looks like public money rather than news. The move went away from our projection (LV by 1.1).",
+"read": "Las Vegas came back down from -5.5 to -4.5 even with about 68% of bets and 82% of money on the Raiders, which usually signals some sharp money on Arizona. That's toward our projection (LV by 1.1).",
 "early": 3
 },
 "DET @ CHI": {
@@ -553,15 +570,15 @@
 "sn": -5.5,
 "to": 51.5,
 "tn": 49.5,
-"read": "Chicago has held at -5.5 after moving from -3.5, through 4 and off the key number 3, even though about 77% of bets and 80% of money are on Detroit; a move against lopsided public money usually signals sharp action on the Bears. Gibbs and St. Brown look fine, so injuries don't explain it. The move went away from our projection (CHI by 2.8).",
+"read": "Chicago has held at -5.5 after moving from -3.5 through 4, even with about 83% of bets and 88% of money on Detroit; a move against lopsided public betting usually signals sharp money on the Bears. Detroit ruling out safeties Brian Branch and Kerby Joseph may also explain it. The move went away from our projection (CHI by 2.8).",
 "early": -3.5
 },
 "PHI @ SF": {
 "so": -17.5,
-"sn": -16.5,
+"sn": -15.5,
 "to": 46.5,
-"tn": 41.5,
-"read": "The spread is steady at -16.5 after coming down from -17.5. The total ticked back up from 40.5 to 41.5, likely because Thursday's forecast softened from steady rain and gusty wind to possible drizzle; it's still 5 points under the 46.5 opener after Philadelphia's IR moves. The spread move is toward our projection (SF by 14.3).",
+"tn": 38.5,
+"read": "San Francisco slipped a point to -15.5 and the total crashed from 41.5 to 38.5 (46.5 at open) after the 49ers ruled out Christian McCaffrey, Mike Evans and Deebo Samuel; Sports Betting Dime reports sharp Under money. The spread move is toward our projection (SF by 14.3); the total moved away from ours (45.5).",
 "early": -16.5
 },
 "DEN @ NE": {
@@ -569,7 +586,7 @@
 "sn": 2.5,
 "to": 38.5,
 "tn": 38.5,
-"read": "Denver has slipped from -3.5 to -2.5, off the key number 3, even with Tommy DeVito starting; New England has only 38% of bets but 54% of money, which usually means bigger bettors on the Patriots. That's toward our projection (DEN by 2.6).",
+"read": "Denver has held at -2.5, off the key number 3, with bigger bettors on New England; Tommy DeVito (chest) being questionable hasn't moved it. That's toward our projection (DEN by 2.6).",
 "early": 3
 },
 "HOU @ GB": {
@@ -577,7 +594,7 @@
 "sn": -3.5,
 "to": 45.5,
 "tn": 41.5,
-"read": "Green Bay came down from -4.5 to -3.5 and the total fell from 45.5 to 41.5, with books reporting little action so far. The spread move went toward our projection (GB by 1.2).",
+"read": "Green Bay has held at -3.5 after coming down from -4.5, and the total has stayed at 41.5 after falling 4; books read this as a run-heavy game. The spread move went toward our projection (GB by 1.2).",
 "early": -4.5
 }
 }
