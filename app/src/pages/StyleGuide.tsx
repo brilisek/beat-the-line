@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { LeagueFile } from '../types';
-import { GameCard } from '../components/GameCard';
+import { GameCard, bestPick } from '../components/GameCard';
 import { PropRow, ResultRow } from '../components/Rows';
 import { ChanceBar, LeagueBadge, LineMove, RatingTag, StatTile, WeatherChip } from '../components/parts';
 import { RATING_CUTOFFS } from '../lib/format';
@@ -26,8 +26,9 @@ export function StyleGuide() {
   }, []);
   useEffect(() => { theme === 'auto' ? delete document.documentElement.dataset.theme : (document.documentElement.dataset.theme = theme); }, [theme]);
 
-  const topNfl = nfl ? [...nfl.games].sort((a, b) => Math.max(b.model.spreadPick.chance, b.model.totalPick.chance) - Math.max(a.model.spreadPick.chance, a.model.totalPick.chance)).slice(0, 2) : [];
-  const topCfb = cfb ? cfb.games.slice(0, 2) : [];
+  // Every game, both leagues, strongest pick first — the same order the Today tab will use.
+  const all = [...(nfl ? nfl.games.map(g => ({ f: nfl, g })) : []), ...(cfb ? cfb.games.map(g => ({ f: cfb, g })) : [])]
+    .sort((a, b) => bestPick(b.f, b.g).chance - bestPick(a.f, a.g).chance);
 
   return (
     <>
@@ -45,10 +46,9 @@ export function StyleGuide() {
       <main className="wrap">
         <section className="sg">
           <h2>Game cards</h2>
-          <p className="mute">One card for both leagues. The model's side and total, each with its chance and rating; the line move; the story and injuries one tap away. An orange border marks a game with a 55%+ pick.</p>
-          <div className="grid-cards">
-            {nfl && topNfl.map(g => <GameCard key={g.id} file={nfl} game={g} />)}
-            {cfb && topCfb.map(g => <GameCard key={g.id} file={cfb} game={g} />)}
+          <p className="mute">Two lines per game: the matchup with the current line, then the model's best pick with its chance and rating. Strongest pick first; the colored edge marks Strong (orange) and Solid or Lean (green). Tap a game for the numbers, the line move and weather, or the story and injuries.</p>
+          <div className="gc-list">
+            {all.map(({ f, g }) => <GameCard key={g.id} file={f} game={g} />)}
           </div>
         </section>
 

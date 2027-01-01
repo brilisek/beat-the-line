@@ -448,6 +448,9 @@
     "Team": {
       "additionalProperties": false,
       "properties": {
+        "abbr": {
+          "type": "string"
+        },
         "coach": {
           "type": "string"
         },

@@ -10,6 +10,17 @@ const [src = '.', out = 'public/data'] = process.argv.slice(2);
 const rd = f => { const p = path.join(src, f); return fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : null; };
 const rj = f => { const s = rd(f); return s ? JSON.parse(s) : null; };
 const r1 = x => Math.round(x * 10) / 10;
+// Short labels for college teams whose names are too long for a card line.
+const ABBR = { 'Louisiana Tech': 'LT', 'North Carolina': 'UNC', 'South Carolina': 'SC', 'Ole Miss': 'MISS', 'Notre Dame': 'ND', 'Wake Forest': 'WAKE',
+  'Virginia Tech': 'VT', 'Georgia Tech': 'GT', 'Texas Tech': 'TTU', 'Texas A&M': 'TAMU', 'James Madison': 'JMU', 'Central Michigan': 'CMU',
+  'Western Michigan': 'WMU', 'Eastern Michigan': 'EMU', 'Northern Illinois': 'NIU', 'East Carolina': 'ECU', 'Appalachian State': 'APP', 'Miami (Ohio)': 'M-OH', 'Miami': 'MIA' };
+function abbrOf(name) {
+  if (ABBR[name]) return ABBR[name];
+  const w = name.replace(/[()]/g, '').split(/\s+/);
+  if (w.length === 1) return name.length <= 5 ? name.toUpperCase() : name.slice(0, 4).toUpperCase();
+  if (w[w.length - 1] === 'State') return w.slice(0, -1).map(x => x[0]).join('').toUpperCase() + 'SU';
+  return w.map(x => x[0]).join('').toUpperCase();
+}
 const teamCode = s => slug(s).toUpperCase();
 const slug = s => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const firstSentences = (s, n = 1) => (s || '').split(/(?<=\.)\s+/).slice(0, n).join(' ').trim() || undefined;
@@ -125,7 +136,7 @@ function cfb() {
     for (const [k, t] of Object.entries(D.T || {})) {
       const name = t.n || k, code = useKeyAsCode ? k : teamCode(name);
       key[file][k] = code;
-      teams[code] = { code, name, short: name, record: t.rec, seed: t.seed ?? null, rank: t.rk ?? null, rating: t.r, qb: t.qb, coach: t.coach };
+      teams[code] = { code, name, short: name, abbr: code.length <= 4 ? undefined : abbrOf(name), record: t.rec, seed: t.seed ?? null, rank: t.rk ?? null, rating: t.r, qb: t.qb, coach: t.coach };
     }
   };
   if (bowls) addTeams('bowls', bowls, false);
@@ -161,7 +172,7 @@ function cfb() {
     for (const d of D.done || []) {
       // bowls done rows use team names (an/hn); playoff rows carry codes in a/h.
       const a = d.a ? key[file][d.a] || teamCode(d.an) : teamCode(d.an), h = d.h ? key[file][d.h] || teamCode(d.hn) : teamCode(d.hn);
-      for (const [c, n] of [[a, d.an], [h, d.hn]]) if (!teams[c]) teams[c] = { code: c, name: n || c, short: n || c };
+      for (const [c, n] of [[a, d.an], [h, d.hn]]) if (!teams[c]) teams[c] = { code: c, name: n || c, short: n || c, abbr: c.length <= 4 ? undefined : abbrOf(n || c) };
       const [event, round] = (d.lab || '').split(' · ');
       const homePick = (d.pcov ?? 50) >= 50, overPick = (d.pover ?? 50) >= 50;
       const hm = d.sh - d.sa, pts = d.sh + d.sa;

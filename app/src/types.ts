@@ -45,6 +45,7 @@ export interface Team {
   code: string;
   name: string;          // "Chicago Bears", "Georgia"
   short: string;         // "Bears", "Georgia" — used on cards
+  abbr?: string;         // 2–5 letters for tight spots ("OKLA", "NDSU"); NFL uses the code
   record?: string;       // "11-4"
   conf?: string;         // "NFC", "SEC"
   seed?: number | null;  // playoff seed

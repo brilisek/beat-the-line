@@ -21,6 +21,7 @@
    "code": "VIRGINIA-TECH",
    "name": "Virginia Tech",
    "short": "Virginia Tech",
+   "abbr": "VT",
    "record": "6-6",
    "seed": null,
    "rank": null,
@@ -42,6 +43,7 @@
    "code": "ARIZONA",
    "name": "Arizona",
    "short": "Arizona",
+   "abbr": "ARIZ",
    "record": "9-3",
    "seed": null,
    "rank": 16,
@@ -52,6 +54,7 @@
    "code": "EAST-CAROLINA",
    "name": "East Carolina",
    "short": "East Carolina",
+   "abbr": "ECU",
    "record": "7-5",
    "seed": null,
    "rank": null,
@@ -63,6 +66,7 @@
    "code": "SOUTH-CAROLINA",
    "name": "South Carolina",
    "short": "South Carolina",
+   "abbr": "SC",
    "record": "6-6",
    "seed": null,
    "rank": null,
@@ -74,6 +78,7 @@
    "code": "CLEMSON",
    "name": "Clemson",
    "short": "Clemson",
+   "abbr": "CLEM",
    "record": "8-4",
    "seed": null,
    "rank": null,
@@ -85,6 +90,7 @@
    "code": "OKLAHOMA-STATE",
    "name": "Oklahoma State",
    "short": "Oklahoma State",
+   "abbr": "OSU",
    "record": "8-4",
    "seed": null,
    "rank": null,
@@ -96,6 +102,7 @@
    "code": "HOUSTON",
    "name": "Houston",
    "short": "Houston",
+   "abbr": "HOUS",
    "record": "9-3",
    "seed": null,
    "rank": 18,
@@ -107,6 +114,7 @@
    "code": "OREGON",
    "name": "Oregon",
    "short": "Oregon",
+   "abbr": "OREG",
    "record": "8-4",
    "seed": null,
    "rank": 17,
@@ -118,6 +126,7 @@
    "code": "LOUISVILLE",
    "name": "Louisville",
    "short": "Louisville",
+   "abbr": "LOUI",
    "record": "8-4",
    "seed": null,
    "rank": null,
@@ -128,6 +137,7 @@
    "code": "AUBURN",
    "name": "Auburn",
    "short": "Auburn",
+   "abbr": "AUBU",
    "record": "8-4",
    "seed": null,
    "rank": 23,
@@ -138,6 +148,7 @@
    "code": "PENN-STATE",
    "name": "Penn State",
    "short": "Penn State",
+   "abbr": "PSU",
    "record": "7-5",
    "seed": null,
    "rank": null,
@@ -149,6 +160,7 @@
    "code": "KENTUCKY",
    "name": "Kentucky",
    "short": "Kentucky",
+   "abbr": "KENT",
    "record": "8-4",
    "seed": null,
    "rank": 24,
@@ -159,6 +171,7 @@
    "code": "FLORIDA",
    "name": "Florida",
    "short": "Florida",
+   "abbr": "FLOR",
    "record": "8-4",
    "seed": null,
    "rank": 19,
@@ -169,6 +182,7 @@
    "code": "NEBRASKA",
    "name": "Nebraska",
    "short": "Nebraska",
+   "abbr": "NEBR",
    "record": "7-5",
    "seed": null,
    "rank": null,
@@ -211,6 +225,7 @@
    "code": "OLE-MISS",
    "name": "Ole Miss",
    "short": "Ole Miss",
+   "abbr": "MISS",
    "record": "8-4",
    "seed": null,
    "rank": 21,
@@ -222,6 +237,7 @@
    "code": "BAYLOR",
    "name": "Baylor",
    "short": "Baylor",
+   "abbr": "BAYL",
    "record": "6-6",
    "seed": null,
    "rank": null,
@@ -233,6 +249,7 @@
    "code": "MISSOURI",
    "name": "Missouri",
    "short": "Missouri",
+   "abbr": "MISS",
    "record": "7-5",
    "seed": null,
    "rank": null,
@@ -244,6 +261,7 @@
    "code": "OKLAHOMA",
    "name": "Oklahoma",
    "short": "Oklahoma",
+   "abbr": "OKLA",
    "record": "8-4",
    "seed": null,
    "rank": 14,
@@ -255,6 +273,7 @@
    "code": "WISCONSIN",
    "name": "Wisconsin",
    "short": "Wisconsin",
+   "abbr": "WISC",
    "record": "8-4",
    "seed": null,
    "rank": 25,
@@ -266,6 +285,7 @@
    "code": "MEMPHIS",
    "name": "Memphis",
    "short": "Memphis",
+   "abbr": "MEMP",
    "record": "8-4",
    "seed": null,
    "rank": null,
@@ -277,6 +297,7 @@
    "code": "LOUISIANA-TECH",
    "name": "Louisiana Tech",
    "short": "Louisiana Tech",
+   "abbr": "LT",
    "record": "9-4",
    "seed": null,
    "rank": null,
@@ -298,6 +319,7 @@
    "code": "NORTH-DAKOTA-STATE",
    "name": "North Dakota State",
    "short": "North Dakota State",
+   "abbr": "NDSU",
    "record": "10-3",
    "seed": null,
    "rank": null,
@@ -308,6 +330,7 @@
    "code": "IOWA-STATE",
    "name": "Iowa State",
    "short": "Iowa State",
+   "abbr": "ISU",
    "record": "6-6",
    "seed": null,
    "rank": null,
@@ -416,112 +439,134 @@
   "KENNESAW-STATE": {
    "code": "KENNESAW-STATE",
    "name": "Kennesaw State",
-   "short": "Kennesaw State"
+   "short": "Kennesaw State",
+   "abbr": "KSU"
   },
   "TULSA": {
    "code": "TULSA",
    "name": "Tulsa",
-   "short": "Tulsa"
+   "short": "Tulsa",
+   "abbr": "TULSA"
   },
   "BUFFALO": {
    "code": "BUFFALO",
    "name": "Buffalo",
-   "short": "Buffalo"
+   "short": "Buffalo",
+   "abbr": "BUFF"
   },
   "NORTH-TEXAS": {
    "code": "NORTH-TEXAS",
    "name": "North Texas",
-   "short": "North Texas"
+   "short": "North Texas",
+   "abbr": "NT"
   },
   "SOUTH-ALABAMA": {
    "code": "SOUTH-ALABAMA",
    "name": "South Alabama",
-   "short": "South Alabama"
+   "short": "South Alabama",
+   "abbr": "SA"
   },
   "FRESNO-STATE": {
    "code": "FRESNO-STATE",
    "name": "Fresno State",
-   "short": "Fresno State"
+   "short": "Fresno State",
+   "abbr": "FSU"
   },
   "UCONN": {
    "code": "UCONN",
    "name": "UConn",
-   "short": "UConn"
+   "short": "UConn",
+   "abbr": "UCONN"
   },
   "FLORIDA-ATLANTIC": {
    "code": "FLORIDA-ATLANTIC",
    "name": "Florida Atlantic",
-   "short": "Florida Atlantic"
+   "short": "Florida Atlantic",
+   "abbr": "FA"
   },
   "ALABAMA": {
    "code": "ALABAMA",
    "name": "Alabama",
-   "short": "Alabama"
+   "short": "Alabama",
+   "abbr": "ALAB"
   },
   "CINCINNATI": {
    "code": "CINCINNATI",
    "name": "Cincinnati",
-   "short": "Cincinnati"
+   "short": "Cincinnati",
+   "abbr": "CINC"
   },
   "APPALACHIAN-STATE": {
    "code": "APPALACHIAN-STATE",
    "name": "Appalachian State",
-   "short": "Appalachian State"
+   "short": "Appalachian State",
+   "abbr": "APP"
   },
   "MIDDLE-TENNESSEE": {
    "code": "MIDDLE-TENNESSEE",
    "name": "Middle Tennessee",
-   "short": "Middle Tennessee"
+   "short": "Middle Tennessee",
+   "abbr": "MT"
   },
   "WESTERN-MICHIGAN": {
    "code": "WESTERN-MICHIGAN",
    "name": "Western Michigan",
-   "short": "Western Michigan"
+   "short": "Western Michigan",
+   "abbr": "WMU"
   },
   "TEXAS-STATE": {
    "code": "TEXAS-STATE",
    "name": "Texas State",
-   "short": "Texas State"
+   "short": "Texas State",
+   "abbr": "TSU"
   },
   "MIAMI-OHIO": {
    "code": "MIAMI-OHIO",
    "name": "Miami (Ohio)",
-   "short": "Miami (Ohio)"
+   "short": "Miami (Ohio)",
+   "abbr": "M-OH"
   },
   "DELAWARE": {
    "code": "DELAWARE",
    "name": "Delaware",
-   "short": "Delaware"
+   "short": "Delaware",
+   "abbr": "DELA"
   },
   "TOLEDO": {
    "code": "TOLEDO",
    "name": "Toledo",
-   "short": "Toledo"
+   "short": "Toledo",
+   "abbr": "TOLE"
   },
   "GEORGIA-SOUTHERN": {
    "code": "GEORGIA-SOUTHERN",
    "name": "Georgia Southern",
-   "short": "Georgia Southern"
+   "short": "Georgia Southern",
+   "abbr": "GS"
   },
   "ARIZONA-STATE": {
    "code": "ARIZONA-STATE",
    "name": "Arizona State",
-   "short": "Arizona State"
+   "short": "Arizona State",
+   "abbr": "ASU"
   },
   "WASHINGTON": {
    "code": "WASHINGTON",
    "name": "Washington",
-   "short": "Washington"
+   "short": "Washington",
+   "abbr": "WASH"
   },
   "JACKSONVILLE-STATE": {
    "code": "JACKSONVILLE-STATE",
    "name": "Jacksonville State",
-   "short": "Jacksonville State"
+   "short": "Jacksonville State",
+   "abbr": "JSU"
   },
   "LOUISIANA": {
    "code": "LOUISIANA",
    "name": "Louisiana",
-   "short": "Louisiana"
+   "short": "Louisiana",
+   "abbr": "LOUI"
   },
   "UTSA": {
    "code": "UTSA",
@@ -531,42 +576,50 @@
   "AIR-FORCE": {
    "code": "AIR-FORCE",
    "name": "Air Force",
-   "short": "Air Force"
+   "short": "Air Force",
+   "abbr": "AF"
   },
   "STANFORD": {
    "code": "STANFORD",
    "name": "Stanford",
-   "short": "Stanford"
+   "short": "Stanford",
+   "abbr": "STAN"
   },
   "OREGON-STATE": {
    "code": "OREGON-STATE",
    "name": "Oregon State",
-   "short": "Oregon State"
+   "short": "Oregon State",
+   "abbr": "OSU"
   },
   "LIBERTY": {
    "code": "LIBERTY",
    "name": "Liberty",
-   "short": "Liberty"
+   "short": "Liberty",
+   "abbr": "LIBE"
   },
   "NEW-MEXICO": {
    "code": "NEW-MEXICO",
    "name": "New Mexico",
-   "short": "New Mexico"
+   "short": "New Mexico",
+   "abbr": "NM"
   },
   "WYOMING": {
    "code": "WYOMING",
    "name": "Wyoming",
-   "short": "Wyoming"
+   "short": "Wyoming",
+   "abbr": "WYOM"
   },
   "TULANE": {
    "code": "TULANE",
    "name": "Tulane",
-   "short": "Tulane"
+   "short": "Tulane",
+   "abbr": "TULA"
   },
   "SAN-DIEGO-STATE": {
    "code": "SAN-DIEGO-STATE",
    "name": "San Diego State",
-   "short": "San Diego State"
+   "short": "San Diego State",
+   "abbr": "SDSU"
   },
   "UNLV": {
    "code": "UNLV",
@@ -576,47 +629,56 @@
   "VIRGINIA": {
    "code": "VIRGINIA",
    "name": "Virginia",
-   "short": "Virginia"
+   "short": "Virginia",
+   "abbr": "VIRG"
   },
   "NORTHWESTERN": {
    "code": "NORTHWESTERN",
    "name": "Northwestern",
-   "short": "Northwestern"
+   "short": "Northwestern",
+   "abbr": "NORT"
   },
   "JAMES-MADISON": {
    "code": "JAMES-MADISON",
    "name": "James Madison",
-   "short": "James Madison"
+   "short": "James Madison",
+   "abbr": "JMU"
   },
   "PITTSBURGH": {
    "code": "PITTSBURGH",
    "name": "Pittsburgh",
-   "short": "Pittsburgh"
+   "short": "Pittsburgh",
+   "abbr": "PITT"
   },
   "ILLINOIS": {
    "code": "ILLINOIS",
    "name": "Illinois",
-   "short": "Illinois"
+   "short": "Illinois",
+   "abbr": "ILLI"
   },
   "NORTH-CAROLINA": {
    "code": "NORTH-CAROLINA",
    "name": "North Carolina",
-   "short": "North Carolina"
+   "short": "North Carolina",
+   "abbr": "UNC"
   },
   "MARSHALL": {
    "code": "MARSHALL",
    "name": "Marshall",
-   "short": "Marshall"
+   "short": "Marshall",
+   "abbr": "MARS"
   },
   "CENTRAL-MICHIGAN": {
    "code": "CENTRAL-MICHIGAN",
    "name": "Central Michigan",
-   "short": "Central Michigan"
+   "short": "Central Michigan",
+   "abbr": "CMU"
   },
   "MINNESOTA": {
    "code": "MINNESOTA",
    "name": "Minnesota",
-   "short": "Minnesota"
+   "short": "Minnesota",
+   "abbr": "MINN"
   },
   "UCF": {
    "code": "UCF",
@@ -626,22 +688,26 @@
   "INDIANA": {
    "code": "INDIANA",
    "name": "Indiana",
-   "short": "Indiana"
+   "short": "Indiana",
+   "abbr": "INDI"
   },
   "TENNESSEE": {
    "code": "TENNESSEE",
    "name": "Tennessee",
-   "short": "Tennessee"
+   "short": "Tennessee",
+   "abbr": "TENN"
   },
   "BOISE-STATE": {
    "code": "BOISE-STATE",
    "name": "Boise State",
-   "short": "Boise State"
+   "short": "Boise State",
+   "abbr": "BSU"
   },
   "TEXAS-TECH": {
    "code": "TEXAS-TECH",
    "name": "Texas Tech",
-   "short": "Texas Tech"
+   "short": "Texas Tech",
+   "abbr": "TTU"
   }
  },
  "games": [

@@ -69,3 +69,27 @@
   .row .tag { grid-column: 2; grid-row: 1; align-self: start; }
   .row .chance { grid-column: 1 / -1; grid-row: 2; }
 }
+
+/* Compact game card: two lines closed, three sections open */
+.gc-list { display: grid; gap: var(--s2); }
+.gc { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.gc-strong { border-left-color: var(--accent); }
+.gc-solid, .gc-lean { border-left-color: var(--good); }
+.gc-sum { display: grid; gap: 6px; width: 100%; text-align: left; background: none; border: 0; border-radius: 0; padding: var(--s3) var(--s4); font-weight: 400; min-height: 0; }
+.gc-l1, .gc-l2 { display: flex; align-items: center; gap: var(--s2); }
+.gc-teams { font: 700 var(--t-lg)/1.1 var(--font-display); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gc-when { white-space: nowrap; }
+.gc-lines { margin-left: auto; flex: none; white-space: nowrap; color: var(--mute); }
+.gc-pick { font-weight: 600; }
+.gc-chance { margin-left: auto; font: 700 var(--t-lg)/1 var(--font-display); }
+.gc-pass .gc-pick, .gc-pass .gc-chance { color: var(--mute); font-weight: 500; }
+.gc-chev { color: var(--mute); transition: transform .15s; }
+.gc.is-open .gc-chev { transform: rotate(180deg); }
+.gc-body { padding: 0 var(--s4) var(--s4); border-top: 1px solid var(--line); }
+.seg-sm { display: flex; gap: 4px; padding: var(--s3) 0; overflow-x: auto; }
+.seg-sm button { min-height: 36px; padding: 0 var(--s3); font-size: var(--t-sm); border-radius: var(--radius-pill); background: transparent; white-space: nowrap; }
+.seg-sm button[aria-selected="true"] { background: var(--field); color: var(--field-ink); border-color: var(--field); }
+.gc-sec { display: grid; gap: var(--s2); }
+.gc-sec p { margin: 0; }
+.kv { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: var(--t-sm); }
+@media (max-width: 420px) { .gc-when { display: none; } }

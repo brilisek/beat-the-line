@@ -5,6 +5,7 @@ import type { Game, LeagueFile, Rating, Team } from '../types';
  *  Change the cutoffs here and every card, list and tag follows. */
 export const RATING_CUTOFFS: [Rating, number][] = [['Strong', 60], ['Solid', 57], ['Lean', 55]];
 export function rating(chance: number): Rating {
+  chance = Math.round(chance);   // rate what the viewer sees (54.6 shows as 55% and rates as 55%)
   for (const [r, min] of RATING_CUTOFFS) if (chance >= min) return r;
   return 'Pass';
 }
@@ -26,6 +27,8 @@ export function kickoff(iso: string, now = new Date()): string {
   return `${day} ${d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
 }
 
+/** Shortest label for a team: abbreviation, else a code of 4 letters or fewer, else the short name. */
+export const abbr = (t: Team) => t.abbr || (t.code.length <= 4 ? t.code : t.short);
 export const team = (f: LeagueFile, code: string): Team => f.teams[code] || { code, name: code, short: code };
 
 /** The model's side pick as text: "JAX −6.5". */
