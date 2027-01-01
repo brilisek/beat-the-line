@@ -1,0 +1,13 @@
+// Cloudflare Workers config for the new Beat the line app (the app lives in app/).
+// `wrangler deploy` builds the app first (build.command), then uploads app/dist plus app/worker.js.
+{
+  "name": "beat-the-line",
+  "main": "app/worker.js",
+  "compatibility_date": "2026-12-01",
+  "build": { "command": "cd app && npm ci && npm run build" },
+  "assets": { "directory": "app/dist", "binding": "ASSETS" },
+  // Keep variables set in the dashboard (ADMIN_EMAILS) when deploying.
+  "keep_vars": true
+  // Squares database: add once it exists, e.g.
+  // "d1_databases": [{ "binding": "DB", "database_name": "btl-squares", "database_id": "<id from the dashboard>" }]
+}

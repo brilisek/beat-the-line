@@ -46,10 +46,9 @@ Conventions that matter:
 - **Live** (`#/live`): today's games from ESPN's public scoreboard, refreshed every minute while games are on. For the chosen game: score, my projected final and total (with the score-only version), win chance, how the pregame lines look now, a table to type Hard Rock's live odds (break-even vs my chance, rated on the app's one scale and only above Pass if the score-alone projection agrees), team stats, board props and player stats. Math in `src/lib/live.ts`, feed in `src/lib/espn.ts`. Where ESPN can't be reached (inside Claude's preview), the page asks for the score instead.
 - **Record** (`#/record`): the model's graded picks for either league or both — spreads, 55%+ picks, totals, win rate by how sure the model was, NFL by week, and the latest results.
 
-## Hosting on Cloudflare Pages
+## Hosting on Cloudflare (Workers)
 
-- Project settings: production branch `main`, root directory `app`, build command `npm run build`, output directory `dist`.
-- Every build first runs `prebuild`: it converts the live site's data files (one folder up, kept current by the scheduled refreshes) into `public/data/*.json` and validates them. If validation fails the build stops and the last good version stays up.
-- So each refresh push to `main` redeploys the app with fresh numbers within a minute or two.
-- `functions/` holds the squares pool API (Pages Functions + D1, binding `DB`; env `ADMIN_EMAILS`). `public/squares.html` is its page.
-- Sign-in: Cloudflare Access (Zero Trust) in front of the site, one email per person. The private Me tab (step 4) reads the signed-in email from the `Cf-Access-Authenticated-User-Email` header.
+- `wrangler.jsonc` in the repo root is the config. `npx wrangler deploy` (what Cloudflare's Git build runs) first builds the app (`cd app && npm ci && npm run build`), then uploads `app/dist` as static files with `app/worker.js` in front.
+- Every build runs `prebuild`: it converts the live site's data files (kept current by the scheduled refreshes) into `public/data/*.json` and validates them. If validation fails the build stops and the last good version stays up. So each refresh push to `main` redeploys with fresh numbers.
+- `app/worker.js` sends `/api/*` to the squares pool API (`functions/api/[[route]].js`, D1 binding `DB`, variable `ADMIN_EMAILS`; `keep_vars` keeps dashboard variables). Add the D1 database id to `wrangler.jsonc` once the database exists.
+- Sign-in: Cloudflare Access (Zero Trust) in front of the workers.dev address, one email per person. The private Me tab (step 4) reads the signed-in email from the `Cf-Access-Authenticated-User-Email` header.

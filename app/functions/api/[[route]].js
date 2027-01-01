@@ -91,7 +91,7 @@ async function sync(db, b, force) {
 }
 
 export async function onRequest({ request, env, params }) {
-  if (!env.DB) return err('Database not connected yet: bind a D1 database named DB to this Pages project.', 500);
+  if (!env.DB) return err('Squares database not connected yet: add the D1 binding named DB.', 500);
   const db = env.DB; await init(db);
   const me = who(request, env);
   if (!me.email) return err('Not signed in. This page must sit behind Cloudflare Access.', 401);
