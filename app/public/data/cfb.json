@@ -1,0 +1,2890 @@
+{
+ "schema": "btl/1",
+ "league": "cfb",
+ "season": 2026,
+ "label": "Bowls & Playoff",
+ "updated": "2027-01-01T18:20:00.000Z",
+ "sources": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): Cotton in progress; Peach held Georgia -17.5 / 49.5 (Covers 8:05 AM ET, TheSpread 50); Rose total 44 -> 43.5, Texas -3.5 held (Covers 8:07 AM ET, Particle); Pasadena rain/flood watch, game on (SI). Jan 1 10:20 AM ET check (scheduled 10:13 AM run): no games final since last run (Cotton kicks noon ET); lines held on a quick check (freddywills 7:14 AM ET consensus; FOX Sports Peach -17.5 / 50.5); no new QB or availability news (Hawk Central, Yahoo viewer's guide); Rose Bowl rain forecast firmed to 100% (SI), game on as scheduled.",
+ "teams": {
+  "ARMY": {
+   "code": "ARMY",
+   "name": "Army",
+   "short": "Army",
+   "record": "6-5",
+   "seed": null,
+   "rank": null,
+   "rating": -1.8,
+   "qb": "Cale Hellums starts (option)",
+   "coach": "OC Cody Worley hired by Furman"
+  },
+  "VIRGINIA-TECH": {
+   "code": "VIRGINIA-TECH",
+   "name": "Virginia Tech",
+   "short": "Virginia Tech",
+   "record": "6-6",
+   "seed": null,
+   "rank": null,
+   "rating": -0.4,
+   "qb": "Ethan Grunkemeyer starts",
+   "coach": "James Franklin; DC Brent Pry fired, Midget calling defense on interim basis; Franklin says many little-used players will get snaps (Dec 26)"
+  },
+  "DUKE": {
+   "code": "DUKE",
+   "name": "Duke",
+   "short": "Duke",
+   "record": "7-5",
+   "seed": null,
+   "rank": null,
+   "rating": 6.6,
+   "qb": "Dan Mahan (RS Fr.) expected to make first career start; Walker Eget out (finger surgery)"
+  },
+  "ARIZONA": {
+   "code": "ARIZONA",
+   "name": "Arizona",
+   "short": "Arizona",
+   "record": "9-3",
+   "seed": null,
+   "rank": 16,
+   "rating": 17.8,
+   "qb": "Noah Fifita starts (3,705 yds, 29 TD, 6 INT); possibly final game"
+  },
+  "EAST-CAROLINA": {
+   "code": "EAST-CAROLINA",
+   "name": "East Carolina",
+   "short": "East Carolina",
+   "record": "7-5",
+   "seed": null,
+   "rank": null,
+   "rating": -4.7,
+   "qb": "Mitch Griffis starts (970 yds; started earlier this season). Emory Williams (1,240 yds) entered the transfer portal Dec 23 mid-bowl practice, OUT",
+   "coach": "OC Jordan Davis fired; DC Jordon Hankins hired by Georgia Tech"
+  },
+  "SOUTH-CAROLINA": {
+   "code": "SOUTH-CAROLINA",
+   "name": "South Carolina",
+   "short": "South Carolina",
+   "record": "6-6",
+   "seed": null,
+   "rank": null,
+   "rating": 8.5,
+   "qb": "LaNorris Sellers plays (2,312 yds, 18 TD; team-high 777 rush yds); returning in 2027",
+   "coach": "Shane Beamer"
+  },
+  "CLEMSON": {
+   "code": "CLEMSON",
+   "name": "Clemson",
+   "short": "Clemson",
+   "record": "8-4",
+   "seed": null,
+   "rank": null,
+   "rating": 2.6,
+   "qb": "Walk-on Trent Pearman starts (447 yds, 2 TD); says his right ankle feels 'great' (Dec 26). Tait Reynolds out (meniscus); Christopher Vizzina in portal",
+   "coach": "Dabo Swinney"
+  },
+  "OKLAHOMA-STATE": {
+   "code": "OKLAHOMA-STATE",
+   "name": "Oklahoma State",
+   "short": "Oklahoma State",
+   "record": "8-4",
+   "seed": null,
+   "rank": null,
+   "rating": 14.1,
+   "qb": "Freshman Broderick Vehrs expected to start (105 yds); Drew Mestemaker (3,926 yds, 39 TD) opted out",
+   "coach": "OC Sean Brophy hired by Arizona State"
+  },
+  "HOUSTON": {
+   "code": "HOUSTON",
+   "name": "Houston",
+   "short": "Houston",
+   "record": "9-3",
+   "seed": null,
+   "rank": 18,
+   "rating": 13.2,
+   "qb": "Five-star freshman Keisean Henderson starts; Conner Weigman (shoulder) ruled out (Dec 27)",
+   "coach": "OC Slade Nagle hired by Florida State; QB coach Shawn Bell promoted to OC"
+  },
+  "OREGON": {
+   "code": "OREGON",
+   "name": "Oregon",
+   "short": "Oregon",
+   "record": "8-4",
+   "seed": null,
+   "rank": 17,
+   "rating": 19.3,
+   "qb": "Dylan Raiola starts (took over after Dante Moore's Week 4 injury); Moore out",
+   "coach": "OC Drew Mehringer fired in Oct (Jay Johnson interim OC); Northwestern OC Chip Kelly hired by Oregon"
+  },
+  "LOUISVILLE": {
+   "code": "LOUISVILLE",
+   "name": "Louisville",
+   "short": "Louisville",
+   "record": "8-4",
+   "seed": null,
+   "rank": null,
+   "rating": 17.2,
+   "qb": "Davin Wydner (42 yds) or Briggs Cherry (24 yds); Lincoln Kienholz OUT (leg, finale)"
+  },
+  "AUBURN": {
+   "code": "AUBURN",
+   "name": "Auburn",
+   "short": "Auburn",
+   "record": "8-4",
+   "seed": null,
+   "rank": 23,
+   "rating": 10.6,
+   "qb": "Byrum Brown starts (2,169 pass, 16 TD; 771 rush, 11 TD)"
+  },
+  "PENN-STATE": {
+   "code": "PENN-STATE",
+   "name": "Penn State",
+   "short": "Penn State",
+   "record": "7-5",
+   "seed": null,
+   "rank": null,
+   "rating": 11.1,
+   "qb": "Rocco Becht starts (2,635 yds, 21 TD, 6 INT)",
+   "coach": "Matt Campbell (first season)"
+  },
+  "KENTUCKY": {
+   "code": "KENTUCKY",
+   "name": "Kentucky",
+   "short": "Kentucky",
+   "record": "8-4",
+   "seed": null,
+   "rank": 24,
+   "rating": 6.8,
+   "qb": "True freshman Matt Ponatoski makes his first career start (no snaps this season); Kenny Minchey (2,572 yds, 16 TD, 4 INT) not playing, entering the transfer portal (On3/Yahoo, Dec 29)"
+  },
+  "FLORIDA": {
+   "code": "FLORIDA",
+   "name": "Florida",
+   "short": "Florida",
+   "record": "8-4",
+   "seed": null,
+   "rank": 19,
+   "rating": 10,
+   "qb": "Aaron Philo (returning 2027); Trammel Jones also played"
+  },
+  "NEBRASKA": {
+   "code": "NEBRASKA",
+   "name": "Nebraska",
+   "short": "Nebraska",
+   "record": "7-5",
+   "seed": null,
+   "rank": null,
+   "rating": 12.9,
+   "qb": "Anthony Colandrea starts (returning 2027)",
+   "coach": "Matt Rhule; OC Dana Holgorsen fired, QB coach Glenn Thomas interim OC"
+  },
+  "SMU": {
+   "code": "SMU",
+   "name": "SMU",
+   "short": "SMU",
+   "record": "7-5",
+   "seed": null,
+   "rank": null,
+   "rating": 7.7,
+   "qb": "Kevin Jennings (3,514 yds, 28 TD) questionable (ankle); Ty Hawkins starts if he can't"
+  },
+  "UCLA": {
+   "code": "UCLA",
+   "name": "UCLA",
+   "short": "UCLA",
+   "record": "10-3",
+   "seed": null,
+   "rank": 15,
+   "rating": 15.5,
+   "qb": "Ty Dieffenbach starts (1,771 yds, 10 TD, 8 INT); Nico Iamaleava out (knee, since Week 7)"
+  },
+  "USC": {
+   "code": "USC",
+   "name": "USC",
+   "short": "USC",
+   "record": "9-3",
+   "seed": null,
+   "rank": 12,
+   "rating": 17.7,
+   "qb": "Jayden Maiava starts (3,251 yds, 25 TD, 9 INT)",
+   "coach": "OC/QB coach Luke Huard hired by Purdue"
+  },
+  "OLE-MISS": {
+   "code": "OLE-MISS",
+   "name": "Ole Miss",
+   "short": "Ole Miss",
+   "record": "8-4",
+   "seed": null,
+   "rank": 21,
+   "rating": 17.6,
+   "qb": "Trinidad Chambliss starts (3,090 pass, 26 TD; 8 rush TD)",
+   "coach": "OC John David Baker hired by Baylor"
+  },
+  "BAYLOR": {
+   "code": "BAYLOR",
+   "name": "Baylor",
+   "short": "Baylor",
+   "record": "6-6",
+   "seed": null,
+   "rank": null,
+   "rating": 8.7,
+   "qb": "Nate Bennett expected to start (581 yds, 6 TD, 75.8%); DJ Lagway (2,561 yds, 19 total TD) in portal",
+   "coach": "Interim HC Joe Klanderman (DC) since Week 9 after Dave Aranda fired; Jeff Traylor hired as next HC; OC Jake Spavital hired by Arkansas"
+  },
+  "MISSOURI": {
+   "code": "MISSOURI",
+   "name": "Missouri",
+   "short": "Missouri",
+   "record": "7-5",
+   "seed": null,
+   "rank": null,
+   "rating": 10.3,
+   "qb": "Matt Zollers starts, confirmed by Eli Drinkwitz Dec 29 (96 yds this season); Austin Simmons (3,078 yds, 28 TD) opted out",
+   "coach": "OC Chip Lindsey hired by UL Monroe"
+  },
+  "OKLAHOMA": {
+   "code": "OKLAHOMA",
+   "name": "Oklahoma",
+   "short": "Oklahoma",
+   "record": "8-4",
+   "seed": null,
+   "rank": 14,
+   "rating": 10,
+   "qb": "John Mateer starts",
+   "coach": "Brent Venables; Jason Witten (interim OC since Week 10) named permanent OC after Ben Arbuckle fired"
+  },
+  "WISCONSIN": {
+   "code": "WISCONSIN",
+   "name": "Wisconsin",
+   "short": "Wisconsin",
+   "record": "8-4",
+   "seed": null,
+   "rank": 25,
+   "rating": 13.9,
+   "qb": "Colton Joseph starts (Old Dominion transfer)",
+   "coach": "Luke Fickell"
+  },
+  "MEMPHIS": {
+   "code": "MEMPHIS",
+   "name": "Memphis",
+   "short": "Memphis",
+   "record": "8-4",
+   "seed": null,
+   "rank": null,
+   "rating": 8.8,
+   "qb": "Air Noland expected to start (83 yds; ex-Ohio State/South Carolina); Marcus Stokes (3,307 yds, 35 total TD) in portal",
+   "coach": "DC Lance Guidry and STC Tim Conner fired"
+  },
+  "LOUISIANA-TECH": {
+   "code": "LOUISIANA-TECH",
+   "name": "Louisiana Tech",
+   "short": "Louisiana Tech",
+   "record": "9-4",
+   "seed": null,
+   "rank": null,
+   "rating": 1.1,
+   "qb": "Jackson Bradley expected to start (3 pass yds this season); Blake Baker (2,418 yds, 26 TD) and Trey Kuku both in portal",
+   "coach": "HC Sonny Cumbie hired by New Mexico; interim coach for bowl (name not confirmed)"
+  },
+  "OHIO": {
+   "code": "OHIO",
+   "name": "Ohio",
+   "short": "Ohio",
+   "record": "8-4",
+   "seed": null,
+   "rank": null,
+   "rating": -1.6,
+   "qb": "Levi Davis expected if Nick Poulos (1,366 pass, 400 rush, 14 TD; hurt vs Toledo in finale) can't go"
+  },
+  "NORTH-DAKOTA-STATE": {
+   "code": "NORTH-DAKOTA-STATE",
+   "name": "North Dakota State",
+   "short": "North Dakota State",
+   "record": "10-3",
+   "seed": null,
+   "rank": null,
+   "rating": 10.3,
+   "qb": "Nathan Hayes starts"
+  },
+  "IOWA-STATE": {
+   "code": "IOWA-STATE",
+   "name": "Iowa State",
+   "short": "Iowa State",
+   "record": "6-6",
+   "seed": null,
+   "rank": null,
+   "rating": -1,
+   "qb": "Jaylen Raynor starts (2,239 yds, 14 TD, 7 INT)"
+  },
+  "LSU": {
+   "code": "LSU",
+   "name": "LSU",
+   "short": "LSU",
+   "record": "7-5",
+   "seed": null,
+   "rank": null,
+   "rating": 20,
+   "qb": "Sam Leavitt starts (3,250 yds, 21 TD, 12 INT)",
+   "coach": "OC Charlie Weis Jr. hired by Alabama; DC Blake Baker hired by Ohio State; STC Joe Houston fired"
+  },
+  "UGA": {
+   "code": "UGA",
+   "name": "Georgia",
+   "short": "Georgia",
+   "record": "12-1",
+   "seed": 1,
+   "rank": null,
+   "rating": 22.1,
+   "qb": "Gunner Stockton (healthy; 2,878 yds, 27 TD, 4 INT)",
+   "coach": "Kirby Smart"
+  },
+  "UTAH": {
+   "code": "UTAH",
+   "name": "Utah",
+   "short": "Utah",
+   "record": "13-0",
+   "seed": 2,
+   "rank": null,
+   "rating": 13.7,
+   "qb": "Devon Dampier (healthy; 3,329 yds, 33 TD, 9 INT)",
+   "coach": "Morgan Scalley (1st season)"
+  },
+  "ND": {
+   "code": "ND",
+   "name": "Notre Dame",
+   "short": "Notre Dame",
+   "record": "11-1",
+   "seed": 3,
+   "rank": null,
+   "rating": 19.9,
+   "qb": "CJ Carr (healthy; 2,966 yds, 27 TD, 4 INT)",
+   "coach": "Marcus Freeman (Bowen, McKinney, Viliamu-Asa, Bryce Young, Greathouse, Flanagan, Will Black all back; two announced portal departures removed from roster)"
+  },
+  "WAKE": {
+   "code": "WAKE",
+   "name": "Wake Forest",
+   "short": "Wake Forest",
+   "record": "12-1",
+   "seed": 4,
+   "rank": null,
+   "rating": 18.9,
+   "qb": "Gio Lopez (Heisman finalist; 3,123 yds, 25 TD, 2 INT) - missed 12/22 practice for a death in the family, since back with the team and not on the CFP availability report. Linked to following OC Rob Ezell to Michigan after the CFP.",
+   "coach": "Justin Kramer (interim; Jake Dickert left for Michigan 12/11, barred from coaching CFP; OC Rob Ezell and DC Scottie Hazelton remain for postseason)"
+  },
+  "TEX": {
+   "code": "TEX",
+   "name": "Texas",
+   "short": "Texas",
+   "record": "11-3",
+   "seed": 5,
+   "rank": null,
+   "rating": 14.2,
+   "qb": "Arch Manning (playing; arm/shoulder issue after SEC title game, said he 'felt fine' vs Boise State: 248 yds, 3 TD)",
+   "coach": "Steve Sarkisian"
+  },
+  "MIA": {
+   "code": "MIA",
+   "name": "Miami",
+   "short": "Miami",
+   "record": "12-2",
+   "seed": 7,
+   "rank": null,
+   "rating": 17.3,
+   "qb": "Darian Mensah (healthy; 4,330 yds, 38 TD, 4 INT)",
+   "coach": "Mario Cristobal"
+  },
+  "BYU": {
+   "code": "BYU",
+   "name": "BYU",
+   "short": "BYU",
+   "record": "11-2",
+   "seed": 8,
+   "rank": null,
+   "rating": 10.2,
+   "qb": "Bear Bachmeier (healthy; 169 pass yds, 3 TD, 73 rush yds vs Indiana)",
+   "coach": "Kalani Sitake"
+  },
+  "IOWA": {
+   "code": "IOWA",
+   "name": "Iowa",
+   "short": "Iowa",
+   "record": "11-2",
+   "seed": 11,
+   "rank": null,
+   "rating": 11.6,
+   "qb": "Hank Brown (healthy; 12/24, 177 yds, TD, INT + rushing TD vs Tennessee)",
+   "coach": "Kirk Ferentz"
+  },
+  "KENNESAW-STATE": {
+   "code": "KENNESAW-STATE",
+   "name": "Kennesaw State",
+   "short": "Kennesaw State"
+  },
+  "TULSA": {
+   "code": "TULSA",
+   "name": "Tulsa",
+   "short": "Tulsa"
+  },
+  "BUFFALO": {
+   "code": "BUFFALO",
+   "name": "Buffalo",
+   "short": "Buffalo"
+  },
+  "NORTH-TEXAS": {
+   "code": "NORTH-TEXAS",
+   "name": "North Texas",
+   "short": "North Texas"
+  },
+  "SOUTH-ALABAMA": {
+   "code": "SOUTH-ALABAMA",
+   "name": "South Alabama",
+   "short": "South Alabama"
+  },
+  "FRESNO-STATE": {
+   "code": "FRESNO-STATE",
+   "name": "Fresno State",
+   "short": "Fresno State"
+  },
+  "UCONN": {
+   "code": "UCONN",
+   "name": "UConn",
+   "short": "UConn"
+  },
+  "FLORIDA-ATLANTIC": {
+   "code": "FLORIDA-ATLANTIC",
+   "name": "Florida Atlantic",
+   "short": "Florida Atlantic"
+  },
+  "ALABAMA": {
+   "code": "ALABAMA",
+   "name": "Alabama",
+   "short": "Alabama"
+  },
+  "CINCINNATI": {
+   "code": "CINCINNATI",
+   "name": "Cincinnati",
+   "short": "Cincinnati"
+  },
+  "APPALACHIAN-STATE": {
+   "code": "APPALACHIAN-STATE",
+   "name": "Appalachian State",
+   "short": "Appalachian State"
+  },
+  "MIDDLE-TENNESSEE": {
+   "code": "MIDDLE-TENNESSEE",
+   "name": "Middle Tennessee",
+   "short": "Middle Tennessee"
+  },
+  "WESTERN-MICHIGAN": {
+   "code": "WESTERN-MICHIGAN",
+   "name": "Western Michigan",
+   "short": "Western Michigan"
+  },
+  "TEXAS-STATE": {
+   "code": "TEXAS-STATE",
+   "name": "Texas State",
+   "short": "Texas State"
+  },
+  "MIAMI-OHIO": {
+   "code": "MIAMI-OHIO",
+   "name": "Miami (Ohio)",
+   "short": "Miami (Ohio)"
+  },
+  "DELAWARE": {
+   "code": "DELAWARE",
+   "name": "Delaware",
+   "short": "Delaware"
+  },
+  "TOLEDO": {
+   "code": "TOLEDO",
+   "name": "Toledo",
+   "short": "Toledo"
+  },
+  "GEORGIA-SOUTHERN": {
+   "code": "GEORGIA-SOUTHERN",
+   "name": "Georgia Southern",
+   "short": "Georgia Southern"
+  },
+  "ARIZONA-STATE": {
+   "code": "ARIZONA-STATE",
+   "name": "Arizona State",
+   "short": "Arizona State"
+  },
+  "WASHINGTON": {
+   "code": "WASHINGTON",
+   "name": "Washington",
+   "short": "Washington"
+  },
+  "JACKSONVILLE-STATE": {
+   "code": "JACKSONVILLE-STATE",
+   "name": "Jacksonville State",
+   "short": "Jacksonville State"
+  },
+  "LOUISIANA": {
+   "code": "LOUISIANA",
+   "name": "Louisiana",
+   "short": "Louisiana"
+  },
+  "UTSA": {
+   "code": "UTSA",
+   "name": "UTSA",
+   "short": "UTSA"
+  },
+  "AIR-FORCE": {
+   "code": "AIR-FORCE",
+   "name": "Air Force",
+   "short": "Air Force"
+  },
+  "STANFORD": {
+   "code": "STANFORD",
+   "name": "Stanford",
+   "short": "Stanford"
+  },
+  "OREGON-STATE": {
+   "code": "OREGON-STATE",
+   "name": "Oregon State",
+   "short": "Oregon State"
+  },
+  "LIBERTY": {
+   "code": "LIBERTY",
+   "name": "Liberty",
+   "short": "Liberty"
+  },
+  "NEW-MEXICO": {
+   "code": "NEW-MEXICO",
+   "name": "New Mexico",
+   "short": "New Mexico"
+  },
+  "WYOMING": {
+   "code": "WYOMING",
+   "name": "Wyoming",
+   "short": "Wyoming"
+  },
+  "TULANE": {
+   "code": "TULANE",
+   "name": "Tulane",
+   "short": "Tulane"
+  },
+  "SAN-DIEGO-STATE": {
+   "code": "SAN-DIEGO-STATE",
+   "name": "San Diego State",
+   "short": "San Diego State"
+  },
+  "UNLV": {
+   "code": "UNLV",
+   "name": "UNLV",
+   "short": "UNLV"
+  },
+  "VIRGINIA": {
+   "code": "VIRGINIA",
+   "name": "Virginia",
+   "short": "Virginia"
+  },
+  "NORTHWESTERN": {
+   "code": "NORTHWESTERN",
+   "name": "Northwestern",
+   "short": "Northwestern"
+  },
+  "JAMES-MADISON": {
+   "code": "JAMES-MADISON",
+   "name": "James Madison",
+   "short": "James Madison"
+  },
+  "PITTSBURGH": {
+   "code": "PITTSBURGH",
+   "name": "Pittsburgh",
+   "short": "Pittsburgh"
+  },
+  "ILLINOIS": {
+   "code": "ILLINOIS",
+   "name": "Illinois",
+   "short": "Illinois"
+  },
+  "NORTH-CAROLINA": {
+   "code": "NORTH-CAROLINA",
+   "name": "North Carolina",
+   "short": "North Carolina"
+  },
+  "MARSHALL": {
+   "code": "MARSHALL",
+   "name": "Marshall",
+   "short": "Marshall"
+  },
+  "CENTRAL-MICHIGAN": {
+   "code": "CENTRAL-MICHIGAN",
+   "name": "Central Michigan",
+   "short": "Central Michigan"
+  },
+  "MINNESOTA": {
+   "code": "MINNESOTA",
+   "name": "Minnesota",
+   "short": "Minnesota"
+  },
+  "UCF": {
+   "code": "UCF",
+   "name": "UCF",
+   "short": "UCF"
+  },
+  "INDIANA": {
+   "code": "INDIANA",
+   "name": "Indiana",
+   "short": "Indiana"
+  },
+  "TENNESSEE": {
+   "code": "TENNESSEE",
+   "name": "Tennessee",
+   "short": "Tennessee"
+  },
+  "BOISE-STATE": {
+   "code": "BOISE-STATE",
+   "name": "Boise State",
+   "short": "Boise State"
+  },
+  "TEXAS-TECH": {
+   "code": "TEXAS-TECH",
+   "name": "Texas Tech",
+   "short": "Texas Tech"
+  }
+ },
+ "games": [
+  {
+   "id": "cfb-2026-cotton",
+   "league": "cfb",
+   "event": "Cotton Bowl",
+   "round": "Quarterfinal",
+   "kickoff": "2027-01-01T17:00:00Z",
+   "venue": "AT&T Stadium, Arlington, TX",
+   "tv": "TNT/truTV/HBO Max",
+   "away": "IOWA",
+   "home": "ND",
+   "neutral": true,
+   "lines": {
+    "spread": -10.5,
+    "total": 44,
+    "spreadOpen": -10.5,
+    "totalOpen": 43.5,
+    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): in progress (kicked noon ET); graded next run"
+   },
+   "model": {
+    "margin": 9.8,
+    "total": 43.5,
+    "coverHome": 48.6,
+    "over": 48.6,
+    "spreadPick": {
+     "team": "IOWA",
+     "line": 10.5,
+     "chance": 51.4
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 44,
+     "chance": 51.4
+    },
+    "gap": 2.6
+   },
+   "weather": {
+    "dome": true,
+    "tempF": 72,
+    "windMph": 0,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Indoors (AT&T Stadium retractable roof, typically closed)"
+   },
+   "rest": {
+    "away": 13,
+    "home": 34
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Kamari Moulton",
+      "pos": "RB",
+      "note": "upper body, season-ending",
+      "status": "Out",
+      "cost": 0,
+      "side": "off"
+     },
+     {
+      "player": "KJ Parker",
+      "pos": "WR",
+      "note": "out on 12/19 report",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "off"
+     },
+     {
+      "player": "Tyler Brown",
+      "pos": "DB",
+      "note": "out on 12/19 report",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Bodey McCaslin",
+      "pos": "OL",
+      "note": "CFP availability report 12/29",
+      "status": "Questionable",
+      "cost": 0.2,
+      "side": "off"
+     },
+     {
+      "player": "Joseph Anderson",
+      "pos": "DE",
+      "note": "CFP availability report 12/29",
+      "status": "Questionable",
+      "cost": 0.2,
+      "side": "def"
+     }
+    ],
+    "home": [
+     {
+      "player": "Madden Faraimo",
+      "pos": "LB",
+      "note": "shoulder",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Cam Herron",
+      "pos": "OL",
+      "note": "shoulder",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     },
+     {
+      "player": "Owen Strebig",
+      "pos": "OL",
+      "note": "knee",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     },
+     {
+      "player": "Ty Washington",
+      "pos": "TE",
+      "note": "knee",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "off"
+     },
+     {
+      "player": "Luke Talich",
+      "pos": "S",
+      "note": "right Achilles, season-ending",
+      "status": "Out",
+      "cost": 0,
+      "side": "def"
+     },
+     {
+      "player": "Brayden Robinson",
+      "pos": "WR",
+      "note": "undisclosed, CFP availability report 12/29",
+      "status": "Questionable",
+      "cost": 0.1,
+      "side": "off"
+     }
+    ]
+   },
+   "story": "Notre Dame (11-1) has been off since a 52-17 win over Syracuse on Nov 28, more than a month off. QB CJ Carr (2,966 yds, 27 TD, 4 INT) leads an offense paired with the nation's No. 1 yardage defense and an FBS-best +18 turnover margin. Iowa (11-2) won its first-ever playoff game 25-24 at Tennessee on a late Hank Brown 17-yard TD run after blowing a 16-0 lead; its defense allows an FBS-low 12.7 ppg. First meeting since 1968 and Iowa's first Cotton Bowl.",
+   "moveRead": "Line dropped a half to a full point toward Iowa despite ~80% of tickets and nearly all DK handle on Notre Dame - a reverse move suggesting respected money on the double-digit dog in a low-total, defense-first game. No injury news drove it; ND actually got healthier (Bowen, McKinney and others back).",
+   "betting": "DraftKings splits 12/20: Notre Dame 80% of spread bets and 98% of handle, yet line moved toward Iowa (-10.5 to -9.5/-10). ML: ND 71% bets/52% money.",
+   "next": "Fiesta Bowl winner (Utah/Miami) in the Allstate Sugar Bowl semifinal, Fri Jan 15, 2027, 7:30 PM ET, New Orleans (ABC/ESPN)"
+  },
+  {
+   "id": "cfb-2026-peach",
+   "league": "cfb",
+   "event": "Peach Bowl",
+   "round": "Quarterfinal",
+   "kickoff": "2027-01-01T21:00:00Z",
+   "venue": "Mercedes-Benz Stadium, Atlanta, GA",
+   "tv": "ABC/ESPN",
+   "away": "BYU",
+   "home": "UGA",
+   "neutral": false,
+   "lines": {
+    "spread": -17.5,
+    "total": 49.5,
+    "spreadOpen": -16.5,
+    "totalOpen": 48.5,
+    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): Covers Jan 1 8:05 AM ET Georgia -17.5 / 49.5; TheSpread Jan 1 Georgia -17.5 / 50 (opened -17 / 48.5); held -17.5 / 49.5; Covers lists DL Schoonover Doubtful (ruled out per Provo.com Dec 31,…"
+   },
+   "model": {
+    "margin": 16.7,
+    "total": 49.4,
+    "coverHome": 47.8,
+    "over": 49.8,
+    "spreadPick": {
+     "team": "BYU",
+     "line": 17.5,
+     "chance": 52.2
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 49.5,
+     "chance": 50.2
+    },
+    "gap": 3.3
+   },
+   "weather": {
+    "dome": true,
+    "tempF": 72,
+    "windMph": 0,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Indoors (Mercedes-Benz Stadium retractable roof, typically closed)"
+   },
+   "rest": {
+    "away": 14,
+    "home": 27
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Bott Mulitalo",
+      "pos": "RT",
+      "note": "injury vs Indiana; ruled out on CFP availability report",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     },
+     {
+      "player": "Bodie Schoonover",
+      "pos": "DL",
+      "note": "leg; ruled out Dec 31 (Provo.com)",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Roger Saleapaga II",
+      "pos": "TE",
+      "note": "ruled out Dec 31 (Provo.com)",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "off"
+     },
+     {
+      "player": "Sione Moa",
+      "pos": "RB",
+      "note": "out on 12/18 report",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "off"
+     },
+     {
+      "player": "Vincent Tautua",
+      "pos": "DE",
+      "note": "out on 12/18 report",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Reggie Frischknecht",
+      "pos": "WR",
+      "note": "injury, CFP availability report",
+      "status": "Out",
+      "cost": 0.1,
+      "side": "off"
+     }
+    ],
+    "home": [
+     {
+      "player": "Amaris Williams",
+      "pos": "DL",
+      "note": "knee; questionable on CFP availability report 12/29",
+      "status": "Questionable",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "AJ Kruah",
+      "pos": "DL",
+      "note": "lower leg (12/3 report)",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Kyron Jones",
+      "pos": "DB",
+      "note": "foot (12/3 report)",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Dante Dowdell",
+      "pos": "RB",
+      "note": "retired (offseason ATV accident)",
+      "status": "Out",
+      "cost": 0,
+      "side": "off"
+     }
+    ]
+   },
+   "story": "No. 1 Georgia (12-1) beat Texas 34-17 in the SEC title game and has been idle 27 days; QB Gunner Stockton (2,878 yds, 27 TD, 4 INT) and a defense allowing 13.1 ppg (2nd) lead the way. BYU (11-2) ousted defending champ Indiana 31-21 behind QB Bear Bachmeier (3 TD passes, 73 rush yds) and a 100-yard pick-six by Faletau Satuala, but lost freshman RT Bott Mulitalo, now ruled out, during the game; WR Legend Glasker, also hurt, is not on the availability report. Kalani Sitake turned down Penn State to stay.",
+   "moveRead": "Georgia -16.5 to -17.5 moved against majority spread tickets and money on BYU, pointing to respect for Georgia and BYU's injuries (RT Mulitalo, DE Schoonover, TE Saleapaga all ruled out) rather than public flow. Georgia is close to full strength: Frazier, Bobo and Bowens are off the availability report. Total has climbed a point to 49.5.",
+   "betting": "DraftKings splits 12/20: BYU 67% of spread bets/71% of handle, yet line rose 16.5 -> 17.5; ML Georgia 89%/93%. Early Over action moved total 48.5 -> 49.5 (DK) and 50 (Circa).",
+   "next": "Rose Bowl winner (Texas/Wake Forest) in the Capital One Orange Bowl semifinal, Thu Jan 14, 2027, 7:30 PM ET, Hard Rock Stadium, Miami Gardens (TNT/truTV/HBO Max)"
+  },
+  {
+   "id": "cfb-2026-rose",
+   "league": "cfb",
+   "event": "Rose Bowl",
+   "round": "Quarterfinal",
+   "kickoff": "2027-01-02T01:00:00Z",
+   "venue": "Rose Bowl, Pasadena, CA",
+   "tv": "ESPN",
+   "away": "TEX",
+   "home": "WAKE",
+   "neutral": true,
+   "lines": {
+    "spread": 3.5,
+    "total": 43.5,
+    "spreadOpen": 3.5,
+    "totalOpen": 51.5,
+    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): Covers Jan 1 8:07 AM ET Texas -3.5 / 43.5; Particle (rain story) Texas -3 to -3.5 / ~43.5; set -3.5 / 43.5 (from 44). Weather: Covers 86% precipitation, flood watch and wind advisory; SI: g…"
+   },
+   "model": {
+    "margin": -1.5,
+    "total": 44.1,
+    "coverHome": 54.6,
+    "over": 51.5,
+    "spreadPick": {
+     "team": "WAKE",
+     "line": 3.5,
+     "chance": 54.6
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 43.5,
+     "chance": 51.5
+    },
+    "gap": 7.9
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 54,
+    "windMph": 13,
+    "precipPct": 90,
+    "precipType": "rain",
+    "text": "Forecast (SI Dec 31 8 PM ET, Yahoo/AP Dec 31): 100% rain chance all day and night (2-3 in. daytime, under 1 in. at night), 30-50% thunderstorm chance into the evening, gusty wind, flood watch. Field tarped; Tournament of Roses says game on as scheduled (parade moved to Saturday)"
+   },
+   "rest": {
+    "away": 14,
+    "home": 28
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Trevor Goosby",
+      "pos": "LT",
+      "note": "knee",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     },
+     {
+      "player": "Hollywood Smothers",
+      "pos": "RB",
+      "note": "knee",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "off"
+     },
+     {
+      "player": "Hero Kanu",
+      "pos": "DT",
+      "note": "arm, season-ending",
+      "status": "Out",
+      "cost": 0,
+      "side": "def"
+     },
+     {
+      "player": "Kobe Black",
+      "pos": "S",
+      "note": "knee",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Nick Townsend",
+      "pos": "TE",
+      "note": "knee",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "off"
+     },
+     {
+      "player": "Andre Cojoe",
+      "pos": "OT",
+      "note": "CFP availability report",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     }
+    ],
+    "home": [
+     {
+      "player": "Ty Clark III",
+      "pos": "RB",
+      "note": "season-ending injury vs Georgia Tech",
+      "status": "Out",
+      "cost": 0,
+      "side": "off"
+     },
+     {
+      "player": "Rushaun Tongue",
+      "pos": "S",
+      "note": "CFP availability report",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Devin Cook",
+      "pos": "CB",
+      "note": "CFP availability report",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Isaac Nelson",
+      "pos": "LB",
+      "note": "doubtful 12/29, out on Thursday report",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     }
+    ]
+   },
+   "story": "Wake Forest (12-1), the ACC champion and No. 4 seed with the nation's top scoring offense (42.6 ppg), lost coach Jake Dickert to Michigan on Dec 11; assistant head coach Justin Kramer is interim, with OC Rob Ezell and DC Scottie Hazelton staying through the CFP before most of the staff follows Dickert. Heisman finalist QB Gio Lopez (3,123 yds, 25 TD, 2 INT) missed a Dec 22 practice for a death in the family but is listed as the starter (PFF Dec 30). Texas (11-3) routed Boise State 44-18 as Arch Manning (248 yds, 3 TD) said his shoulder/arm (sling after SEC title game) felt fine; Ryan Wingo had 3 TD catches. Return to the site of Texas's 2006 title win. A historic rainstorm is forecast for Pasadena, with steady rain expected at kickoff.",
+   "moveRead": "The total has collapsed from 51.5 to 44 as Pasadena braces for a big storm (flood watch, rain likely throughout even if the heaviest falls before kickoff). The spread has held at Texas -3.5 despite most DraftKings handle on Wake. Gio Lopez is not on the availability report and is expected to start; Wake is thinner in the secondary (Tongue, Cook out) and at linebacker (Nelson out).",
+   "betting": "DraftKings splits 12/20: Wake Forest 59% of spread bets and 87% of handle; ML Texas 69% of bets but Wake 79% of ML money - big-money tickets on Wake.",
+   "next": "Peach Bowl winner (Georgia/BYU) in the Capital One Orange Bowl semifinal, Thu Jan 14, 2027, 7:30 PM ET, Hard Rock Stadium, Miami Gardens (TNT/truTV/HBO Max)"
+  },
+  {
+   "id": "cfb-2026-citrus",
+   "league": "cfb",
+   "event": "Citrus Bowl",
+   "kickoff": "2027-01-02T17:00:00Z",
+   "venue": "Camping World Stadium, Orlando, FL",
+   "tv": "ABC",
+   "away": "OKLAHOMA",
+   "home": "WISCONSIN",
+   "neutral": true,
+   "lines": {
+    "spread": 2.5,
+    "total": 38.5,
+    "spreadOpen": 5.5,
+    "totalOpen": 37.5,
+    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): quick check: Covers/Kalshi prices consistent with current line; held"
+   },
+   "model": {
+    "margin": -0.7,
+    "total": 36.6,
+    "coverHome": 54.2,
+    "over": 44.9,
+    "spreadPick": {
+     "team": "WISCONSIN",
+     "line": 2.5,
+     "chance": 54.2
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 38.5,
+     "chance": 55.1
+    },
+    "gap": 7.3
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 66,
+    "windMph": 5,
+    "precipPct": 1,
+    "precipType": "rain",
+    "text": "Extended forecast: 66°F, ENE 5 mph, sunny"
+   },
+   "rest": {
+    "away": 35,
+    "home": 35
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "David Stone",
+      "pos": "DL",
+      "note": "NFL draft opt-out (5.5 sacks)",
+      "status": "Out",
+      "cost": 0.6,
+      "side": "def"
+     },
+     {
+      "player": "E'Marion Harris",
+      "pos": "OT",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     },
+     {
+      "player": "Reggie Powers III",
+      "pos": "S",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Tory Blaylock",
+      "pos": "RB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Darius Afalava",
+      "pos": "OL",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     },
+     {
+      "player": "Gabe Sawchuk",
+      "pos": "RB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Jett Niu",
+      "pos": "QB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.1,
+      "side": "off"
+     },
+     {
+      "player": "Ace Hodges",
+      "pos": "OL",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     }
+    ],
+    "home": [
+     {
+      "player": "Sebastian Cheecks",
+      "pos": "LB",
+      "note": "opt-out (7 sacks)",
+      "status": "Out",
+      "cost": 0.6,
+      "side": "def"
+     },
+     {
+      "player": "Matthew Jung",
+      "pos": "S",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Javan Robinson",
+      "pos": "CB",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Kevin Heywood",
+      "pos": "OT",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     }
+    ]
+   },
+   "story": "Oklahoma (8-4) is making its 28th straight bowl appearance. Wisconsin (8-4) is in its first bowl since 2023 with the No. 7 scoring defense (15.5 ppg). Both teams lose a top pass rusher to an opt-out (David Stone, Sebastian Cheecks).",
+   "moveRead": "Wisconsin moved from +5.5 to +3 and now +2.5, off the 3, even though 89% of the money is on Oklahoma - a move against the bigger bets. Total ticked up a point to 38.5.",
+   "betting": "VI: 55% of early spread bets on Wisconsin, 89% of money on Oklahoma"
+  },
+  {
+   "id": "cfb-2026-firstresponder",
+   "league": "cfb",
+   "event": "First Responder Bowl",
+   "kickoff": "2027-01-02T20:30:00Z",
+   "venue": "Gerald J. Ford Stadium, Dallas, TX",
+   "tv": "ABC",
+   "away": "MEMPHIS",
+   "home": "LOUISIANA-TECH",
+   "neutral": true,
+   "lines": {
+    "spread": 10.5,
+    "total": 55.5,
+    "spreadOpen": -2.5,
+    "totalOpen": 58.5,
+    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): quick check: Covers/Kalshi prices consistent with current line; held"
+   },
+   "model": {
+    "margin": -10.2,
+    "total": 56.8,
+    "coverHome": 50.3,
+    "over": 53.6,
+    "spreadPick": {
+     "team": "LOUISIANA-TECH",
+     "line": 10.5,
+     "chance": 50.3
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 55.5,
+     "chance": 53.6
+    },
+    "gap": 1.2
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 62,
+    "windMph": 14,
+    "precipPct": 2,
+    "precipType": "rain",
+    "text": "Extended forecast: 62°F, WNW 14 mph, mostly sunny"
+   },
+   "rest": {
+    "away": 35,
+    "home": 29
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Marcus Stokes",
+      "pos": "QB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 3.3,
+      "side": "off"
+     },
+     {
+      "player": "Stonka Burnside",
+      "pos": "WR",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Brady Kluse",
+      "pos": "WR",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Philippe LaForge",
+      "pos": "K",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Ahmere Foster",
+      "pos": "S",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Hunter Tipton",
+      "pos": "TE",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Aaron Karas",
+      "pos": "OT",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     }
+    ],
+    "home": [
+     {
+      "player": "Blake Baker",
+      "pos": "QB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 3,
+      "side": "off"
+     },
+     {
+      "player": "Trey Kuku",
+      "pos": "QB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.5,
+      "side": "off"
+     },
+     {
+      "player": "Eli Finley",
+      "pos": "TE",
+      "note": "NFL draft opt-out",
+      "status": "Out",
+      "cost": 0.45,
+      "side": "off"
+     },
+     {
+      "player": "Jalen Mickens",
+      "pos": "WR",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Hayden Christman",
+      "pos": "OT",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     },
+     {
+      "player": "Janard Lockhardt",
+      "pos": "CB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Alonzo Jackson Jr.",
+      "pos": "LB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Sam Fongang",
+      "pos": "S",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Ty Jones",
+      "pos": "S",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Harrison Williams",
+      "pos": "RB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     }
+    ]
+   },
+   "story": "Both teams lose their starting QB to the portal: Memphis (8-4) starts Air Noland and Louisiana Tech (9-4) starts third-stringer Jackson Bradley. Louisiana Tech lost head coach Sonny Cumbie to New Mexico plus around 10 players to the portal.",
+   "moveRead": "Swung about 13 points from Louisiana Tech -2.5 to Memphis -10.5, crossing 7 and 10, after Louisiana Tech lost both quarterbacks, its coach and a dozen-plus players. Books have disagreed on this one all week, so treat the number with care."
+  },
+  {
+   "id": "cfb-2026-arizona",
+   "league": "cfb",
+   "event": "Arizona Bowl",
+   "kickoff": "2027-01-02T21:30:00Z",
+   "venue": "Casino del Sol Stadium, Tucson, AZ",
+   "tv": "The CW",
+   "away": "OHIO",
+   "home": "NORTH-DAKOTA-STATE",
+   "neutral": true,
+   "lines": {
+    "spread": -10,
+    "total": 44.5,
+    "spreadOpen": -9.5,
+    "totalOpen": 43.5,
+    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): quick check: Covers/Kalshi prices consistent with current line; held"
+   },
+   "model": {
+    "margin": 10.7,
+    "total": 44.9,
+    "coverHome": 52.6,
+    "over": 51.2,
+    "spreadPick": {
+     "team": "NORTH-DAKOTA-STATE",
+     "line": -10,
+     "chance": 52.6
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 44.5,
+     "chance": 51.2
+    },
+    "gap": 2.9
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 66,
+    "windMph": 6,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Extended forecast: 66°F at 2:30 PM MST, SW 6 mph, mostly sunny"
+   },
+   "rest": {
+    "away": 35,
+    "home": 29
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Nick Poulos",
+      "pos": "QB",
+      "note": "injury in finale",
+      "status": "Doubtful",
+      "cost": 2,
+      "side": "off"
+     },
+     {
+      "player": "Michael Molnar",
+      "pos": "LB",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     }
+    ],
+    "home": [
+     {
+      "player": "DJ Scott",
+      "pos": "RB",
+      "note": "injury (missed conf. title game; leading rusher)",
+      "status": "Questionable",
+      "cost": 0.6,
+      "side": "off"
+     },
+     {
+      "player": "Jaylin Crumby",
+      "pos": "S",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Marion Moore",
+      "pos": "CB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Keenan Wilson",
+      "pos": "DL",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     }
+    ]
+   },
+   "story": "North Dakota State (10-3) makes a bowl in its first FBS season and has the No. 8 scoring defense. Ohio (8-4) is in its fifth straight bowl but may be without QB Nick Poulos, who was hurt in the finale.",
+   "moveRead": "North Dakota State moved from -9.5 to -10.5 and is back to -10 at FanDuel. Ohio QB Nick Poulos is doubtful."
+  },
+  {
+   "id": "cfb-2026-liberty",
+   "league": "cfb",
+   "event": "Liberty Bowl",
+   "kickoff": "2027-01-03T00:30:00Z",
+   "venue": "Simmons Bank Liberty Stadium, Memphis, TN",
+   "tv": "ABC",
+   "away": "IOWA-STATE",
+   "home": "LSU",
+   "neutral": true,
+   "lines": {
+    "spread": -6.5,
+    "total": 52.5,
+    "spreadOpen": -6.5,
+    "totalOpen": 52.5,
+    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): quick check: Covers/Kalshi prices consistent with current line; held"
+   },
+   "model": {
+    "margin": 9.7,
+    "total": 52.7,
+    "coverHome": 59,
+    "over": 50.4,
+    "spreadPick": {
+     "team": "LSU",
+     "line": -6.5,
+     "chance": 59
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 52.5,
+     "chance": 50.4
+    },
+    "gap": 12.7
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 47,
+    "windMph": 12,
+    "precipPct": 76,
+    "precipType": "rain",
+    "text": "Extended forecast: 47°F, ESE 12 mph, rain 76% (feels ~43)"
+   },
+   "rest": {
+    "away": 36,
+    "home": 36
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Cody Jackson",
+      "pos": "WR",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Dom Overby",
+      "pos": "WR",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Isaac Terrell",
+      "pos": "EDGE",
+      "note": "transfer portal (team-high 3.5 sacks)",
+      "status": "Out",
+      "cost": 0.6,
+      "side": "def"
+     },
+     {
+      "player": "Braden Smith",
+      "pos": "OL",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     }
+    ],
+    "home": [
+     {
+      "player": "Trey'Dez Green",
+      "pos": "TE",
+      "note": "NFL draft opt-out",
+      "status": "Out",
+      "cost": 0.45,
+      "side": "off"
+     },
+     {
+      "player": "Ty Benefield",
+      "pos": "S",
+      "note": "NFL draft opt-out",
+      "status": "Out",
+      "cost": 0.45,
+      "side": "def"
+     },
+     {
+      "player": "Whit Weeks",
+      "pos": "LB",
+      "note": "NFL draft opt-out",
+      "status": "Out",
+      "cost": 0.45,
+      "side": "def"
+     },
+     {
+      "player": "Winston Watkins",
+      "pos": "WR",
+      "note": "thumb injury",
+      "status": "Questionable",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Jhase Thomas",
+      "pos": "S",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Harlem Berry",
+      "pos": "RB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Jayce Brown",
+      "pos": "WR",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "off"
+     },
+     {
+      "player": "Landen Clark",
+      "pos": "QB",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.1,
+      "side": "off"
+     }
+    ]
+   },
+   "story": "LSU (7-5) is in its sixth straight bowl, lost both coordinators, and loses three draft opt-outs, but has the No. 7 passing offense with Sam Leavitt. Iowa State (6-6) is in its first bowl since 2024 behind RB Aiden Flora (1,714 yds, 17 TD).",
+   "moveRead": "LSU drifted from -7 to -6.5, off the 7, at FanDuel.",
+   "betting": "VI: 60% of early spread bets on Iowa State, nearly all money on LSU"
+  }
+ ],
+ "props": [],
+ "results": [
+  {
+   "id": "cfb-2026-salute-to-veterans-bowl-kennesaw-state-tulsa",
+   "league": "cfb",
+   "event": "Salute to Veterans Bowl",
+   "kickoff": "2026-12-15T22:30:00Z",
+   "away": "KENNESAW-STATE",
+   "home": "TULSA",
+   "awayScore": 23,
+   "homeScore": 29,
+   "lines": {
+    "spread": -6.5,
+    "total": 53.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TULSA",
+     "line": -6.5,
+     "chance": 51.3
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 53.5,
+     "chance": 57.7
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-frisco-football-classic-buffalo-north-texas",
+   "league": "cfb",
+   "event": "Frisco Football Classic",
+   "kickoff": "2026-12-16T02:00:00Z",
+   "away": "BUFFALO",
+   "home": "NORTH-TEXAS",
+   "awayScore": 35,
+   "homeScore": 44,
+   "lines": {
+    "spread": -10.5,
+    "total": 58.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "BUFFALO",
+     "line": 10.5,
+     "chance": 58.2
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 58.5,
+     "chance": 52.5
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-san-juan-bowl-south-alabama-fresno-state",
+   "league": "cfb",
+   "event": "San Juan Bowl",
+   "kickoff": "2026-12-17T00:30:00Z",
+   "away": "SOUTH-ALABAMA",
+   "home": "FRESNO-STATE",
+   "awayScore": 7,
+   "homeScore": 38,
+   "lines": {
+    "spread": -4,
+    "total": 55.5
+   },
+   "model": {
+    "margin": 5.5,
+    "total": 57.4,
+    "spreadPick": {
+     "team": "FRESNO-STATE",
+     "line": -4,
+     "chance": 53.9
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 55.5,
+     "chance": 55
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-boca-raton-bowl-uconn-florida-atlantic",
+   "league": "cfb",
+   "event": "Boca Raton Bowl",
+   "kickoff": "2026-12-18T16:00:00Z",
+   "away": "UCONN",
+   "home": "FLORIDA-ATLANTIC",
+   "awayScore": 42,
+   "homeScore": 17,
+   "lines": {
+    "spread": 3,
+    "total": 65.5
+   },
+   "model": {
+    "margin": -0.6,
+    "total": 66.6,
+    "spreadPick": {
+     "team": "FLORIDA-ATLANTIC",
+     "line": 3,
+     "chance": 56.2
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 65.5,
+     "chance": 52.9
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-gasparilla-bowl-alabama-cincinnati",
+   "league": "cfb",
+   "event": "Gasparilla Bowl",
+   "kickoff": "2026-12-18T19:30:00Z",
+   "away": "ALABAMA",
+   "home": "CINCINNATI",
+   "awayScore": 37,
+   "homeScore": 27,
+   "lines": {
+    "spread": 13.5,
+    "total": 54.5
+   },
+   "model": {
+    "margin": -16.7,
+    "total": 56.5,
+    "spreadPick": {
+     "team": "ALABAMA",
+     "line": -13.5,
+     "chance": 58.2
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 54.5,
+     "chance": 55.3
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-first-round-indiana-byu",
+   "league": "cfb",
+   "event": "First round",
+   "kickoff": "2026-12-19T01:00:00Z",
+   "away": "INDIANA",
+   "home": "BYU",
+   "awayScore": 21,
+   "homeScore": 31,
+   "lines": {
+    "spread": -1.5,
+    "total": 43.5
+   },
+   "model": {
+    "margin": 1.4,
+    "total": 44,
+    "spreadPick": {
+     "team": "INDIANA",
+     "line": 1.5,
+     "chance": 50.3
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 43.5,
+     "chance": 51.3
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-first-round-iowa-tennessee",
+   "league": "cfb",
+   "event": "First round",
+   "kickoff": "2026-12-19T17:00:00Z",
+   "away": "IOWA",
+   "home": "TENNESSEE",
+   "awayScore": 25,
+   "homeScore": 24,
+   "lines": {
+    "spread": -4,
+    "total": 36.5
+   },
+   "model": {
+    "margin": 3.3,
+    "total": 37.6,
+    "spreadPick": {
+     "team": "IOWA",
+     "line": 4,
+     "chance": 51.8
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 36.5,
+     "chance": 52.9
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-first-round-boise-state-tex",
+   "league": "cfb",
+   "event": "First round",
+   "kickoff": "2026-12-19T20:30:00Z",
+   "away": "BOISE-STATE",
+   "home": "TEX",
+   "awayScore": 18,
+   "homeScore": 44,
+   "lines": {
+    "spread": -20.5,
+    "total": 51.5
+   },
+   "model": {
+    "margin": 17.7,
+    "total": 52.4,
+    "spreadPick": {
+     "team": "BOISE-STATE",
+     "line": 20.5,
+     "chance": 57.2
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 51.5,
+     "chance": 52.4
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-first-round-texas-tech-mia",
+   "league": "cfb",
+   "event": "First round",
+   "kickoff": "2026-12-20T00:30:00Z",
+   "away": "TEXAS-TECH",
+   "home": "MIA",
+   "awayScore": 33,
+   "homeScore": 35,
+   "lines": {
+    "spread": -7,
+    "total": 64.5
+   },
+   "model": {
+    "margin": 7.8,
+    "total": 65.5,
+    "spreadPick": {
+     "team": "MIA",
+     "line": -7,
+     "chance": 52.1
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 64.5,
+     "chance": 52.7
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-myrtle-beach-bowl-appalachian-state-middle-tennessee",
+   "league": "cfb",
+   "event": "Myrtle Beach Bowl",
+   "kickoff": "2026-12-21T16:00:00Z",
+   "away": "APPALACHIAN-STATE",
+   "home": "MIDDLE-TENNESSEE",
+   "awayScore": 45,
+   "homeScore": 10,
+   "lines": {
+    "spread": 3.5,
+    "total": 52.5
+   },
+   "model": {
+    "margin": -4.5,
+    "total": 52.2,
+    "spreadPick": {
+     "team": "APPALACHIAN-STATE",
+     "line": -3.5,
+     "chance": 52.6
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 52.5,
+     "chance": 50.8
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-famous-idaho-potato-bowl-western-michigan-texas-state",
+   "league": "cfb",
+   "event": "Famous Idaho Potato Bowl",
+   "kickoff": "2026-12-21T19:30:00Z",
+   "away": "WESTERN-MICHIGAN",
+   "home": "TEXAS-STATE",
+   "awayScore": 17,
+   "homeScore": 65,
+   "lines": {
+    "spread": -7.5,
+    "total": 55.5
+   },
+   "model": {
+    "margin": 7,
+    "total": 57.1,
+    "spreadPick": {
+     "team": "WESTERN-MICHIGAN",
+     "line": 7.5,
+     "chance": 51.3
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 55.5,
+     "chance": 54.2
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-puerto-rico-bowl-miami-ohio-delaware",
+   "league": "cfb",
+   "event": "Puerto Rico Bowl",
+   "kickoff": "2026-12-22T18:30:00Z",
+   "away": "MIAMI-OHIO",
+   "home": "DELAWARE",
+   "awayScore": 28,
+   "homeScore": 9,
+   "lines": {
+    "spread": -2.5,
+    "total": 57.5
+   },
+   "model": {
+    "margin": 0.4,
+    "total": 58.3,
+    "spreadPick": {
+     "team": "MIAMI-OHIO",
+     "line": 2.5,
+     "chance": 54
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 57.5,
+     "chance": 52.1
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-cure-bowl-toledo-georgia-southern",
+   "league": "cfb",
+   "event": "Cure Bowl",
+   "kickoff": "2026-12-22T22:00:00Z",
+   "away": "TOLEDO",
+   "home": "GEORGIA-SOUTHERN",
+   "awayScore": 13,
+   "homeScore": 21,
+   "lines": {
+    "spread": -10.5,
+    "total": 51.5
+   },
+   "model": {
+    "margin": 9.9,
+    "total": 49.6,
+    "spreadPick": {
+     "team": "TOLEDO",
+     "line": 10.5,
+     "chance": 51.1
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 51.5,
+     "chance": 54.9
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-independence-bowl-arizona-state-washington",
+   "league": "cfb",
+   "event": "Independence Bowl",
+   "kickoff": "2026-12-23T01:30:00Z",
+   "away": "ARIZONA-STATE",
+   "home": "WASHINGTON",
+   "awayScore": 23,
+   "homeScore": 41,
+   "lines": {
+    "spread": -9.5,
+    "total": 47.5
+   },
+   "model": {
+    "margin": 9.9,
+    "total": 46.5,
+    "spreadPick": {
+     "team": "WASHINGTON",
+     "line": -9.5,
+     "chance": 51.8
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 47.5,
+     "chance": 52.8
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-new-orleans-bowl-jacksonville-state-louisiana",
+   "league": "cfb",
+   "event": "New Orleans Bowl",
+   "kickoff": "2026-12-23T19:00:00Z",
+   "away": "JACKSONVILLE-STATE",
+   "home": "LOUISIANA",
+   "awayScore": 25,
+   "homeScore": 31,
+   "lines": {
+    "spread": -3.5,
+    "total": 48.5
+   },
+   "model": {
+    "margin": 3.6,
+    "total": 50.5,
+    "spreadPick": {
+     "team": "LOUISIANA",
+     "line": -3.5,
+     "chance": 51.4
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 48.5,
+     "chance": 55.2
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-armed-forces-bowl-utsa-air-force",
+   "league": "cfb",
+   "event": "Armed Forces Bowl",
+   "kickoff": "2026-12-23T22:30:00Z",
+   "away": "UTSA",
+   "home": "AIR-FORCE",
+   "awayScore": 7,
+   "homeScore": 31,
+   "lines": {
+    "spread": -10,
+    "total": 54.5
+   },
+   "model": {
+    "margin": 7.5,
+    "total": 55.4,
+    "spreadPick": {
+     "team": "UTSA",
+     "line": 10,
+     "chance": 55.9
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 54.5,
+     "chance": 52.5
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-poinsettia-bowl-stanford-oregon-state",
+   "league": "cfb",
+   "event": "Poinsettia Bowl",
+   "kickoff": "2026-12-24T00:30:00Z",
+   "away": "STANFORD",
+   "home": "OREGON-STATE",
+   "awayScore": 50,
+   "homeScore": 35,
+   "lines": {
+    "spread": -1.5,
+    "total": 64.5
+   },
+   "model": {
+    "margin": 4.4,
+    "total": 65.3,
+    "spreadPick": {
+     "team": "OREGON-STATE",
+     "line": -1.5,
+     "chance": 57.7
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 64.5,
+     "chance": 52.2
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-frisco-bowl-liberty-new-mexico",
+   "league": "cfb",
+   "event": "Frisco Bowl",
+   "kickoff": "2026-12-24T02:00:00Z",
+   "away": "LIBERTY",
+   "home": "NEW-MEXICO",
+   "awayScore": 20,
+   "homeScore": 34,
+   "lines": {
+    "spread": 3.5,
+    "total": 45.5
+   },
+   "model": {
+    "margin": -4,
+    "total": 45,
+    "spreadPick": {
+     "team": "LIBERTY",
+     "line": -3.5,
+     "chance": 52.3
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 45.5,
+     "chance": 51.5
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-new-mexico-bowl-wyoming-tulane",
+   "league": "cfb",
+   "event": "New Mexico Bowl",
+   "kickoff": "2026-12-24T19:30:00Z",
+   "away": "WYOMING",
+   "home": "TULANE",
+   "awayScore": 34,
+   "homeScore": 26,
+   "lines": {
+    "spread": 1.5,
+    "total": 46.5
+   },
+   "model": {
+    "margin": -1.8,
+    "total": 45.1,
+    "spreadPick": {
+     "team": "WYOMING",
+     "line": -1.5,
+     "chance": 52
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 46.5,
+     "chance": 53.8
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-hawai-i-bowl-san-diego-state-unlv",
+   "league": "cfb",
+   "event": "Hawai'i Bowl",
+   "kickoff": "2026-12-25T00:00:00Z",
+   "away": "SAN-DIEGO-STATE",
+   "home": "UNLV",
+   "awayScore": 25,
+   "homeScore": 47,
+   "lines": {
+    "spread": -2.5,
+    "total": 51
+   },
+   "model": {
+    "margin": 3.5,
+    "total": 50.6,
+    "spreadPick": {
+     "team": "UNLV",
+     "line": -2.5,
+     "chance": 53.9
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 51,
+     "chance": 51.1
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-pinstripe-bowl-virginia-northwestern",
+   "league": "cfb",
+   "event": "Pinstripe Bowl",
+   "kickoff": "2026-12-26T17:00:00Z",
+   "away": "VIRGINIA",
+   "home": "NORTHWESTERN",
+   "awayScore": 14,
+   "homeScore": 20,
+   "lines": {
+    "spread": -3,
+    "total": 43.5
+   },
+   "model": {
+    "margin": 2.9,
+    "total": 44.6,
+    "spreadPick": {
+     "team": "NORTHWESTERN",
+     "line": -3,
+     "chance": 50.8
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 43.5,
+     "chance": 52.8
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-fenway-bowl-james-madison-pittsburgh",
+   "league": "cfb",
+   "event": "Fenway Bowl",
+   "kickoff": "2026-12-26T19:00:00Z",
+   "away": "JAMES-MADISON",
+   "home": "PITTSBURGH",
+   "awayScore": 31,
+   "homeScore": 17,
+   "lines": {
+    "spread": 6.5,
+    "total": 50.5
+   },
+   "model": {
+    "margin": -8,
+    "total": 49.2,
+    "spreadPick": {
+     "team": "JAMES-MADISON",
+     "line": -6.5,
+     "chance": 54.8
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 50.5,
+     "chance": 53.5
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-duke-s-mayo-bowl-illinois-north-carolina",
+   "league": "cfb",
+   "event": "Duke's Mayo Bowl",
+   "kickoff": "2026-12-26T20:30:00Z",
+   "away": "ILLINOIS",
+   "home": "NORTH-CAROLINA",
+   "awayScore": 35,
+   "homeScore": 14,
+   "lines": {
+    "spread": -7.5,
+    "total": 46.5
+   },
+   "model": {
+    "margin": 6.3,
+    "total": 46.5,
+    "spreadPick": {
+     "team": "ILLINOIS",
+     "line": 7.5,
+     "chance": 52.4
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 46.5,
+     "chance": 50
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-68-ventures-bowl-marshall-central-michigan",
+   "league": "cfb",
+   "event": "68 Ventures Bowl",
+   "kickoff": "2026-12-26T22:30:00Z",
+   "away": "MARSHALL",
+   "home": "CENTRAL-MICHIGAN",
+   "awayScore": 41,
+   "homeScore": 24,
+   "lines": {
+    "spread": 4,
+    "total": 44.5
+   },
+   "model": {
+    "margin": -4.5,
+    "total": 44.5,
+    "spreadPick": {
+     "team": "MARSHALL",
+     "line": -4,
+     "chance": 52.5
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 44.5,
+     "chance": 50.1
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-cactus-bowl-minnesota-ucf",
+   "league": "cfb",
+   "event": "Cactus Bowl",
+   "kickoff": "2026-12-27T00:30:00Z",
+   "away": "MINNESOTA",
+   "home": "UCF",
+   "awayScore": 3,
+   "homeScore": 24,
+   "lines": {
+    "spread": -3,
+    "total": 41.5
+   },
+   "model": {
+    "margin": 4.1,
+    "total": 41.5,
+    "spreadPick": {
+     "team": "UCF",
+     "line": -3,
+     "chance": 54.4
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 41.5,
+     "chance": 50.1
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-military-bowl-army-virginia-tech",
+   "league": "cfb",
+   "event": "Military Bowl",
+   "kickoff": "2026-12-28T19:00:00Z",
+   "away": "ARMY",
+   "home": "VIRGINIA-TECH",
+   "awayScore": 34,
+   "homeScore": 18,
+   "lines": {
+    "spread": 6.5,
+    "total": 41
+   },
+   "model": {
+    "margin": -5,
+    "total": 42.8,
+    "spreadPick": {
+     "team": "VIRGINIA-TECH",
+     "line": 6.5,
+     "chance": 53.9
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 41,
+     "chance": 54.8
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-holiday-bowl-duke-arizona",
+   "league": "cfb",
+   "event": "Holiday Bowl",
+   "kickoff": "2026-12-28T22:00:00Z",
+   "away": "DUKE",
+   "home": "ARIZONA",
+   "awayScore": 14,
+   "homeScore": 24,
+   "lines": {
+    "spread": -10,
+    "total": 50.5
+   },
+   "model": {
+    "margin": 11,
+    "total": 51,
+    "spreadPick": {
+     "team": "ARIZONA",
+     "line": -10,
+     "chance": 53.2
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 50.5,
+     "chance": 51.2
+    }
+   },
+   "grade": {
+    "spread": "P",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-birmingham-bowl-east-carolina-south-carolina",
+   "league": "cfb",
+   "event": "Birmingham Bowl",
+   "kickoff": "2026-12-29T19:00:00Z",
+   "away": "EAST-CAROLINA",
+   "home": "SOUTH-CAROLINA",
+   "awayScore": 27,
+   "homeScore": 35,
+   "lines": {
+    "spread": -14,
+    "total": 47
+   },
+   "model": {
+    "margin": 13.5,
+    "total": 45.7,
+    "spreadPick": {
+     "team": "EAST-CAROLINA",
+     "line": 14,
+     "chance": 51.2
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 47,
+     "chance": 53.3
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-pop-tarts-bowl-clemson-oklahoma-state",
+   "league": "cfb",
+   "event": "Pop-Tarts Bowl",
+   "kickoff": "2026-12-29T22:30:00Z",
+   "away": "CLEMSON",
+   "home": "OKLAHOMA-STATE",
+   "awayScore": 21,
+   "homeScore": 44,
+   "lines": {
+    "spread": 3,
+    "total": 51
+   },
+   "model": {
+    "margin": 0.6,
+    "total": 50.1,
+    "spreadPick": {
+     "team": "OKLAHOMA-STATE",
+     "line": 3,
+     "chance": 58.5
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 51,
+     "chance": 52.4
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-alamo-bowl-houston-oregon",
+   "league": "cfb",
+   "event": "Alamo Bowl",
+   "kickoff": "2026-12-30T02:00:00Z",
+   "away": "HOUSTON",
+   "home": "OREGON",
+   "awayScore": 16,
+   "homeScore": 38,
+   "lines": {
+    "spread": -3.5,
+    "total": 60
+   },
+   "model": {
+    "margin": 4.2,
+    "total": 60.7,
+    "spreadPick": {
+     "team": "OREGON",
+     "line": -3.5,
+     "chance": 52.8
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 60,
+     "chance": 51.9
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-gator-bowl-louisville-auburn",
+   "league": "cfb",
+   "event": "Gator Bowl",
+   "kickoff": "2026-12-30T16:30:00Z",
+   "away": "LOUISVILLE",
+   "home": "AUBURN",
+   "awayScore": 17,
+   "homeScore": 61,
+   "lines": {
+    "spread": -13.5,
+    "total": 50.5
+   },
+   "model": {
+    "margin": 9.8,
+    "total": 51.8,
+    "spreadPick": {
+     "team": "LOUISVILLE",
+     "line": 13.5,
+     "chance": 59.1
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 50.5,
+     "chance": 53.5
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-music-city-bowl-penn-state-kentucky",
+   "league": "cfb",
+   "event": "Music City Bowl",
+   "kickoff": "2026-12-30T20:00:00Z",
+   "away": "PENN-STATE",
+   "home": "KENTUCKY",
+   "awayScore": 27,
+   "homeScore": 20,
+   "lines": {
+    "spread": -1.5,
+    "total": 42.5
+   },
+   "model": {
+    "margin": -0.3,
+    "total": 43.4,
+    "spreadPick": {
+     "team": "PENN-STATE",
+     "line": 1.5,
+     "chance": 53.8
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 42.5,
+     "chance": 52.3
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-fiesta",
+   "league": "cfb",
+   "event": "Fiesta Bowl",
+   "round": "Quarterfinal",
+   "kickoff": "2026-12-31T00:30:00Z",
+   "away": "MIA",
+   "home": "UTAH",
+   "awayScore": 18,
+   "homeScore": 35,
+   "lines": {
+    "spread": 0,
+    "total": 63.5
+   },
+   "model": {
+    "margin": -0.8,
+    "total": 63.7,
+    "spreadPick": {
+     "team": "MIA",
+     "line": 0,
+     "chance": 51.9
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 63.5,
+     "chance": 50.5
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-reliaquest-bowl-florida-nebraska",
+   "league": "cfb",
+   "event": "ReliaQuest Bowl",
+   "kickoff": "2026-12-31T17:00:00Z",
+   "away": "FLORIDA",
+   "home": "NEBRASKA",
+   "awayScore": 18,
+   "homeScore": 22,
+   "lines": {
+    "spread": 2.5,
+    "total": 47.5
+   },
+   "model": {
+    "margin": -1.1,
+    "total": 47.7,
+    "spreadPick": {
+     "team": "NEBRASKA",
+     "line": 2.5,
+     "chance": 52.6
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 47.5,
+     "chance": 50.5
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-sun-bowl-smu-ucla",
+   "league": "cfb",
+   "event": "Sun Bowl",
+   "kickoff": "2026-12-31T19:00:00Z",
+   "away": "SMU",
+   "home": "UCLA",
+   "awayScore": 0,
+   "homeScore": 30,
+   "lines": {
+    "spread": -10.5,
+    "total": 48.5
+   },
+   "model": {
+    "margin": 10.3,
+    "total": 48.6,
+    "spreadPick": {
+     "team": "UCLA",
+     "line": -10.5,
+     "chance": 50
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 48.5,
+     "chance": 50.4
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  },
+  {
+   "id": "cfb-2026-las-vegas-bowl-usc-ole-miss",
+   "league": "cfb",
+   "event": "Las Vegas Bowl",
+   "kickoff": "2026-12-31T20:45:00Z",
+   "away": "USC",
+   "home": "OLE-MISS",
+   "awayScore": 24,
+   "homeScore": 35,
+   "lines": {
+    "spread": -3.5,
+    "total": 68
+   },
+   "model": {
+    "margin": 2.9,
+    "total": 67.8,
+    "spreadPick": {
+     "team": "USC",
+     "line": 3.5,
+     "chance": 50.3
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 68,
+     "chance": 50.6
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "W"
+   }
+  },
+  {
+   "id": "cfb-2026-texas-bowl-baylor-missouri",
+   "league": "cfb",
+   "event": "Texas Bowl",
+   "kickoff": "2027-01-01T00:30:00Z",
+   "away": "BAYLOR",
+   "home": "MISSOURI",
+   "awayScore": 28,
+   "homeScore": 31,
+   "lines": {
+    "spread": -2.5,
+    "total": 43.5
+   },
+   "model": {
+    "margin": 2.4,
+    "total": 43.2,
+    "spreadPick": {
+     "team": "MISSOURI",
+     "line": -2.5,
+     "chance": 50.9
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 43.5,
+     "chance": 50.7
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
+  }
+ ],
+ "futures": {
+  "TEX": {
+   "semi": 53.8,
+   "final": 17.8,
+   "champ": 7.6
+  },
+  "UGA": {
+   "semi": 86,
+   "final": 56.8,
+   "champ": 36.7
+  },
+  "ND": {
+   "semi": 73.5,
+   "final": 46.5,
+   "champ": 23.2
+  },
+  "UTAH": {
+   "semi": 100,
+   "final": 42,
+   "champ": 16
+  },
+  "WAKE": {
+   "semi": 46.2,
+   "final": 20.5,
+   "champ": 11.2
+  },
+  "IOWA": {
+   "semi": 26.5,
+   "final": 11.5,
+   "champ": 3.6
+  },
+  "BYU": {
+   "semi": 14,
+   "final": 4.9,
+   "champ": 1.6
+  }
+ }
+}

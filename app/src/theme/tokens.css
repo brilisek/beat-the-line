@@ -1,0 +1,45 @@
+/* Beat the line — design tokens. Every color, size and space in the app comes from here.
+   Light and dark values sit side by side; the app follows the phone's setting
+   unless the viewer picks one (html[data-theme]). */
+:root {
+  color-scheme: light dark;
+
+  /* Surfaces and text */
+  --bg:        light-dark(#ffffff, #08120c);
+  --surface:   light-dark(#f4f8f5, #0f1f16);   /* cards */
+  --surface-2: light-dark(#e7f1ea, #15291d);   /* chips, inset rows */
+  --line:      light-dark(#d5e2d9, #1f3a2b);   /* borders, dividers */
+  --ink:       light-dark(#0c1810, #ecf3ee);   /* body text */
+  --mute:      light-dark(#4f6157, #9fb3a7);   /* secondary text */
+
+  /* Brand */
+  --field:     #0d4d2b;                        /* header, primary buttons */
+  --field-ink: #f6fbf7;                        /* text on --field ("chalk") */
+  --accent:    #ff6a13;                        /* the one loud color: Strong, focus */
+  --accent-ink:light-dark(#c24a00, #ff8a45);   /* accent as text */
+
+  /* Meaning */
+  --good:      light-dark(#0d7a3e, #4fd18b);   /* covered, toward the model, positive edge */
+  --bad:       light-dark(#b3261e, #ff8a80);   /* lost, away from the model */
+  --warn:      light-dark(#8a5a00, #f2c14e);   /* questionable, key numbers */
+
+  /* League badges: the only place NFL and college differ visually */
+  --nfl:       light-dark(#0d4d2b, #4fd18b);
+  --cfb:       light-dark(#1d3c8f, #8fb0ff);
+
+  /* Type */
+  --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;  /* headings, numbers */
+  --font-body:    Inter, system-ui, -apple-system, sans-serif;
+  --t-xs: 12px;  --t-sm: 14px;  --t-md: 16px;  --t-lg: 20px;
+  --t-xl: 28px;  --t-2xl: 40px; --t-3xl: 56px;
+
+  /* Space: 4px steps */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px;
+
+  --radius-sm: 6px; --radius: 12px; --radius-pill: 999px;
+  --shadow: 0 1px 2px rgb(0 0 0 / .06), 0 4px 14px rgb(0 0 0 / .05);
+  --tap: 44px;                                  /* smallest touch target */
+  --max: 1100px;
+}
+html[data-theme="light"] { color-scheme: light; }
+html[data-theme="dark"]  { color-scheme: dark; }

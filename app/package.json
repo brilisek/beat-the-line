@@ -1,0 +1,29 @@
+{
+  "name": "beat-the-line",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p . && vite build",
+    "preview": "vite preview",
+    "adapt": "node tools/adapt.mjs .. public/data && npm run validate",
+    "schema": "ts-json-schema-generator -p src/types.ts -t LeagueFile -o schema/btl-v1.schema.json --no-top-ref --tsconfig tsconfig.json",
+    "validate": "node tools/validate.mjs public/data/nfl.json public/data/cfb.json"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^6.0.3",
+    "@fontsource/inter": "^6.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "ajv": "^8.17.1",
+    "ts-json-schema-generator": "^2.3.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
