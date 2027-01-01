@@ -1,0 +1,627 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "additionalProperties": false,
+  "definitions": {
+    "Availability": {
+      "additionalProperties": false,
+      "properties": {
+        "cost": {
+          "description": "Engine's point cost if the player misses the game.",
+          "type": "number"
+        },
+        "note": {
+          "type": "string"
+        },
+        "player": {
+          "type": "string"
+        },
+        "pos": {
+          "type": "string"
+        },
+        "side": {
+          "enum": [
+            "off",
+            "def"
+          ],
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/definitions/Status"
+        }
+      },
+      "required": [
+        "player",
+        "status",
+        "cost"
+      ],
+      "type": "object"
+    },
+    "Futures": {
+      "additionalProperties": false,
+      "properties": {
+        "champ": {
+          "type": "number"
+        },
+        "final": {
+          "type": "number"
+        },
+        "semi": {
+          "type": "number"
+        }
+      },
+      "type": "object"
+    },
+    "Game": {
+      "additionalProperties": false,
+      "properties": {
+        "availability": {
+          "additionalProperties": false,
+          "properties": {
+            "away": {
+              "items": {
+                "$ref": "#/definitions/Availability"
+              },
+              "type": "array"
+            },
+            "home": {
+              "items": {
+                "$ref": "#/definitions/Availability"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "away",
+            "home"
+          ],
+          "type": "object"
+        },
+        "away": {
+          "type": "string"
+        },
+        "betting": {
+          "description": "Betting-split notes (\"70% of spread money on Virginia\").",
+          "type": "string"
+        },
+        "event": {
+          "type": "string"
+        },
+        "home": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "kickoff": {
+          "type": "string"
+        },
+        "league": {
+          "$ref": "#/definitions/League"
+        },
+        "lines": {
+          "$ref": "#/definitions/Lines"
+        },
+        "model": {
+          "$ref": "#/definitions/Model"
+        },
+        "moveRead": {
+          "description": "What the line move most likely means.",
+          "type": "string"
+        },
+        "neutral": {
+          "type": "boolean"
+        },
+        "next": {
+          "description": "Bracket note: where the winner goes.",
+          "type": "string"
+        },
+        "qbs": {
+          "description": "Starting QBs, one line (\"Jayden Daniels vs Trevor Lawrence\").",
+          "type": "string"
+        },
+        "rest": {
+          "additionalProperties": false,
+          "properties": {
+            "away": {
+              "type": "number"
+            },
+            "home": {
+              "type": "number"
+            }
+          },
+          "type": "object"
+        },
+        "round": {
+          "type": "string"
+        },
+        "story": {
+          "description": "2–4 sentence storyline: stakes, QBs, absences. Facts, not advice.",
+          "type": "string"
+        },
+        "tv": {
+          "type": "string"
+        },
+        "venue": {
+          "type": "string"
+        },
+        "weather": {
+          "$ref": "#/definitions/Weather"
+        }
+      },
+      "required": [
+        "id",
+        "league",
+        "event",
+        "kickoff",
+        "away",
+        "home",
+        "neutral",
+        "lines",
+        "model"
+      ],
+      "type": "object"
+    },
+    "Grade": {
+      "enum": [
+        "W",
+        "L",
+        "P"
+      ],
+      "type": "string"
+    },
+    "League": {
+      "description": "Beat the line — shared data format, version 1 (\"btl/1\").\n\nOne format for every league. The NFL engine and the college engine keep their own math, but both write files shaped like LeagueFile, so the app never needs league-specific code to draw a game, a prop or a result.\n\nConventions (read these first):  - spread   = the HOME team's line, as a sportsbook shows it. Negative = home favored.               (CHI -3 at home → spread -3.)  - margin   = the model's projected HOME margin. Positive = home wins by that much.               (Model has CHI by 4.6 → margin +4.6.)  - Chances are percents, 0–100, one decimal.  - Times are ISO 8601 in UTC (\"2027-01-01T18:00:00Z\"); the app shows them in the viewer's zone.  - Team codes are the keys of LeagueFile.teams. NFL uses standard abbreviations    (LA = Rams, WAS = Washington); college uses short codes (UGA, ND) or name slugs.",
+      "enum": [
+        "nfl",
+        "cfb"
+      ],
+      "type": "string"
+    },
+    "Lines": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "description": "Plain-language note on where and when the line was checked.",
+          "type": "string"
+        },
+        "spread": {
+          "type": "number"
+        },
+        "spreadEarly": {
+          "description": "Lookahead line posted before the opener (NFL).",
+          "type": "number"
+        },
+        "spreadOpen": {
+          "type": "number"
+        },
+        "total": {
+          "type": "number"
+        },
+        "totalOpen": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "spread",
+        "total"
+      ],
+      "type": "object"
+    },
+    "Model": {
+      "additionalProperties": false,
+      "properties": {
+        "coverHome": {
+          "type": "number"
+        },
+        "gap": {
+          "description": "Points between the model and the market on the spread.",
+          "type": "number"
+        },
+        "margin": {
+          "type": "number"
+        },
+        "note": {
+          "description": "Short explanation tied to the news (injuries, QB, weather).",
+          "type": "string"
+        },
+        "over": {
+          "type": "number"
+        },
+        "spreadPick": {
+          "$ref": "#/definitions/SidePick"
+        },
+        "total": {
+          "type": "number"
+        },
+        "totalPick": {
+          "$ref": "#/definitions/TotalPick"
+        }
+      },
+      "required": [
+        "margin",
+        "total",
+        "coverHome",
+        "over",
+        "spreadPick",
+        "totalPick"
+      ],
+      "type": "object"
+    },
+    "Prop": {
+      "additionalProperties": false,
+      "properties": {
+        "chance": {
+          "type": "number"
+        },
+        "gameId": {
+          "type": "string"
+        },
+        "gamesUsed": {
+          "type": "number"
+        },
+        "gap": {
+          "type": "number"
+        },
+        "id": {
+          "type": "string"
+        },
+        "league": {
+          "$ref": "#/definitions/League"
+        },
+        "line": {
+          "type": "number"
+        },
+        "market": {
+          "$ref": "#/definitions/PropMarket"
+        },
+        "note": {
+          "type": "string"
+        },
+        "pick": {
+          "enum": [
+            "over",
+            "under"
+          ],
+          "type": "string"
+        },
+        "player": {
+          "type": "string"
+        },
+        "projection": {
+          "type": "number"
+        },
+        "team": {
+          "type": "string"
+        },
+        "weatherAdj": {
+          "description": "Share of the projection moved by weather, % (NFL engine).",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "league",
+        "player",
+        "team",
+        "market",
+        "line",
+        "projection",
+        "pick",
+        "chance",
+        "gap"
+      ],
+      "type": "object"
+    },
+    "PropMarket": {
+      "enum": [
+        "passing_yards",
+        "rushing_yards",
+        "receiving_yards",
+        "receptions"
+      ],
+      "type": "string"
+    },
+    "Result": {
+      "additionalProperties": false,
+      "properties": {
+        "away": {
+          "type": "string"
+        },
+        "awayScore": {
+          "type": "number"
+        },
+        "event": {
+          "type": "string"
+        },
+        "grade": {
+          "additionalProperties": false,
+          "properties": {
+            "spread": {
+              "$ref": "#/definitions/Grade"
+            },
+            "total": {
+              "$ref": "#/definitions/Grade"
+            }
+          },
+          "required": [
+            "spread"
+          ],
+          "type": "object"
+        },
+        "home": {
+          "type": "string"
+        },
+        "homeScore": {
+          "type": "number"
+        },
+        "id": {
+          "type": "string"
+        },
+        "kickoff": {
+          "type": "string"
+        },
+        "league": {
+          "$ref": "#/definitions/League"
+        },
+        "lines": {
+          "additionalProperties": false,
+          "properties": {
+            "spread": {
+              "type": "number"
+            },
+            "total": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "spread"
+          ],
+          "type": "object"
+        },
+        "model": {
+          "additionalProperties": false,
+          "properties": {
+            "margin": {
+              "type": "number"
+            },
+            "spreadPick": {
+              "$ref": "#/definitions/SidePick"
+            },
+            "total": {
+              "type": "number"
+            },
+            "totalPick": {
+              "$ref": "#/definitions/TotalPick"
+            }
+          },
+          "required": [
+            "spreadPick"
+          ],
+          "type": "object"
+        },
+        "round": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "league",
+        "event",
+        "away",
+        "home",
+        "awayScore",
+        "homeScore",
+        "lines",
+        "model",
+        "grade"
+      ],
+      "type": "object"
+    },
+    "SidePick": {
+      "additionalProperties": false,
+      "properties": {
+        "chance": {
+          "type": "number"
+        },
+        "line": {
+          "type": "number"
+        },
+        "team": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "team",
+        "line",
+        "chance"
+      ],
+      "type": "object"
+    },
+    "Status": {
+      "enum": [
+        "Out",
+        "Doubtful",
+        "Questionable"
+      ],
+      "type": "string"
+    },
+    "Team": {
+      "additionalProperties": false,
+      "properties": {
+        "abbr": {
+          "type": "string"
+        },
+        "coach": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "conf": {
+          "type": "string"
+        },
+        "eliminated": {
+          "type": "boolean"
+        },
+        "name": {
+          "type": "string"
+        },
+        "qb": {
+          "type": "string"
+        },
+        "rank": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "rating": {
+          "type": "number"
+        },
+        "record": {
+          "type": "string"
+        },
+        "seed": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "short": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "name",
+        "short"
+      ],
+      "type": "object"
+    },
+    "TotalPick": {
+      "additionalProperties": false,
+      "properties": {
+        "chance": {
+          "type": "number"
+        },
+        "line": {
+          "type": "number"
+        },
+        "side": {
+          "enum": [
+            "over",
+            "under"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "side",
+        "line",
+        "chance"
+      ],
+      "type": "object"
+    },
+    "Weather": {
+      "additionalProperties": false,
+      "properties": {
+        "dome": {
+          "type": "boolean"
+        },
+        "precipPct": {
+          "type": "number"
+        },
+        "precipType": {
+          "enum": [
+            "rain",
+            "snow"
+          ],
+          "type": "string"
+        },
+        "tempF": {
+          "type": "number"
+        },
+        "text": {
+          "type": "string"
+        },
+        "windMph": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "dome"
+      ],
+      "type": "object"
+    }
+  },
+  "properties": {
+    "futures": {
+      "additionalProperties": {
+        "$ref": "#/definitions/Futures"
+      },
+      "description": "Title odds and similar, keyed by team code (college playoff).",
+      "type": "object"
+    },
+    "games": {
+      "description": "Games not yet final (upcoming or live), in kickoff order.",
+      "items": {
+        "$ref": "#/definitions/Game"
+      },
+      "type": "array"
+    },
+    "label": {
+      "description": "What this slate is, for headings: \"Week 17\", \"Bowls & Playoff\".",
+      "type": "string"
+    },
+    "league": {
+      "$ref": "#/definitions/League"
+    },
+    "props": {
+      "items": {
+        "$ref": "#/definitions/Prop"
+      },
+      "type": "array"
+    },
+    "results": {
+      "description": "Graded games, newest last.",
+      "items": {
+        "$ref": "#/definitions/Result"
+      },
+      "type": "array"
+    },
+    "schema": {
+      "const": "btl/1",
+      "type": "string"
+    },
+    "season": {
+      "type": "number"
+    },
+    "sources": {
+      "description": "Where the lines and news came from, one or two plain sentences.",
+      "type": "string"
+    },
+    "teams": {
+      "additionalProperties": {
+        "$ref": "#/definitions/Team"
+      },
+      "type": "object"
+    },
+    "updated": {
+      "description": "When the data was refreshed (ISO).",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema",
+    "league",
+    "season",
+    "label",
+    "updated",
+    "sources",
+    "teams",
+    "games",
+    "props",
+    "results"
+  ],
+  "type": "object"
+}

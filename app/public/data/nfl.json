@@ -1,0 +1,7036 @@
+{
+ "schema": "btl/1",
+ "league": "nfl",
+ "season": 2026,
+ "label": "Week 17",
+ "updated": "2026-12-31T23:54:00.000Z",
+ "sources": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed). Props: FanDuel via Yahoo Sports (Wed) for Thursday night; other props not posted.",
+ "teams": {
+  "SF": {
+   "code": "SF",
+   "name": "San Francisco 49ers",
+   "short": "49ers",
+   "record": "13-2",
+   "conf": "NFC",
+   "seed": 1,
+   "eliminated": false
+  },
+  "LAC": {
+   "code": "LAC",
+   "name": "Los Angeles Chargers",
+   "short": "Chargers",
+   "record": "3-12",
+   "conf": "AFC",
+   "seed": 15,
+   "eliminated": true
+  },
+  "SEA": {
+   "code": "SEA",
+   "name": "Seattle Seahawks",
+   "short": "Seahawks",
+   "record": "10-5",
+   "conf": "NFC",
+   "seed": 7,
+   "eliminated": false
+  },
+  "PHI": {
+   "code": "PHI",
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "record": "4-11",
+   "conf": "NFC",
+   "seed": 16,
+   "eliminated": true
+  },
+  "CHI": {
+   "code": "CHI",
+   "name": "Chicago Bears",
+   "short": "Bears",
+   "record": "12-3",
+   "conf": "NFC",
+   "seed": 2,
+   "eliminated": false
+  },
+  "BUF": {
+   "code": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "record": "13-2",
+   "conf": "AFC",
+   "seed": 1,
+   "eliminated": false
+  },
+  "CIN": {
+   "code": "CIN",
+   "name": "Cincinnati Bengals",
+   "short": "Bengals",
+   "record": "10-5",
+   "conf": "AFC",
+   "seed": 4,
+   "eliminated": false
+  },
+  "CAR": {
+   "code": "CAR",
+   "name": "Carolina Panthers",
+   "short": "Panthers",
+   "record": "9-6",
+   "conf": "NFC",
+   "seed": 3,
+   "eliminated": false
+  },
+  "MIA": {
+   "code": "MIA",
+   "name": "Miami Dolphins",
+   "short": "Dolphins",
+   "record": "1-14",
+   "conf": "AFC",
+   "seed": 16,
+   "eliminated": true
+  },
+  "GB": {
+   "code": "GB",
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "record": "8-7",
+   "conf": "NFC",
+   "seed": 9,
+   "eliminated": false
+  },
+  "JAX": {
+   "code": "JAX",
+   "name": "Jacksonville Jaguars",
+   "short": "Jaguars",
+   "record": "11-4",
+   "conf": "AFC",
+   "seed": 3,
+   "eliminated": false
+  },
+  "HOU": {
+   "code": "HOU",
+   "name": "Houston Texans",
+   "short": "Texans",
+   "record": "6-9",
+   "conf": "AFC",
+   "seed": 9,
+   "eliminated": true
+  },
+  "CLE": {
+   "code": "CLE",
+   "name": "Cleveland Browns",
+   "short": "Browns",
+   "record": "8-7",
+   "conf": "AFC",
+   "seed": 8,
+   "eliminated": false
+  },
+  "NYG": {
+   "code": "NYG",
+   "name": "New York Giants",
+   "short": "Giants",
+   "record": "8-6-1",
+   "conf": "NFC",
+   "seed": 4,
+   "eliminated": false
+  },
+  "BAL": {
+   "code": "BAL",
+   "name": "Baltimore Ravens",
+   "short": "Ravens",
+   "record": "5-9-1",
+   "conf": "AFC",
+   "seed": 11,
+   "eliminated": true
+  },
+  "PIT": {
+   "code": "PIT",
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers",
+   "record": "8-6-1",
+   "conf": "AFC",
+   "seed": 6,
+   "eliminated": false
+  },
+  "NO": {
+   "code": "NO",
+   "name": "New Orleans Saints",
+   "short": "Saints",
+   "record": "5-10",
+   "conf": "NFC",
+   "seed": 15,
+   "eliminated": true
+  },
+  "TB": {
+   "code": "TB",
+   "name": "Tampa Bay Buccaneers",
+   "short": "Buccaneers",
+   "record": "6-9",
+   "conf": "NFC",
+   "seed": 11,
+   "eliminated": true
+  },
+  "IND": {
+   "code": "IND",
+   "name": "Indianapolis Colts",
+   "short": "Colts",
+   "record": "4-11",
+   "conf": "AFC",
+   "seed": 13,
+   "eliminated": true
+  },
+  "TEN": {
+   "code": "TEN",
+   "name": "Tennessee Titans",
+   "short": "Titans",
+   "record": "3-12",
+   "conf": "AFC",
+   "seed": 14,
+   "eliminated": true
+  },
+  "ATL": {
+   "code": "ATL",
+   "name": "Atlanta Falcons",
+   "short": "Falcons",
+   "record": "4-11",
+   "conf": "NFC",
+   "seed": 13,
+   "eliminated": true
+  },
+  "WAS": {
+   "code": "WAS",
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "record": "7-7-1",
+   "conf": "NFC",
+   "seed": 10,
+   "eliminated": false
+  },
+  "NYJ": {
+   "code": "NYJ",
+   "name": "New York Jets",
+   "short": "Jets",
+   "record": "6-9",
+   "conf": "AFC",
+   "seed": 12,
+   "eliminated": true
+  },
+  "ARI": {
+   "code": "ARI",
+   "name": "Arizona Cardinals",
+   "short": "Cardinals",
+   "record": "4-11",
+   "conf": "NFC",
+   "seed": 14,
+   "eliminated": true
+  },
+  "DAL": {
+   "code": "DAL",
+   "name": "Dallas Cowboys",
+   "short": "Cowboys",
+   "record": "5-10",
+   "conf": "NFC",
+   "seed": 12,
+   "eliminated": true
+  },
+  "LA": {
+   "code": "LA",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "record": "8-7",
+   "conf": "NFC",
+   "seed": 8,
+   "eliminated": false
+  },
+  "DEN": {
+   "code": "DEN",
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "record": "11-4",
+   "conf": "AFC",
+   "seed": 2,
+   "eliminated": false
+  },
+  "LV": {
+   "code": "LV",
+   "name": "Las Vegas Raiders",
+   "short": "Raiders",
+   "record": "6-9",
+   "conf": "AFC",
+   "seed": 10,
+   "eliminated": true
+  },
+  "DET": {
+   "code": "DET",
+   "name": "Detroit Lions",
+   "short": "Lions",
+   "record": "12-3",
+   "conf": "NFC",
+   "seed": 5,
+   "eliminated": false
+  },
+  "MIN": {
+   "code": "MIN",
+   "name": "Minnesota Vikings",
+   "short": "Vikings",
+   "record": "10-5",
+   "conf": "NFC",
+   "seed": 6,
+   "eliminated": false
+  },
+  "NE": {
+   "code": "NE",
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "record": "8-7",
+   "conf": "AFC",
+   "seed": 7,
+   "eliminated": false
+  },
+  "KC": {
+   "code": "KC",
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs",
+   "record": "10-5",
+   "conf": "AFC",
+   "seed": 5,
+   "eliminated": false
+  }
+ },
+ "games": [
+  {
+   "id": "nfl-2026-w17-bal-cin",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-01T01:15:00Z",
+   "away": "BAL",
+   "home": "CIN",
+   "neutral": false,
+   "lines": {
+    "spread": -10.5,
+    "total": 51.5,
+    "spreadOpen": -7,
+    "totalOpen": 50.5,
+    "spreadEarly": -7,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": 9.9,
+    "total": 52,
+    "coverHome": 47,
+    "over": 51.4,
+    "spreadPick": {
+     "team": "BAL",
+     "line": 10.5,
+     "chance": 53
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 51.5,
+     "chance": 51.4
+    },
+    "gap": 0.6
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 32,
+    "windMph": 3,
+    "precipPct": 10,
+    "precipType": "rain",
+    "text": "Cloudy, low 30s, light wind (footballdb, Thu 3:20 p.m.)"
+   },
+   "rest": {
+    "away": 4,
+    "home": 5
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Kyle Hamilton",
+      "pos": "S",
+      "status": "Out",
+      "cost": 0.8
+     },
+     {
+      "player": "Marlon Humphrey",
+      "pos": "CB",
+      "status": "Out",
+      "cost": 0.5
+     },
+     {
+      "player": "Ronnie Stanley",
+      "pos": "OT",
+      "status": "Out",
+      "cost": 0.5
+     },
+     {
+      "player": "Chidobe Awuzie",
+      "pos": "CB",
+      "status": "Out",
+      "cost": 0.3
+     }
+    ],
+    "home": [
+     {
+      "player": "Dax Hill",
+      "pos": "CB",
+      "status": "Out",
+      "cost": 0.4
+     },
+     {
+      "player": "Dalton Risner",
+      "pos": "G",
+      "status": "Out",
+      "cost": 0.3
+     },
+     {
+      "player": "Shemar Stewart",
+      "pos": "DE",
+      "status": "Out",
+      "cost": 0.2
+     },
+     {
+      "player": "Cedric Johnson",
+      "pos": "DE",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Swayze Bozeman",
+      "pos": "LB",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Erick All",
+      "pos": "TE",
+      "status": "Out",
+      "cost": 0.2
+     },
+     {
+      "player": "Brian Parker II",
+      "pos": "G",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Landon Robinson",
+      "pos": "DT",
+      "status": "Out",
+      "cost": 0.1
+     }
+    ]
+   },
+   "story": "Thursday night (New Year's Eve). Cincinnati (10-5) clinches the AFC North with a win over Baltimore; Joe Burrow and RB Chase Brown are cleared, while CB Dax Hill, G Dalton Risner and DEs Shemar Stewart and Cedric Johnson are among the Bengals' inactives. Baltimore (5-9-1) is eliminated, Jacoby Brissett starts for Lamar Jackson, and S Kyle Hamilton, CBs Marlon Humphrey and Chidobe Awuzie and LT Ronnie Stanley are out. The Bengals won the first meeting 35-13; cloudy and low 30s at kickoff.",
+   "moveRead": "Cincinnati has held at -10.5 into kickoff after climbing from -7, well past the key number 7, on Baltimore's long injury list (Hamilton, Humphrey, Awuzie, Stanley) and Lamar Jackson's absence. About 65% of bets and 71% of money are on the Bengals, so this looks like injury news plus public money; it sits just past our projection (CIN by 9.9).",
+   "qbs": "Jacoby Brissett vs Joe Burrow"
+  },
+  {
+   "id": "nfl-2026-w17-was-jax",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-02T21:30:00Z",
+   "away": "WAS",
+   "home": "JAX",
+   "neutral": false,
+   "lines": {
+    "spread": -6.5,
+    "total": 43.5,
+    "spreadOpen": -7.5,
+    "totalOpen": 46.5,
+    "spreadEarly": -7.5,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": 11.1,
+    "total": 44.7,
+    "coverHome": 63.7,
+    "over": 53.6,
+    "spreadPick": {
+     "team": "JAX",
+     "line": -6.5,
+     "chance": 63.7
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 43.5,
+     "chance": 53.6
+    },
+    "gap": 4.6,
+    "note": "Jacksonville ruled out WR Brian Thomas Jr. (hamstring) and G Wyatt Milum, with CB Travis Hunter and S Jessie Bates questionable; Washington is without Terry McLaurin and Treylon Burks, and both starting safeties (Percy Butler, Quan Martin) are out. The Thomas news cuts against the Jacksonville side."
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 62,
+    "windMph": 4,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Clear, low 60s, light wind"
+   },
+   "rest": {
+    "away": 7,
+    "home": 6
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Terry McLaurin",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.9
+     },
+     {
+      "player": "Treylon Burks",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.2
+     },
+     {
+      "player": "Stefon Diggs",
+      "pos": "WR",
+      "status": "Questionable",
+      "cost": 0.4
+     },
+     {
+      "player": "Quan Martin",
+      "pos": "S",
+      "status": "Out",
+      "cost": 0.3
+     },
+     {
+      "player": "Percy Butler",
+      "pos": "S",
+      "status": "Out",
+      "cost": 0.2
+     }
+    ],
+    "home": [
+     {
+      "player": "Brian Thomas Jr.",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.6
+     },
+     {
+      "player": "Wyatt Milum",
+      "pos": "G",
+      "status": "Out",
+      "cost": 0.3
+     },
+     {
+      "player": "Travis Hunter",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.4
+     },
+     {
+      "player": "Jessie Bates",
+      "pos": "S",
+      "status": "Questionable",
+      "cost": 0.5
+     }
+    ]
+   },
+   "story": "Saturday 4:30 p.m. ET. Jacksonville (11-4) has won the AFC South and is tied with Denver at 11-4 in the race for the No. 2 seed, but WR Brian Thomas Jr. (hamstring) is out. Washington (7-7-1) needs a win and a Giants loss to stay alive in the NFC East; Terry McLaurin is out for the season, Treylon Burks won't play and both starting safeties are out.",
+   "moveRead": "Jacksonville came down from -7.5 through 7 to -6.5 and has held there; the total has fallen 3 points from 46.5 to 43.5, likely reflecting Washington's thin receiving corps without Terry McLaurin. The spread move went away from our projection (JAX by 11.1).",
+   "qbs": "Jayden Daniels vs Trevor Lawrence"
+  },
+  {
+   "id": "nfl-2026-w17-kc-lac",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T01:00:00Z",
+   "away": "KC",
+   "home": "LAC",
+   "neutral": false,
+   "lines": {
+    "spread": 7.5,
+    "total": 43.5,
+    "spreadOpen": 7.5,
+    "totalOpen": 45.5,
+    "spreadEarly": 7.5,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": -5,
+    "total": 39.7,
+    "coverHome": 59,
+    "over": 39.1,
+    "spreadPick": {
+     "team": "LAC",
+     "line": 7.5,
+     "chance": 59
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 43.5,
+     "chance": 60.9
+    },
+    "gap": 2.5
+   },
+   "weather": {
+    "dome": true,
+    "tempF": 72,
+    "windMph": 0,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Dome (SoFi)"
+   },
+   "rest": {
+    "away": 6,
+    "home": 6
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Xavier Worthy",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.4
+     },
+     {
+      "player": "L'Jarius Sneed",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "Omarr Norman-Lott",
+      "pos": "DT",
+      "status": "Out",
+      "cost": 0.1
+     }
+    ],
+    "home": [
+     {
+      "player": "David Njoku",
+      "pos": "TE",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "Tre' Harris",
+      "pos": "WR",
+      "status": "Questionable",
+      "cost": 0.2
+     },
+     {
+      "player": "Isaiah World",
+      "pos": "OT",
+      "status": "Out",
+      "cost": 0.3
+     },
+     {
+      "player": "Daiyan Henley",
+      "pos": "LB",
+      "status": "Out",
+      "cost": 0.4
+     }
+    ]
+   },
+   "story": "Saturday 8 p.m. ET, indoors at SoFi. Kansas City (10-5) clinches a playoff spot with a win and trails Denver (11-4) by a game in the AFC West; WR Xavier Worthy has been ruled out. The Chargers (3-12) are eliminated and will be without OT Isaiah World and LB Daiyan Henley.",
+   "moveRead": "The spread is back at the 7.5 opener after Borgata reported respected money on the Chargers at +8. The total fell 2 points to 43.5, toward our projection (39.7). Our projection: KC by 5.0.",
+   "qbs": "Patrick Mahomes vs Justin Herbert"
+  },
+  {
+   "id": "nfl-2026-w17-no-atl",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "away": "NO",
+   "home": "ATL",
+   "neutral": false,
+   "lines": {
+    "spread": 2.5,
+    "total": 45.5,
+    "spreadOpen": 2.5,
+    "totalOpen": 44.5,
+    "spreadEarly": -1,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": 1.6,
+    "total": 45,
+    "coverHome": 60.1,
+    "over": 48.7,
+    "spreadPick": {
+     "team": "ATL",
+     "line": 2.5,
+     "chance": 60.1
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 45.5,
+     "chance": 51.3
+    },
+    "gap": 4.1,
+    "note": "Drake London was upgraded to a full practice Thursday and Bijan Robinson practiced fully again, so Atlanta looks close to full strength; Kyle Pitts (foot) was limited. Spencer Rattler starts for New Orleans. The line has ticked from NO -3 to -2.5."
+   },
+   "weather": {
+    "dome": true,
+    "tempF": 72,
+    "windMph": 0,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Retractable roof, closed"
+   },
+   "rest": {
+    "away": 7,
+    "home": 7
+   },
+   "availability": {
+    "away": [],
+    "home": [
+     {
+      "player": "Drake London",
+      "pos": "WR",
+      "status": "Questionable",
+      "cost": 1
+     },
+     {
+      "player": "Kyle Pitts",
+      "pos": "TE",
+      "status": "Questionable",
+      "cost": 0.4
+     }
+    ]
+   },
+   "story": "NFC South rivals, both eliminated. New Orleans (5-10) will be without QB Tyler Shough (shoulder), so Spencer Rattler starts. Atlanta (4-11) got Bijan Robinson back to full practice, and Drake London was upgraded to full on Thursday after his concussion.",
+   "moveRead": "New Orleans has slipped from -3 back to -2.5, off the key number 3, and the total rose a point to 45.5 as Drake London was upgraded to a full practice and Bijan Robinson stayed full. Atlanta's health likely explains it; the move is toward our projection (ATL by 1.6).",
+   "qbs": "Spencer Rattler vs Daniel Jones"
+  },
+  {
+   "id": "nfl-2026-w17-sea-car",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "away": "SEA",
+   "home": "CAR",
+   "neutral": false,
+   "lines": {
+    "spread": 3.5,
+    "total": 45.5,
+    "spreadOpen": 3.5,
+    "totalOpen": 46.5,
+    "spreadEarly": 3.5,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": -4.1,
+    "total": 45.9,
+    "coverHome": 48.1,
+    "over": 51.1,
+    "spreadPick": {
+     "team": "SEA",
+     "line": -3.5,
+     "chance": 51.9
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 45.5,
+     "chance": 51.1
+    },
+    "gap": 0.6
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 47,
+    "windMph": 3,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Clear, upper 40s, light wind"
+   },
+   "rest": {
+    "away": 9,
+    "home": 7
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Zach Charbonnet",
+      "pos": "RB",
+      "status": "Questionable",
+      "cost": 0.3
+     }
+    ],
+    "home": [
+     {
+      "player": "Damien Lewis",
+      "pos": "G",
+      "status": "Out",
+      "cost": 0.4
+     },
+     {
+      "player": "Darren Waller",
+      "pos": "TE",
+      "status": "Questionable",
+      "cost": 0.2
+     }
+    ]
+   },
+   "story": "Seattle (10-5) holds the NFC's No. 7 seed and clinches a playoff spot with a win; San Francisco (13-2) has already won the NFC West. Carolina (9-6) has already won the NFC South and holds the NFC's No. 3 seed after the Giants lost. Seahawks RB Zach Charbonnet (concussion) is hoping to return.",
+   "moveRead": "Seattle is back up to -3.5 after touching -3, so books didn't want to sit on the key number; that usually means some Seahawks money at -3. The bounce moved toward our projection (SEA by 4.1). Sunny, light wind forecast.",
+   "qbs": "Sam Darnold vs Bryce Young"
+  },
+  {
+   "id": "nfl-2026-w17-ind-cle",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "away": "IND",
+   "home": "CLE",
+   "neutral": false,
+   "lines": {
+    "spread": -6.5,
+    "total": 41.5,
+    "spreadOpen": -6,
+    "totalOpen": 40.5,
+    "spreadEarly": -5,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": 3.9,
+    "total": 43,
+    "coverHome": 42.3,
+    "over": 54.4,
+    "spreadPick": {
+     "team": "IND",
+     "line": 6.5,
+     "chance": 57.7
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 41.5,
+     "chance": 54.4
+    },
+    "gap": 2.6
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 38,
+    "windMph": 5,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Clear to partly cloudy, upper 30s, light wind"
+   },
+   "rest": {
+    "away": 8,
+    "home": 7
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Alec Pierce",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.4
+     },
+     {
+      "player": "Bernhard Raimann",
+      "pos": "OT",
+      "status": "Out",
+      "cost": 0.4
+     }
+    ],
+    "home": [
+     {
+      "player": "Tyson Campbell",
+      "pos": "CB",
+      "status": "Out",
+      "cost": 0.4
+     }
+    ]
+   },
+   "story": "Cleveland (8-7) sits one spot out of the AFC playoffs, behind New England on a tiebreaker, and likely needs to win out; CB Tyson Campbell is the only Brown expected to miss the game. Indianapolis (4-11) is eliminated and lost LT Bernhard Raimann (hip) for the season; Anthony Richardson is expected to play through elbow and pectoral injuries. Clear and upper 30s in Cleveland.",
+   "moveRead": "Cleveland has swung back from -4.5 to -6.5, past its -6 opener, with roughly 71% of bets and 77% of money on the Browns. The Browns' injury report cleared up (only CB Tyson Campbell expected out) and Indianapolis lost LT Bernhard Raimann, which likely explains the rebound; it moved away from our projection (CLE by 3.9).",
+   "qbs": "Anthony Richardson vs Shedeur Sanders"
+  },
+  {
+   "id": "nfl-2026-w17-nyg-dal",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "away": "NYG",
+   "home": "DAL",
+   "neutral": false,
+   "lines": {
+    "spread": -3,
+    "total": 53.5,
+    "spreadOpen": -2.5,
+    "totalOpen": 52.5,
+    "spreadEarly": -2,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": 3.4,
+    "total": 54.5,
+    "coverHome": 52.5,
+    "over": 52.8,
+    "spreadPick": {
+     "team": "DAL",
+     "line": -3,
+     "chance": 52.5
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 53.5,
+     "chance": 52.8
+    },
+    "gap": 0.4
+   },
+   "weather": {
+    "dome": true,
+    "tempF": 72,
+    "windMph": 0,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Retractable roof, closed"
+   },
+   "rest": {
+    "away": 6,
+    "home": 7
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "J.J. McCarthy",
+      "pos": "QB",
+      "status": "Out",
+      "cost": 3
+     },
+     {
+      "player": "Darnell Mooney",
+      "pos": "WR",
+      "status": "Questionable",
+      "cost": 0.3
+     }
+    ],
+    "home": [
+     {
+      "player": "CeeDee Lamb",
+      "pos": "WR",
+      "status": "Questionable",
+      "cost": 1.1
+     },
+     {
+      "player": "Jake Ferguson",
+      "pos": "TE",
+      "status": "Out",
+      "cost": 0.5
+     },
+     {
+      "player": "Luke Schoonmaker",
+      "pos": "TE",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Jonathan Mingo",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Shavon Revel Jr.",
+      "pos": "CB",
+      "status": "Out",
+      "cost": 0.2
+     }
+    ]
+   },
+   "story": "The Giants (8-6-1) hold the NFC's No. 4 seed; a win plus a Washington loss clinches the NFC East. J.J. McCarthy (fractured right thumb) did not practice, so Jameis Winston starts. Dallas (5-10) is eliminated; CeeDee Lamb (concussion) did not practice Thursday, and TEs Jake Ferguson and Luke Schoonmaker and WR Jonathan Mingo are on IR.",
+   "moveRead": "Dallas went from -2.5 to -3.5 on J.J. McCarthy's fractured thumb and has now settled back on the key number 3, likely some Giants money at +3.5 with CeeDee Lamb still in concussion protocol. Our projection (DAL by 3.4) sits right around the current number.",
+   "qbs": "Jameis Winston vs Dak Prescott"
+  },
+  {
+   "id": "nfl-2026-w17-buf-mia",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "away": "BUF",
+   "home": "MIA",
+   "neutral": false,
+   "lines": {
+    "spread": 15.5,
+    "total": 43.5,
+    "spreadOpen": 15.5,
+    "totalOpen": 46.5,
+    "spreadEarly": 15.5,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": -13.2,
+    "total": 47.7,
+    "coverHome": 57.2,
+    "over": 62.2,
+    "spreadPick": {
+     "team": "MIA",
+     "line": 15.5,
+     "chance": 57.2
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 43.5,
+     "chance": 62.2
+    },
+    "gap": 2.3
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 72,
+    "windMph": 5,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Clear to partly cloudy, low 70s"
+   },
+   "rest": {
+    "away": 9,
+    "home": 7
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "DJ Moore",
+      "pos": "WR",
+      "status": "Questionable",
+      "cost": 0.4
+     },
+     {
+      "player": "Dalton Kincaid",
+      "pos": "TE",
+      "status": "Questionable",
+      "cost": 0.4
+     },
+     {
+      "player": "Joshua Palmer",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.2
+     },
+     {
+      "player": "Dawson Knox",
+      "pos": "TE",
+      "status": "Questionable",
+      "cost": 0.2
+     }
+    ],
+    "home": [
+     {
+      "player": "De'Von Achane",
+      "pos": "RB",
+      "status": "Out",
+      "cost": 1
+     },
+     {
+      "player": "Malik Washington",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.3
+     }
+    ]
+   },
+   "story": "Buffalo (13-2) clinches the AFC's No. 1 seed and a first-round bye with a win. WR DJ Moore and TEs Dalton Kincaid and Dawson Knox did not practice Thursday. Miami (1-14) turns to Kyle McCord after Malik Willis's season-ending core muscle surgery; De'Von Achane is out for the season.",
+   "moveRead": "Buffalo has come back down from -16.5 to -15.5 at DraftKings (some books still -17) as WR DJ Moore and TEs Dalton Kincaid and Dawson Knox missed Thursday's practice. The dip moved toward our projection (BUF by 13.2).",
+   "qbs": "Josh Allen vs Kyle McCord"
+  },
+  {
+   "id": "nfl-2026-w17-min-nyj",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "away": "MIN",
+   "home": "NYJ",
+   "neutral": false,
+   "lines": {
+    "spread": 4.5,
+    "total": 38.5,
+    "spreadOpen": 4.5,
+    "totalOpen": 39.5,
+    "spreadEarly": 3.5,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": -2.3,
+    "total": 38.5,
+    "coverHome": 56.6,
+    "over": 49.9,
+    "spreadPick": {
+     "team": "NYJ",
+     "line": 4.5,
+     "chance": 56.6
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 38.5,
+     "chance": 50.1
+    },
+    "gap": 2.2
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 37,
+    "windMph": 9,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Clear, upper 30s, north wind 9 mph"
+   },
+   "rest": {
+    "away": 8,
+    "home": 7
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Gavin Bartholomew",
+      "pos": "TE",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Kyle Van Noy",
+      "pos": "OLB",
+      "status": "Questionable",
+      "cost": 0.2
+     }
+    ],
+    "home": [
+     {
+      "player": "Geno Smith",
+      "pos": "QB",
+      "status": "Questionable",
+      "cost": 2
+     }
+    ]
+   },
+   "story": "Minnesota (10-5) clinches a playoff spot with a win; the Vikings waived veteran QB Carson Wentz on Thursday. The Jets (6-9) say Geno Smith (low-grade MCL sprain) starts if healthy; he was limited Wednesday and Thursday, and rookie Cade Klubnik is next up. Clear and upper 30s forecast.",
+   "moveRead": "The spread is steady at the 4.5 opener; the total dipped from 39.5 to 37.5 and has ticked back to 38.5 with Geno Smith limited at practice. Our projection: MIN by 2.3, total 38.5.",
+   "qbs": "Kirk Cousins vs Cade Klubnik"
+  },
+  {
+   "id": "nfl-2026-w17-la-tb",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "away": "LA",
+   "home": "TB",
+   "neutral": false,
+   "lines": {
+    "spread": 3.5,
+    "total": 40.5,
+    "spreadOpen": 3.5,
+    "totalOpen": 40.5,
+    "spreadEarly": 4.5,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": -2,
+    "total": 44.3,
+    "coverHome": 54.5,
+    "over": 60.9,
+    "spreadPick": {
+     "team": "TB",
+     "line": 3.5,
+     "chance": 54.5
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 40.5,
+     "chance": 60.9
+    },
+    "gap": 1.5
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 69,
+    "windMph": 7,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Clear to partly cloudy, near 70"
+   },
+   "rest": {
+    "away": 9,
+    "home": 7
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Davante Adams",
+      "pos": "WR",
+      "status": "Doubtful",
+      "cost": 0.8
+     },
+     {
+      "player": "Puka Nacua",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 1
+     },
+     {
+      "player": "Terrance Ferguson",
+      "pos": "TE",
+      "status": "Out",
+      "cost": 0.2
+     },
+     {
+      "player": "Emmanuel Forbes",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.3
+     }
+    ],
+    "home": [
+     {
+      "player": "Bucky Irving",
+      "pos": "RB",
+      "status": "Doubtful",
+      "cost": 0.5
+     },
+     {
+      "player": "Antoine Winfield Jr.",
+      "pos": "S",
+      "status": "Out",
+      "cost": 0.6
+     },
+     {
+      "player": "Josiah Trotter",
+      "pos": "LB",
+      "status": "Out",
+      "cost": 0.2
+     }
+    ]
+   },
+   "story": "The Rams (8-7) lost 20-13 at Seattle and are a long shot for a wild card. Davante Adams (hamstring) is unlikely to play and Puka Nacua is on IR. Tampa Bay (6-9) is eliminated, expects to be without RB Bucky Irving and put S Antoine Winfield Jr. and LB Josiah Trotter on injured reserve.",
+   "moveRead": "No change from the 3.5 opener at most books (BetMGM touched -4). Davante Adams being unlikely and Bucky Irving doubtful roughly offset. Our projection: LA by 2.0.",
+   "qbs": "Matthew Stafford vs Baker Mayfield"
+  },
+  {
+   "id": "nfl-2026-w17-pit-ten",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "away": "PIT",
+   "home": "TEN",
+   "neutral": false,
+   "lines": {
+    "spread": 2.5,
+    "total": 38.5,
+    "spreadOpen": 2.5,
+    "totalOpen": 38.5,
+    "spreadEarly": 1.5,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": -3,
+    "total": 41.6,
+    "coverHome": 46,
+    "over": 59,
+    "spreadPick": {
+     "team": "PIT",
+     "line": -2.5,
+     "chance": 54
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 38.5,
+     "chance": 59
+    },
+    "gap": 0.5
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 55,
+    "windMph": 8,
+    "precipPct": 10,
+    "precipType": "rain",
+    "text": "Cloudy, mid-50s"
+   },
+   "rest": {
+    "away": 7,
+    "home": 7
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Pat Freiermuth",
+      "pos": "TE",
+      "status": "Questionable",
+      "cost": 0.3
+     }
+    ],
+    "home": [
+     {
+      "player": "Carnell Tate",
+      "pos": "WR",
+      "status": "Doubtful",
+      "cost": 0.4
+     },
+     {
+      "player": "Wan'Dale Robinson",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.4
+     },
+     {
+      "player": "Cordale Flott",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "Kevin Winston Jr.",
+      "pos": "S",
+      "status": "Questionable",
+      "cost": 0.2
+     }
+    ]
+   },
+   "story": "Pittsburgh (8-6-1) holds the AFC's No. 6 seed and turns to rookie Drew Allar after Will Howard's four-interception day; Mason Rudolph (hamstring) is not practicing. Tennessee (3-12) is eliminated; WR Carnell Tate (ankle) and CB Cordale Flott (concussion) did not practice Thursday.",
+   "moveRead": "Pittsburgh dipped from -2.5 to -1.5 as the Drew Allar switch sank in, then went back to -2.5, likely as Titans WR Carnell Tate missed practice; the total is back at the 38.5 opener. The rebound moved toward our projection (PIT by 3.0).",
+   "qbs": "Drew Allar vs Cam Ward"
+  },
+  {
+   "id": "nfl-2026-w17-lv-ari",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T21:05:00Z",
+   "away": "LV",
+   "home": "ARI",
+   "neutral": false,
+   "lines": {
+    "spread": 5.5,
+    "total": 46.5,
+    "spreadOpen": 4.5,
+    "totalOpen": 46.5,
+    "spreadEarly": 3,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": -1.1,
+    "total": 50.5,
+    "coverHome": 62.6,
+    "over": 61.5,
+    "spreadPick": {
+     "team": "ARI",
+     "line": 5.5,
+     "chance": 62.6
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 46.5,
+     "chance": 61.5
+    },
+    "gap": 4.4,
+    "note": "Carson Beck stays at quarterback for Arizona; Las Vegas is drawing roughly three-quarters of spread bets (RotoWire/BetMGM). No new injury news found that explains the gap."
+   },
+   "weather": {
+    "dome": true,
+    "tempF": 72,
+    "windMph": 0,
+    "precipPct": 0,
+    "precipType": "rain",
+    "text": "Retractable roof"
+   },
+   "rest": {
+    "away": 7,
+    "home": 7
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Mike Washington Jr.",
+      "pos": "RB",
+      "status": "Questionable",
+      "cost": 0.2
+     },
+     {
+      "player": "Ian Thomas",
+      "pos": "TE",
+      "status": "Questionable",
+      "cost": 0.1
+     },
+     {
+      "player": "Taron Johnson",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "Michael Mayer",
+      "pos": "TE",
+      "status": "Questionable",
+      "cost": 0.2
+     }
+    ],
+    "home": [
+     {
+      "player": "Michael Wilson",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.4
+     }
+    ]
+   },
+   "story": "Both teams are eliminated. Las Vegas (6-9) beat Tennessee 16-10 behind rookie Fernando Mendoza; RB Mike Washington Jr. and TE Ian Thomas are in concussion protocol. Arizona (4-11) keeps Carson Beck at quarterback after a 41-16 loss at New Orleans.",
+   "moveRead": "Las Vegas went from -4.5 to -5.5 (some books -6) with about 74% of bets and 79% of money on the Raiders, so this looks like public money rather than news. The move went away from our projection (LV by 1.1).",
+   "qbs": "Fernando Mendoza vs Carson Beck"
+  },
+  {
+   "id": "nfl-2026-w17-det-chi",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T21:25:00Z",
+   "away": "DET",
+   "home": "CHI",
+   "neutral": false,
+   "lines": {
+    "spread": -5.5,
+    "total": 49.5,
+    "spreadOpen": -3.5,
+    "totalOpen": 51.5,
+    "spreadEarly": -3.5,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": 2.8,
+    "total": 51.5,
+    "coverHome": 42.5,
+    "over": 55.9,
+    "spreadPick": {
+     "team": "DET",
+     "line": 5.5,
+     "chance": 57.5
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 49.5,
+     "chance": 55.9
+    },
+    "gap": 2.7
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 41,
+    "windMph": 12,
+    "precipPct": 15,
+    "precipType": "rain",
+    "text": "Cloudy, about 40, SE wind 12 mph, gusts near 20"
+   },
+   "rest": {
+    "away": 6,
+    "home": 9
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Brian Branch",
+      "pos": "S",
+      "status": "Questionable",
+      "cost": 0.5
+     },
+     {
+      "player": "Kerby Joseph",
+      "pos": "S",
+      "status": "Questionable",
+      "cost": 0.4
+     },
+     {
+      "player": "Kelvin Beachum",
+      "pos": "OT",
+      "status": "Questionable",
+      "cost": 0.2
+     },
+     {
+      "player": "Isiah Pacheco",
+      "pos": "RB",
+      "status": "Questionable",
+      "cost": 0.1
+     }
+    ],
+    "home": [
+     {
+      "player": "Kyle Monangai",
+      "pos": "RB",
+      "status": "Out",
+      "cost": 0.3
+     },
+     {
+      "player": "Cole Kmet",
+      "pos": "TE",
+      "status": "Out",
+      "cost": 0.3
+     },
+     {
+      "player": "Kyler Gordon",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.4
+     },
+     {
+      "player": "Darnell Wright",
+      "pos": "OT",
+      "status": "Questionable",
+      "cost": 0.4
+     },
+     {
+      "player": "Jonah Jackson",
+      "pos": "G",
+      "status": "Questionable",
+      "cost": 0.3
+     }
+    ]
+   },
+   "story": "For the NFC North title: Detroit (12-3) and Chicago (12-3) are level, and the winner at Soldier Field clinches the division. Jahmyr Gibbs and Amon-Ra St. Brown are healthy for Detroit, while the Bears are without RB Kyle Monangai and had CB Kyler Gordon, OT Darnell Wright and G Jonah Jackson miss Thursday's practice. Cloudy and about 40 with a 12 mph wind.",
+   "moveRead": "Chicago has held at -5.5 after moving from -3.5, through 4 and off the key number 3, even though about 77% of bets and 80% of money are on Detroit; a move against lopsided public money usually signals sharp action on the Bears. Gibbs and St. Brown look fine, so injuries don't explain it. The move went away from our projection (CHI by 2.8).",
+   "qbs": "Jared Goff vs Caleb Williams"
+  },
+  {
+   "id": "nfl-2026-w17-phi-sf",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-03T21:25:00Z",
+   "away": "PHI",
+   "home": "SF",
+   "neutral": false,
+   "lines": {
+    "spread": -16.5,
+    "total": 41.5,
+    "spreadOpen": -17.5,
+    "totalOpen": 46.5,
+    "spreadEarly": -16.5,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": 14.3,
+    "total": 45.5,
+    "coverHome": 43.1,
+    "over": 61.6,
+    "spreadPick": {
+     "team": "PHI",
+     "line": 16.5,
+     "chance": 56.9
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 41.5,
+     "chance": 61.6
+    },
+    "gap": 2.2
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 57,
+    "windMph": 6,
+    "precipPct": 55,
+    "precipType": "rain",
+    "text": "Rain chance; Thu forecasts range from drizzle with light wind to steady rain"
+   },
+   "rest": {
+    "away": 10,
+    "home": 7
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Joe Milton III",
+      "pos": "QB",
+      "status": "Out",
+      "cost": 1
+     },
+     {
+      "player": "Saquon Barkley",
+      "pos": "RB",
+      "status": "Out",
+      "cost": 1
+     }
+    ],
+    "home": [
+     {
+      "player": "Deebo Samuel",
+      "pos": "WR",
+      "status": "Questionable",
+      "cost": 0.5
+     },
+     {
+      "player": "Mike Evans",
+      "pos": "WR",
+      "status": "Questionable",
+      "cost": 0.6
+     },
+     {
+      "player": "Mykel Williams",
+      "pos": "DE",
+      "status": "Questionable",
+      "cost": 0.3
+     }
+    ]
+   },
+   "story": "San Francisco (13-2) leads Chicago and Detroit by a game for the NFC's No. 1 seed. Philadelphia (4-11) is eliminated and put QB Joe Milton III and RB Saquon Barkley on injured reserve, so Tanner McKee starts. 49ers WRs Deebo Samuel (shoulder) and Mike Evans (Achilles) are questionable; rain is possible, though Thursday's forecasts disagree on how much.",
+   "moveRead": "The spread is steady at -16.5 after coming down from -17.5. The total ticked back up from 40.5 to 41.5, likely because Thursday's forecast softened from steady rain and gusty wind to possible drizzle; it's still 5 points under the 46.5 opener after Philadelphia's IR moves. The spread move is toward our projection (SF by 14.3).",
+   "qbs": "Tanner McKee vs Brock Purdy"
+  },
+  {
+   "id": "nfl-2026-w17-den-ne",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-04T01:20:00Z",
+   "away": "DEN",
+   "home": "NE",
+   "neutral": false,
+   "lines": {
+    "spread": 2.5,
+    "total": 38.5,
+    "spreadOpen": 3.5,
+    "totalOpen": 38.5,
+    "spreadEarly": 3,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": -2.6,
+    "total": 43.7,
+    "coverHome": 47.2,
+    "over": 64.9,
+    "spreadPick": {
+     "team": "DEN",
+     "line": -2.5,
+     "chance": 52.8
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 38.5,
+     "chance": 64.9
+    },
+    "gap": 0.1
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 29,
+    "windMph": 8,
+    "precipPct": 0,
+    "precipType": "snow",
+    "text": "Clear and cold, upper 20s"
+   },
+   "rest": {
+    "away": 9,
+    "home": 7
+   },
+   "availability": {
+    "away": [],
+    "home": [
+     {
+      "player": "TreVeyon Henderson",
+      "pos": "RB",
+      "status": "Questionable",
+      "cost": 0.4
+     },
+     {
+      "player": "DeMario Douglas",
+      "pos": "WR",
+      "status": "Questionable",
+      "cost": 0.2
+     }
+    ]
+   },
+   "story": "Sunday night. Denver (11-4) leads the AFC West by a game over Kansas City and is tied with Jacksonville for the No. 2 seed. New England (8-7) holds the AFC's No. 7 seed on a tiebreaker over Cleveland; Drake Maye (fibula) won't practice this week, so Tommy DeVito is expected to start. Clear and upper 20s forecast.",
+   "moveRead": "Denver has slipped from -3.5 to -2.5, off the key number 3, even with Tommy DeVito starting; New England has only 38% of bets but 54% of money, which usually means bigger bettors on the Patriots. That's toward our projection (DEN by 2.6).",
+   "qbs": "Bo Nix vs Tommy DeVito"
+  },
+  {
+   "id": "nfl-2026-w17-hou-gb",
+   "league": "nfl",
+   "event": "Week 17",
+   "kickoff": "2027-01-05T01:15:00Z",
+   "away": "HOU",
+   "home": "GB",
+   "neutral": false,
+   "lines": {
+    "spread": -3.5,
+    "total": 41.5,
+    "spreadOpen": -4.5,
+    "totalOpen": 45.5,
+    "spreadEarly": -4.5,
+    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+   },
+   "model": {
+    "margin": 1.2,
+    "total": 43,
+    "coverHome": 43.2,
+    "over": 54.4,
+    "spreadPick": {
+     "team": "HOU",
+     "line": 3.5,
+     "chance": 56.8
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 41.5,
+     "chance": 54.4
+    },
+    "gap": 2.3
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 40,
+    "windMph": 10,
+    "precipPct": 45,
+    "precipType": "rain",
+    "text": "About 40, chance of rain, SE wind 8-12 mph"
+   },
+   "rest": {
+    "away": 11,
+    "home": 10
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Jayden Higgins",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.4
+     },
+     {
+      "player": "David Montgomery",
+      "pos": "RB",
+      "status": "Out",
+      "cost": 0.4
+     },
+     {
+      "player": "Jaylin Noel",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.2
+     }
+    ],
+    "home": [
+     {
+      "player": "Tucker Kraft",
+      "pos": "TE",
+      "status": "Out",
+      "cost": 0.6
+     },
+     {
+      "player": "Jayden Reed",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.4
+     }
+    ]
+   },
+   "story": "Monday night. Green Bay (8-7) is ninth in the NFC and needs wins plus help for a wild card; TE Tucker Kraft and WR Jayden Reed are out. Houston (6-9) is eliminated. Around 40 degrees with a chance of rain.",
+   "moveRead": "Green Bay came down from -4.5 to -3.5 and the total fell from 45.5 to 41.5, with books reporting little action so far. The spread move went toward our projection (GB by 1.2).",
+   "qbs": "C.J. Stroud vs Jordan Love"
+  }
+ ],
+ "props": [
+  {
+   "id": "nfl-2026-w17-justice-hill-rushing_yards",
+   "league": "nfl",
+   "gameId": "nfl-2026-w17-bal-cin",
+   "player": "Justice Hill",
+   "team": "BAL",
+   "market": "rushing_yards",
+   "line": 37.5,
+   "projection": 55.7,
+   "pick": "over",
+   "chance": 66.7,
+   "gap": 18.2,
+   "weatherAdj": 6.7,
+   "gamesUsed": 15,
+   "note": "Weather adds 7% to the projection for a cold (low 30s) night, which historically nudges rushing totals up. Baltimore's inactives include CBs Marlon Humphrey and Chidobe Awuzie and S Kyle Hamilton; LT Ronnie Stanley was ruled out and Jacoby Brissett starts for Lamar Jackson. No news found on a change in Hill's role. Line from FanDuel via Yahoo Sports (Wed)."
+  },
+  {
+   "id": "nfl-2026-w17-tee-higgins-receiving_yards",
+   "league": "nfl",
+   "gameId": "nfl-2026-w17-bal-cin",
+   "player": "Tee Higgins",
+   "team": "CIN",
+   "market": "receiving_yards",
+   "line": 67.5,
+   "projection": 66,
+   "pick": "under",
+   "chance": 51.3,
+   "gap": 1.5,
+   "weatherAdj": -4.9,
+   "gamesUsed": 13
+  }
+ ],
+ "results": [
+  {
+   "id": "nfl-2026-w1-ne-sea",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "NE",
+   "home": "SEA",
+   "awayScore": 10,
+   "homeScore": 13,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NE",
+     "line": 3,
+     "chance": 50.1
+    }
+   },
+   "grade": {
+    "spread": "P"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-sf-la",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "SF",
+   "home": "LA",
+   "awayScore": 27,
+   "homeScore": 7,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SF",
+     "line": 3.5,
+     "chance": 51.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-no-det",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "NO",
+   "home": "DET",
+   "awayScore": 30,
+   "homeScore": 31,
+   "lines": {
+    "spread": -7
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NO",
+     "line": 7,
+     "chance": 55.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-buf-hou",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "BUF",
+   "home": "HOU",
+   "awayScore": 36,
+   "homeScore": 31,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "HOU",
+     "line": 1.5,
+     "chance": 50.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-bal-ind",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "BAL",
+   "home": "IND",
+   "awayScore": 41,
+   "homeScore": 23,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "IND",
+     "line": 3,
+     "chance": 52.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-cle-jax",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "CLE",
+   "home": "JAX",
+   "awayScore": 10,
+   "homeScore": 34,
+   "lines": {
+    "spread": -8.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CLE",
+     "line": 8.5,
+     "chance": 58
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-ari-lac",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "ARI",
+   "home": "LAC",
+   "awayScore": 26,
+   "homeScore": 14,
+   "lines": {
+    "spread": -8.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 8.5,
+     "chance": 57.4
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-mia-lv",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "MIA",
+   "home": "LV",
+   "awayScore": 13,
+   "homeScore": 27,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 3,
+     "chance": 50.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-gb-min",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "GB",
+   "home": "MIN",
+   "awayScore": 22,
+   "homeScore": 39,
+   "lines": {
+    "spread": -1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIN",
+     "line": -1.5,
+     "chance": 51.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-dal-nyg",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "DAL",
+   "home": "NYG",
+   "awayScore": 20,
+   "homeScore": 28,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": 3,
+     "chance": 52.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-was-phi",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "WAS",
+   "home": "PHI",
+   "awayScore": 22,
+   "homeScore": 24,
+   "lines": {
+    "spread": -6
+   },
+   "model": {
+    "spreadPick": {
+     "team": "WAS",
+     "line": 6,
+     "chance": 53.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-atl-pit",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "ATL",
+   "home": "PIT",
+   "awayScore": 13,
+   "homeScore": 20,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ATL",
+     "line": 6.5,
+     "chance": 54.6
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-nyj-ten",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "NYJ",
+   "home": "TEN",
+   "awayScore": 23,
+   "homeScore": 10,
+   "lines": {
+    "spread": -1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TEN",
+     "line": -1.5,
+     "chance": 52
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-tb-cin",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "TB",
+   "home": "CIN",
+   "awayScore": 27,
+   "homeScore": 33,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TB",
+     "line": 3.5,
+     "chance": 51.6
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-chi-car",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "CHI",
+   "home": "CAR",
+   "awayScore": 59,
+   "homeScore": 37,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CAR",
+     "line": 3,
+     "chance": 52.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w1-den-kc",
+   "league": "nfl",
+   "event": "Week 1",
+   "away": "DEN",
+   "home": "KC",
+   "awayScore": 10,
+   "homeScore": 31,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "KC",
+     "line": -2.5,
+     "chance": 51.5
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-det-buf",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "DET",
+   "home": "BUF",
+   "awayScore": 31,
+   "homeScore": 41,
+   "lines": {
+    "spread": -5.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "DET",
+     "line": 5.5,
+     "chance": 52.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-car-atl",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "CAR",
+   "home": "ATL",
+   "awayScore": 34,
+   "homeScore": 3,
+   "lines": {
+    "spread": 2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ATL",
+     "line": 2.5,
+     "chance": 53.3
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-no-bal",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "NO",
+   "home": "BAL",
+   "awayScore": 24,
+   "homeScore": 17,
+   "lines": {
+    "spread": -8.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NO",
+     "line": 8.5,
+     "chance": 55.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-min-chi",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "MIN",
+   "home": "CHI",
+   "awayScore": 9,
+   "homeScore": 3,
+   "lines": {
+    "spread": -4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIN",
+     "line": 4.5,
+     "chance": 51.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-was-dal",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "WAS",
+   "home": "DAL",
+   "awayScore": 20,
+   "homeScore": 37,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "WAS",
+     "line": 3.5,
+     "chance": 52.3
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-jax-den",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "JAX",
+   "home": "DEN",
+   "awayScore": 13,
+   "homeScore": 20,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "JAX",
+     "line": 2.5,
+     "chance": 54.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-cin-hou",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "CIN",
+   "home": "HOU",
+   "awayScore": 20,
+   "homeScore": 6,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CIN",
+     "line": 3,
+     "chance": 51.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-ind-kc",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "IND",
+   "home": "KC",
+   "awayScore": 30,
+   "homeScore": 33,
+   "lines": {
+    "spread": -6
+   },
+   "model": {
+    "spreadPick": {
+     "team": "KC",
+     "line": -6,
+     "chance": 51.3
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-lv-lac",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "LV",
+   "home": "LAC",
+   "awayScore": 26,
+   "homeScore": 14,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": 6.5,
+     "chance": 57.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-phi-ten",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "PHI",
+   "home": "TEN",
+   "awayScore": 24,
+   "homeScore": 20,
+   "lines": {
+    "spread": 7
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TEN",
+     "line": 7,
+     "chance": 57
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-sea-ari",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "SEA",
+   "home": "ARI",
+   "awayScore": 31,
+   "homeScore": 7,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 3.5,
+     "chance": 55.8
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-pit-ne",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "PIT",
+   "home": "NE",
+   "awayScore": 3,
+   "homeScore": 20,
+   "lines": {
+    "spread": -4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PIT",
+     "line": 4.5,
+     "chance": 54
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-gb-nyj",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "GB",
+   "home": "NYJ",
+   "awayScore": 20,
+   "homeScore": 17,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYJ",
+     "line": 3.5,
+     "chance": 58.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-mia-sf",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "MIA",
+   "home": "SF",
+   "awayScore": 13,
+   "homeScore": 35,
+   "lines": {
+    "spread": -12.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 12.5,
+     "chance": 56.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-cle-tb",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "CLE",
+   "home": "TB",
+   "awayScore": 23,
+   "homeScore": 19,
+   "lines": {
+    "spread": -8.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CLE",
+     "line": 8.5,
+     "chance": 55.5
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w2-nyg-la",
+   "league": "nfl",
+   "event": "Week 2",
+   "away": "NYG",
+   "home": "LA",
+   "awayScore": 6,
+   "homeScore": 28,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": 6.5,
+     "chance": 57.8
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-atl-gb",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "ATL",
+   "home": "GB",
+   "awayScore": 35,
+   "homeScore": 14,
+   "lines": {
+    "spread": -4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "GB",
+     "line": -4.5,
+     "chance": 50.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-car-cle",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "CAR",
+   "home": "CLE",
+   "awayScore": 18,
+   "homeScore": 21,
+   "lines": {
+    "spread": 2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CAR",
+     "line": -2.5,
+     "chance": 52.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-bal-dal",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "BAL",
+   "home": "DAL",
+   "awayScore": 34,
+   "homeScore": 31,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "DAL",
+     "line": 3,
+     "chance": 52.5
+    }
+   },
+   "grade": {
+    "spread": "P"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-la-den",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "LA",
+   "home": "DEN",
+   "awayScore": 26,
+   "homeScore": 30,
+   "lines": {
+    "spread": -1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LA",
+     "line": 1.5,
+     "chance": 50
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-nyj-det",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "NYJ",
+   "home": "DET",
+   "awayScore": 24,
+   "homeScore": 31,
+   "lines": {
+    "spread": -7
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYJ",
+     "line": 7,
+     "chance": 57.7
+    }
+   },
+   "grade": {
+    "spread": "P"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-sea-was",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "SEA",
+   "home": "WAS",
+   "awayScore": 31,
+   "homeScore": 33,
+   "lines": {
+    "spread": 8.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "WAS",
+     "line": 8.5,
+     "chance": 55.4
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-lac-buf",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "LAC",
+   "home": "BUF",
+   "awayScore": 16,
+   "homeScore": 24,
+   "lines": {
+    "spread": -7
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LAC",
+     "line": 7,
+     "chance": 51.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-hou-ind",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "HOU",
+   "home": "IND",
+   "awayScore": 17,
+   "homeScore": 19,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "IND",
+     "line": 1.5,
+     "chance": 50.7
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-ne-jax",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "NE",
+   "home": "JAX",
+   "awayScore": 6,
+   "homeScore": 35,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "JAX",
+     "line": -3,
+     "chance": 50.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-kc-mia",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "KC",
+   "home": "MIA",
+   "awayScore": 24,
+   "homeScore": 10,
+   "lines": {
+    "spread": 10
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 10,
+     "chance": 54.7
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-lv-no",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "LV",
+   "home": "NO",
+   "awayScore": 35,
+   "homeScore": 27,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": 3.5,
+     "chance": 53.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-ten-nyg",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "TEN",
+   "home": "NYG",
+   "awayScore": 7,
+   "homeScore": 12,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": -2.5,
+     "chance": 52
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-cin-pit",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "CIN",
+   "home": "PIT",
+   "awayScore": 27,
+   "homeScore": 30,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PIT",
+     "line": 3.5,
+     "chance": 51
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-ari-sf",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "ARI",
+   "home": "SF",
+   "awayScore": 30,
+   "homeScore": 36,
+   "lines": {
+    "spread": -7.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 7.5,
+     "chance": 50.7
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-min-tb",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "MIN",
+   "home": "TB",
+   "awayScore": 23,
+   "homeScore": 16,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIN",
+     "line": -1.5,
+     "chance": 52.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w3-phi-chi",
+   "league": "nfl",
+   "event": "Week 3",
+   "away": "PHI",
+   "home": "CHI",
+   "awayScore": 7,
+   "homeScore": 27,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CHI",
+     "line": 3.5,
+     "chance": 55.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-pit-cle",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "PIT",
+   "home": "CLE",
+   "awayScore": 24,
+   "homeScore": 27,
+   "lines": {
+    "spread": 2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CLE",
+     "line": 2.5,
+     "chance": 50.3
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-ne-buf",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "NE",
+   "home": "BUF",
+   "awayScore": 29,
+   "homeScore": 26,
+   "lines": {
+    "spread": -7
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NE",
+     "line": 7,
+     "chance": 51.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-det-car",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "DET",
+   "home": "CAR",
+   "awayScore": 26,
+   "homeScore": 32,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CAR",
+     "line": 4.5,
+     "chance": 55.7
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-nyj-chi",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "NYJ",
+   "home": "CHI",
+   "awayScore": 12,
+   "homeScore": 23,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CHI",
+     "line": -3.5,
+     "chance": 51.7
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-jax-cin",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "JAX",
+   "home": "CIN",
+   "awayScore": 22,
+   "homeScore": 17,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "JAX",
+     "line": 2.5,
+     "chance": 51.4
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-dal-hou",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "DAL",
+   "home": "HOU",
+   "awayScore": 34,
+   "homeScore": 30,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "DAL",
+     "line": 3,
+     "chance": 52.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-kc-lv",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "KC",
+   "home": "LV",
+   "awayScore": 30,
+   "homeScore": 27,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": 4.5,
+     "chance": 54.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-mia-min",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "MIA",
+   "home": "MIN",
+   "awayScore": 10,
+   "homeScore": 15,
+   "lines": {
+    "spread": -10
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 10,
+     "chance": 50.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-ind-was",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "IND",
+   "home": "WAS",
+   "awayScore": 30,
+   "homeScore": 13,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "WAS",
+     "line": 4.5,
+     "chance": 55.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-ten-bal",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "TEN",
+   "home": "BAL",
+   "awayScore": 18,
+   "homeScore": 24,
+   "lines": {
+    "spread": -11.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TEN",
+     "line": 11.5,
+     "chance": 56.3
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-ari-nyg",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "ARI",
+   "home": "NYG",
+   "awayScore": 24,
+   "homeScore": 36,
+   "lines": {
+    "spread": 2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": 2.5,
+     "chance": 52.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-la-phi",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "LA",
+   "home": "PHI",
+   "awayScore": 24,
+   "homeScore": 20,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PHI",
+     "line": 3.5,
+     "chance": 53.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-den-sf",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "DEN",
+   "home": "SF",
+   "awayScore": 14,
+   "homeScore": 24,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SF",
+     "line": -3,
+     "chance": 55.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-lac-sea",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "LAC",
+   "home": "SEA",
+   "awayScore": 23,
+   "homeScore": 30,
+   "lines": {
+    "spread": -7
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SEA",
+     "line": -7,
+     "chance": 50.1
+    }
+   },
+   "grade": {
+    "spread": "P"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-gb-tb",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "GB",
+   "home": "TB",
+   "awayScore": 17,
+   "homeScore": 14,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TB",
+     "line": 3,
+     "chance": 55.2
+    }
+   },
+   "grade": {
+    "spread": "P"
+   }
+  },
+  {
+   "id": "nfl-2026-w4-atl-no",
+   "league": "nfl",
+   "event": "Week 4",
+   "away": "ATL",
+   "home": "NO",
+   "awayScore": 45,
+   "homeScore": 24,
+   "lines": {
+    "spread": -1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NO",
+     "line": -1.5,
+     "chance": 53.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-tb-dal",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "TB",
+   "home": "DAL",
+   "awayScore": 24,
+   "homeScore": 16,
+   "lines": {
+    "spread": -9.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TB",
+     "line": 9.5,
+     "chance": 55
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-bal-atl",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "BAL",
+   "home": "ATL",
+   "awayScore": 30,
+   "homeScore": 23,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "BAL",
+     "line": 3.5,
+     "chance": 53.1
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-chi-gb",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "CHI",
+   "home": "GB",
+   "awayScore": 7,
+   "homeScore": 31,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CHI",
+     "line": -1.5,
+     "chance": 56.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-phi-jax",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "PHI",
+   "home": "JAX",
+   "awayScore": 17,
+   "homeScore": 19,
+   "lines": {
+    "spread": -7.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PHI",
+     "line": 7.5,
+     "chance": 50.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-den-lac",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "DEN",
+   "home": "LAC",
+   "awayScore": 23,
+   "homeScore": 17,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LAC",
+     "line": 3.5,
+     "chance": 52.7
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-nyg-was",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "NYG",
+   "home": "WAS",
+   "awayScore": 27,
+   "homeScore": 27,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": 3.5,
+     "chance": 55.1
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-det-ari",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "DET",
+   "home": "ARI",
+   "awayScore": 45,
+   "homeScore": 21,
+   "lines": {
+    "spread": 5.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 5.5,
+     "chance": 53.5
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-cin-mia",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "CIN",
+   "home": "MIA",
+   "awayScore": 31,
+   "homeScore": 24,
+   "lines": {
+    "spread": 7
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 7,
+     "chance": 52.4
+    }
+   },
+   "grade": {
+    "spread": "P"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-lv-ne",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "LV",
+   "home": "NE",
+   "awayScore": 17,
+   "homeScore": 45,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": 3.5,
+     "chance": 55.5
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-min-no",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "MIN",
+   "home": "NO",
+   "awayScore": 23,
+   "homeScore": 13,
+   "lines": {
+    "spread": 2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIN",
+     "line": -2.5,
+     "chance": 54.1
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-cle-nyj",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "CLE",
+   "home": "NYJ",
+   "awayScore": 12,
+   "homeScore": 17,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYJ",
+     "line": -2.5,
+     "chance": 52.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-ind-pit",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "IND",
+   "home": "PIT",
+   "awayScore": 22,
+   "homeScore": 34,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "IND",
+     "line": 3,
+     "chance": 50.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-sf-sea",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "SF",
+   "home": "SEA",
+   "awayScore": 32,
+   "homeScore": 29,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SF",
+     "line": 3,
+     "chance": 52.5
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-hou-ten",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "HOU",
+   "home": "TEN",
+   "awayScore": 26,
+   "homeScore": 3,
+   "lines": {
+    "spread": 6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TEN",
+     "line": 6.5,
+     "chance": 57.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w5-buf-la",
+   "league": "nfl",
+   "event": "Week 5",
+   "away": "BUF",
+   "home": "LA",
+   "awayScore": 37,
+   "homeScore": 34,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "BUF",
+     "line": 3.5,
+     "chance": 53
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-sea-den",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "SEA",
+   "home": "DEN",
+   "awayScore": 14,
+   "homeScore": 17,
+   "lines": {
+    "spread": 2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SEA",
+     "line": -2.5,
+     "chance": 52.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-bal-cle",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "BAL",
+   "home": "CLE",
+   "awayScore": 10,
+   "homeScore": 13,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "BAL",
+     "line": -3,
+     "chance": 51.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-dal-gb",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "DAL",
+   "home": "GB",
+   "awayScore": 13,
+   "homeScore": 23,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "GB",
+     "line": 1.5,
+     "chance": 50.1
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-ten-ind",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "TEN",
+   "home": "IND",
+   "awayScore": 26,
+   "homeScore": 20,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TEN",
+     "line": 6.5,
+     "chance": 51.4
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-hou-jax",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "HOU",
+   "home": "JAX",
+   "awayScore": 34,
+   "homeScore": 31,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "JAX",
+     "line": -2.5,
+     "chance": 56.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-lac-kc",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "LAC",
+   "home": "KC",
+   "awayScore": 6,
+   "homeScore": 22,
+   "lines": {
+    "spread": -7.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "KC",
+     "line": -7.5,
+     "chance": 50.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-ari-la",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "ARI",
+   "home": "LA",
+   "awayScore": 18,
+   "homeScore": 16,
+   "lines": {
+    "spread": -12.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 12.5,
+     "chance": 55.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-buf-lv",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "BUF",
+   "home": "LV",
+   "awayScore": 33,
+   "homeScore": 30,
+   "lines": {
+    "spread": 5.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": 5.5,
+     "chance": 53.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-nyj-ne",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "NYJ",
+   "home": "NE",
+   "awayScore": 19,
+   "homeScore": 26,
+   "lines": {
+    "spread": -7.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYJ",
+     "line": 7.5,
+     "chance": 55.3
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-no-nyg",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "NO",
+   "home": "NYG",
+   "awayScore": 34,
+   "homeScore": 27,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": 1.5,
+     "chance": 53.8
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-car-phi",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "CAR",
+   "home": "PHI",
+   "awayScore": 25,
+   "homeScore": 14,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PHI",
+     "line": 3,
+     "chance": 50.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-pit-tb",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "PIT",
+   "home": "TB",
+   "awayScore": 26,
+   "homeScore": 19,
+   "lines": {
+    "spread": 2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TB",
+     "line": 2.5,
+     "chance": 50.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-chi-atl",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "CHI",
+   "home": "ATL",
+   "awayScore": 31,
+   "homeScore": 23,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CHI",
+     "line": -1.5,
+     "chance": 51.1
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w6-was-sf",
+   "league": "nfl",
+   "event": "Week 6",
+   "away": "WAS",
+   "home": "SF",
+   "awayScore": 17,
+   "homeScore": 23,
+   "lines": {
+    "spread": -7.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SF",
+     "line": -7.5,
+     "chance": 50.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-ne-chi",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "NE",
+   "home": "CHI",
+   "awayScore": 24,
+   "homeScore": 30,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CHI",
+     "line": -3,
+     "chance": 50.5
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-sf-atl",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "SF",
+   "home": "ATL",
+   "awayScore": 20,
+   "homeScore": 29,
+   "lines": {
+    "spread": 2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SF",
+     "line": -2.5,
+     "chance": 54.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-cin-bal",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "CIN",
+   "home": "BAL",
+   "awayScore": 35,
+   "homeScore": 13,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "BAL",
+     "line": 3,
+     "chance": 53.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-tb-car",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "TB",
+   "home": "CAR",
+   "awayScore": 43,
+   "homeScore": 13,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CAR",
+     "line": -3,
+     "chance": 53.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-gb-det",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "GB",
+   "home": "DET",
+   "awayScore": 17,
+   "homeScore": 20,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "GB",
+     "line": 3.5,
+     "chance": 50.5
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-nyg-hou",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "NYG",
+   "home": "HOU",
+   "awayScore": 27,
+   "homeScore": 21,
+   "lines": {
+    "spread": -10
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": 10,
+     "chance": 58.7
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-la-lv",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "LA",
+   "home": "LV",
+   "awayScore": 35,
+   "homeScore": 21,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": 3.5,
+     "chance": 54.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-ind-min",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "IND",
+   "home": "MIN",
+   "awayScore": 10,
+   "homeScore": 16,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIN",
+     "line": -6.5,
+     "chance": 50.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-pit-no",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "PIT",
+   "home": "NO",
+   "awayScore": 16,
+   "homeScore": 10,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NO",
+     "line": 3,
+     "chance": 50.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-mia-nyj",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "MIA",
+   "home": "NYJ",
+   "awayScore": 28,
+   "homeScore": 25,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYJ",
+     "line": -3.5,
+     "chance": 52.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-cle-ten",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "CLE",
+   "home": "TEN",
+   "awayScore": 27,
+   "homeScore": 24,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CLE",
+     "line": -1.5,
+     "chance": 51.4
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-den-ari",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "DEN",
+   "home": "ARI",
+   "awayScore": 30,
+   "homeScore": 16,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 4.5,
+     "chance": 52.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-kc-sea",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "KC",
+   "home": "SEA",
+   "awayScore": 3,
+   "homeScore": 20,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "KC",
+     "line": 3,
+     "chance": 53
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w7-dal-phi",
+   "league": "nfl",
+   "event": "Week 7",
+   "away": "DAL",
+   "home": "PHI",
+   "awayScore": 38,
+   "homeScore": 21,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PHI",
+     "line": 4.5,
+     "chance": 53.6
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-car-gb",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "CAR",
+   "home": "GB",
+   "awayScore": 19,
+   "homeScore": 27,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CAR",
+     "line": 3.5,
+     "chance": 51.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-ten-cin",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "TEN",
+   "home": "CIN",
+   "awayScore": 36,
+   "homeScore": 43,
+   "lines": {
+    "spread": -13.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TEN",
+     "line": 13.5,
+     "chance": 54.5
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-ari-dal",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "ARI",
+   "home": "DAL",
+   "awayScore": 33,
+   "homeScore": 30,
+   "lines": {
+    "spread": -7
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 7,
+     "chance": 50.4
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-kc-den",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "KC",
+   "home": "DEN",
+   "awayScore": 24,
+   "homeScore": 28,
+   "lines": {
+    "spread": -1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "KC",
+     "line": 1.5,
+     "chance": 51
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-min-det",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "MIN",
+   "home": "DET",
+   "awayScore": 15,
+   "homeScore": 19,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIN",
+     "line": 3,
+     "chance": 52.6
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-ind-jax",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "IND",
+   "home": "JAX",
+   "awayScore": 7,
+   "homeScore": 42,
+   "lines": {
+    "spread": -10
+   },
+   "model": {
+    "spreadPick": {
+     "team": "IND",
+     "line": 10,
+     "chance": 53.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-lac-la",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "LAC",
+   "home": "LA",
+   "awayScore": 9,
+   "homeScore": 24,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LA",
+     "line": -6.5,
+     "chance": 50.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-ne-mia",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "NE",
+   "home": "MIA",
+   "awayScore": 24,
+   "homeScore": 19,
+   "lines": {
+    "spread": 7
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 7,
+     "chance": 52.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-lv-nyj",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "LV",
+   "home": "NYJ",
+   "awayScore": 38,
+   "homeScore": 33,
+   "lines": {
+    "spread": -1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYJ",
+     "line": -1.5,
+     "chance": 51.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-cle-pit",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "CLE",
+   "home": "PIT",
+   "awayScore": 6,
+   "homeScore": 27,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PIT",
+     "line": -3.5,
+     "chance": 50.4
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-phi-was",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "PHI",
+   "home": "WAS",
+   "awayScore": 10,
+   "homeScore": 27,
+   "lines": {
+    "spread": -6
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PHI",
+     "line": 6,
+     "chance": 53.7
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-bal-buf",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "BAL",
+   "home": "BUF",
+   "awayScore": 10,
+   "homeScore": 36,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "BUF",
+     "line": -3,
+     "chance": 51.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-atl-tb",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "ATL",
+   "home": "TB",
+   "awayScore": 0,
+   "homeScore": 16,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TB",
+     "line": -2.5,
+     "chance": 52.4
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w8-chi-sea",
+   "league": "nfl",
+   "event": "Week 8",
+   "away": "CHI",
+   "home": "SEA",
+   "awayScore": 34,
+   "homeScore": 17,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SEA",
+     "line": -3,
+     "chance": 50.3
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-jax-bal",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "JAX",
+   "home": "BAL",
+   "awayScore": 33,
+   "homeScore": 10,
+   "lines": {
+    "spread": 8.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "BAL",
+     "line": 8.5,
+     "chance": 53
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-den-car",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "DEN",
+   "home": "CAR",
+   "awayScore": 26,
+   "homeScore": 21,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CAR",
+     "line": 3,
+     "chance": 51.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-tb-chi",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "TB",
+   "home": "CHI",
+   "awayScore": 24,
+   "homeScore": 27,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TB",
+     "line": 6.5,
+     "chance": 52.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-dal-ind",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "DAL",
+   "home": "IND",
+   "awayScore": 27,
+   "homeScore": 23,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "IND",
+     "line": 4.5,
+     "chance": 50.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-nyj-kc",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "NYJ",
+   "home": "KC",
+   "awayScore": 12,
+   "homeScore": 35,
+   "lines": {
+    "spread": -9.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYJ",
+     "line": 9.5,
+     "chance": 54.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-hou-lac",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "HOU",
+   "home": "LAC",
+   "awayScore": 44,
+   "homeScore": 22,
+   "lines": {
+    "spread": 5.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LAC",
+     "line": 5.5,
+     "chance": 50.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-det-mia",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "DET",
+   "home": "MIA",
+   "awayScore": 19,
+   "homeScore": 9,
+   "lines": {
+    "spread": 6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 6.5,
+     "chance": 51
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-la-was",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "LA",
+   "home": "WAS",
+   "awayScore": 20,
+   "homeScore": 13,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "WAS",
+     "line": 4.5,
+     "chance": 52
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-cin-atl",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "CIN",
+   "home": "ATL",
+   "awayScore": 34,
+   "homeScore": 17,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CIN",
+     "line": -3,
+     "chance": 51.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-gb-ne",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "GB",
+   "home": "NE",
+   "awayScore": 45,
+   "homeScore": 27,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NE",
+     "line": -3,
+     "chance": 50.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-cle-no",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "CLE",
+   "home": "NO",
+   "awayScore": 22,
+   "homeScore": 23,
+   "lines": {
+    "spread": -4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CLE",
+     "line": 4.5,
+     "chance": 52.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-nyg-phi",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "NYG",
+   "home": "PHI",
+   "awayScore": 19,
+   "homeScore": 11,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": -3,
+     "chance": 51.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-lv-sf",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "LV",
+   "home": "SF",
+   "awayScore": 17,
+   "homeScore": 38,
+   "lines": {
+    "spread": -8.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": 8.5,
+     "chance": 52.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-ari-sea",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "ARI",
+   "home": "SEA",
+   "awayScore": 3,
+   "homeScore": 17,
+   "lines": {
+    "spread": -8.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 8.5,
+     "chance": 52
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w9-buf-min",
+   "league": "nfl",
+   "event": "Week 9",
+   "away": "BUF",
+   "home": "MIN",
+   "awayScore": 23,
+   "homeScore": 6,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIN",
+     "line": 3,
+     "chance": 52.6
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-car-no",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "CAR",
+   "home": "NO",
+   "awayScore": 20,
+   "homeScore": 17,
+   "lines": {
+    "spread": -1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NO",
+     "line": -1.5,
+     "chance": 51.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-was-nyg",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "WAS",
+   "home": "NYG",
+   "awayScore": 24,
+   "homeScore": 21,
+   "lines": {
+    "spread": -1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": -1.5,
+     "chance": 54.7
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-kc-atl",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "KC",
+   "home": "ATL",
+   "awayScore": 35,
+   "homeScore": 13,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "KC",
+     "line": -3,
+     "chance": 53.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-pit-cin",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "PIT",
+   "home": "CIN",
+   "awayScore": 18,
+   "homeScore": 38,
+   "lines": {
+    "spread": -4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PIT",
+     "line": 4.5,
+     "chance": 50.7
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-hou-cle",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "HOU",
+   "home": "CLE",
+   "awayScore": 24,
+   "homeScore": 27,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CLE",
+     "line": 4.5,
+     "chance": 52.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-sf-dal",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "SF",
+   "home": "DAL",
+   "awayScore": 46,
+   "homeScore": 40,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SF",
+     "line": -3.5,
+     "chance": 50.1
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-ne-det",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "NE",
+   "home": "DET",
+   "awayScore": 10,
+   "homeScore": 35,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "DET",
+     "line": -2.5,
+     "chance": 53.1
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-min-gb",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "MIN",
+   "home": "GB",
+   "awayScore": 30,
+   "homeScore": 10,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "GB",
+     "line": -2.5,
+     "chance": 51
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-mia-ind",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "MIA",
+   "home": "IND",
+   "awayScore": 22,
+   "homeScore": 24,
+   "lines": {
+    "spread": -4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 4.5,
+     "chance": 51.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-sea-lv",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "SEA",
+   "home": "LV",
+   "awayScore": 21,
+   "homeScore": 13,
+   "lines": {
+    "spread": 6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": 6.5,
+     "chance": 53
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-jax-ten",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "JAX",
+   "home": "TEN",
+   "awayScore": 40,
+   "homeScore": 23,
+   "lines": {
+    "spread": 10.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TEN",
+     "line": 10.5,
+     "chance": 51.6
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-la-ari",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "LA",
+   "home": "ARI",
+   "awayScore": 34,
+   "homeScore": 6,
+   "lines": {
+    "spread": 10
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 10,
+     "chance": 55.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-buf-nyj",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "BUF",
+   "home": "NYJ",
+   "awayScore": 31,
+   "homeScore": 12,
+   "lines": {
+    "spread": 8.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYJ",
+     "line": 8.5,
+     "chance": 53.3
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w10-lac-bal",
+   "league": "nfl",
+   "event": "Week 10",
+   "away": "LAC",
+   "home": "BAL",
+   "awayScore": 23,
+   "homeScore": 20,
+   "lines": {
+    "spread": -4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "BAL",
+     "line": -4.5,
+     "chance": 51
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-ind-hou",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "IND",
+   "home": "HOU",
+   "awayScore": 3,
+   "homeScore": 26,
+   "lines": {
+    "spread": -12.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "IND",
+     "line": 12.5,
+     "chance": 56.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-bal-car",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "BAL",
+   "home": "CAR",
+   "awayScore": 33,
+   "homeScore": 35,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CAR",
+     "line": -2.5,
+     "chance": 53.3
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-no-chi",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "NO",
+   "home": "CHI",
+   "awayScore": 13,
+   "homeScore": 21,
+   "lines": {
+    "spread": -11.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NO",
+     "line": 11.5,
+     "chance": 54.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-ten-dal",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "TEN",
+   "home": "DAL",
+   "awayScore": 30,
+   "homeScore": 51,
+   "lines": {
+    "spread": -7.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TEN",
+     "line": 7.5,
+     "chance": 52.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-lv-den",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "LV",
+   "home": "DEN",
+   "awayScore": 24,
+   "homeScore": 38,
+   "lines": {
+    "spread": -11.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": 11.5,
+     "chance": 57.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-tb-det",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "TB",
+   "home": "DET",
+   "awayScore": 21,
+   "homeScore": 31,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "DET",
+     "line": -3.5,
+     "chance": 50.4
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-ari-kc",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "ARI",
+   "home": "KC",
+   "awayScore": 7,
+   "homeScore": 34,
+   "lines": {
+    "spread": -15.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 15.5,
+     "chance": 52.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-nyj-lac",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "NYJ",
+   "home": "LAC",
+   "awayScore": 27,
+   "homeScore": 24,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYJ",
+     "line": 3,
+     "chance": 52.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-jax-nyg",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "JAX",
+   "home": "NYG",
+   "awayScore": 18,
+   "homeScore": 23,
+   "lines": {
+    "spread": 6
+   },
+   "model": {
+    "spreadPick": {
+     "team": "JAX",
+     "line": -6,
+     "chance": 50.6
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-pit-phi",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "PIT",
+   "home": "PHI",
+   "awayScore": 16,
+   "homeScore": 19,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PIT",
+     "line": -3.5,
+     "chance": 51.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-min-sf",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "MIN",
+   "home": "SF",
+   "awayScore": 10,
+   "homeScore": 35,
+   "lines": {
+    "spread": -4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIN",
+     "line": 4.5,
+     "chance": 50.5
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-mia-buf",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "MIA",
+   "home": "BUF",
+   "awayScore": 9,
+   "homeScore": 26,
+   "lines": {
+    "spread": -16.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 16.5,
+     "chance": 53.8
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w11-cin-was",
+   "league": "nfl",
+   "event": "Week 11",
+   "away": "CIN",
+   "home": "WAS",
+   "awayScore": 20,
+   "homeScore": 22,
+   "lines": {
+    "spread": 6
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CIN",
+     "line": -6,
+     "chance": 50.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-gb-la",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "GB",
+   "home": "LA",
+   "awayScore": 13,
+   "homeScore": 26,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LA",
+     "line": -2.5,
+     "chance": 54.7
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-chi-det",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "CHI",
+   "home": "DET",
+   "awayScore": 39,
+   "homeScore": 35,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "DET",
+     "line": 1.5,
+     "chance": 51
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-phi-dal",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "PHI",
+   "home": "DAL",
+   "awayScore": 39,
+   "homeScore": 38,
+   "lines": {
+    "spread": -8.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PHI",
+     "line": 8.5,
+     "chance": 52.3
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-kc-buf",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "KC",
+   "home": "BUF",
+   "awayScore": 10,
+   "homeScore": 13,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "KC",
+     "line": 3.5,
+     "chance": 51.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-den-pit",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "DEN",
+   "home": "PIT",
+   "awayScore": 5,
+   "homeScore": 27,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PIT",
+     "line": 4.5,
+     "chance": 55
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-no-cin",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "NO",
+   "home": "CIN",
+   "awayScore": 9,
+   "homeScore": 19,
+   "lines": {
+    "spread": -9.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NO",
+     "line": 9.5,
+     "chance": 50.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-nyg-ind",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "NYG",
+   "home": "IND",
+   "awayScore": 34,
+   "homeScore": 30,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "IND",
+     "line": 4.5,
+     "chance": 50
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-nyj-mia",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "NYJ",
+   "home": "MIA",
+   "awayScore": 23,
+   "homeScore": 12,
+   "lines": {
+    "spread": 6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 6.5,
+     "chance": 55.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-atl-min",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "ATL",
+   "home": "MIN",
+   "awayScore": 14,
+   "homeScore": 28,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIN",
+     "line": -6.5,
+     "chance": 50.3
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-ten-jax",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "TEN",
+   "home": "JAX",
+   "awayScore": 20,
+   "homeScore": 37,
+   "lines": {
+    "spread": -13.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "JAX",
+     "line": -13.5,
+     "chance": 51
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-bal-hou",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "BAL",
+   "home": "HOU",
+   "awayScore": 23,
+   "homeScore": 26,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "HOU",
+     "line": -6.5,
+     "chance": 50.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-ne-lac",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "NE",
+   "home": "LAC",
+   "awayScore": 35,
+   "homeScore": 10,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NE",
+     "line": -3.5,
+     "chance": 50
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-was-ari",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "WAS",
+   "home": "ARI",
+   "awayScore": 27,
+   "homeScore": 17,
+   "lines": {
+    "spread": 6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 6.5,
+     "chance": 51.5
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-sea-sf",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "SEA",
+   "home": "SF",
+   "awayScore": 17,
+   "homeScore": 20,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SF",
+     "line": 1.5,
+     "chance": 54.5
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-lv-cle",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "LV",
+   "home": "CLE",
+   "awayScore": 16,
+   "homeScore": 13,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": 6.5,
+     "chance": 53.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w12-car-tb",
+   "league": "nfl",
+   "event": "Week 12",
+   "away": "CAR",
+   "home": "TB",
+   "awayScore": 38,
+   "homeScore": 20,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TB",
+     "line": -3.5,
+     "chance": 50
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-kc-la",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "KC",
+   "home": "LA",
+   "awayScore": 17,
+   "homeScore": 10,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "KC",
+     "line": -1.5,
+     "chance": 50.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-det-atl",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "DET",
+   "home": "ATL",
+   "awayScore": 20,
+   "homeScore": 12,
+   "lines": {
+    "spread": 6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ATL",
+     "line": 6.5,
+     "chance": 50
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-jax-chi",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "JAX",
+   "home": "CHI",
+   "awayScore": 9,
+   "homeScore": 27,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "JAX",
+     "line": 3.5,
+     "chance": 55.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-cin-cle",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "CIN",
+   "home": "CLE",
+   "awayScore": 10,
+   "homeScore": 27,
+   "lines": {
+    "spread": 7.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CLE",
+     "line": 7.5,
+     "chance": 52.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-was-ten",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "WAS",
+   "home": "TEN",
+   "awayScore": 20,
+   "homeScore": 27,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "WAS",
+     "line": -3.5,
+     "chance": 50.8
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-gb-no",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "GB",
+   "home": "NO",
+   "awayScore": 33,
+   "homeScore": 20,
+   "lines": {
+    "spread": 6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NO",
+     "line": 6.5,
+     "chance": 54.8
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-sf-nyg",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "SF",
+   "home": "NYG",
+   "awayScore": 33,
+   "homeScore": 23,
+   "lines": {
+    "spread": 7.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": 7.5,
+     "chance": 54.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-lac-tb",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "LAC",
+   "home": "TB",
+   "awayScore": 12,
+   "homeScore": 20,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TB",
+     "line": -6.5,
+     "chance": 52
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-mia-den",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "MIA",
+   "home": "DEN",
+   "awayScore": 10,
+   "homeScore": 41,
+   "lines": {
+    "spread": -17.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 17.5,
+     "chance": 59.8
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-phi-ari",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "PHI",
+   "home": "ARI",
+   "awayScore": 38,
+   "homeScore": 39,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 4.5,
+     "chance": 51.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-car-min",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "CAR",
+   "home": "MIN",
+   "awayScore": 17,
+   "homeScore": 30,
+   "lines": {
+    "spread": -7.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CAR",
+     "line": 7.5,
+     "chance": 54.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-buf-ne",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "BUF",
+   "home": "NE",
+   "awayScore": 24,
+   "homeScore": 26,
+   "lines": {
+    "spread": 8.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NE",
+     "line": 8.5,
+     "chance": 54.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-hou-pit",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "HOU",
+   "home": "PIT",
+   "awayScore": 10,
+   "homeScore": 13,
+   "lines": {
+    "spread": 2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PIT",
+     "line": 2.5,
+     "chance": 51.1
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w13-dal-sea",
+   "league": "nfl",
+   "event": "Week 13",
+   "away": "DAL",
+   "home": "SEA",
+   "awayScore": 10,
+   "homeScore": 36,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "DAL",
+     "line": 6.5,
+     "chance": 53
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-min-ne",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "MIN",
+   "home": "NE",
+   "awayScore": 10,
+   "homeScore": 9,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NE",
+     "line": 4.5,
+     "chance": 53.1
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-tb-bal",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "TB",
+   "home": "BAL",
+   "awayScore": 33,
+   "homeScore": 32,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TB",
+     "line": 2.5,
+     "chance": 51.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-no-car",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "NO",
+   "home": "CAR",
+   "awayScore": 35,
+   "homeScore": 52,
+   "lines": {
+    "spread": -6
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NO",
+     "line": 6,
+     "chance": 51
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-kc-cin",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "KC",
+   "home": "CIN",
+   "awayScore": 20,
+   "homeScore": 30,
+   "lines": {
+    "spread": 2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "KC",
+     "line": -2.5,
+     "chance": 50.5
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-atl-cle",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "ATL",
+   "home": "CLE",
+   "awayScore": 13,
+   "homeScore": 27,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CLE",
+     "line": -3.5,
+     "chance": 51.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-ten-det",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "TEN",
+   "home": "DET",
+   "awayScore": 24,
+   "homeScore": 31,
+   "lines": {
+    "spread": -9.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "DET",
+     "line": -9.5,
+     "chance": 50.7
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-chi-mia",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "CHI",
+   "home": "MIA",
+   "awayScore": 29,
+   "homeScore": 23,
+   "lines": {
+    "spread": 16.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 16.5,
+     "chance": 55.5
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-den-nyj",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "DEN",
+   "home": "NYJ",
+   "awayScore": 24,
+   "homeScore": 22,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "DEN",
+     "line": -3,
+     "chance": 51.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-ind-phi",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "IND",
+   "home": "PHI",
+   "awayScore": 27,
+   "homeScore": 0,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PHI",
+     "line": -3,
+     "chance": 51
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-hou-was",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "HOU",
+   "home": "WAS",
+   "awayScore": 19,
+   "homeScore": 22,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "HOU",
+     "line": -3,
+     "chance": 50.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-lac-lv",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "LAC",
+   "home": "LV",
+   "awayScore": 41,
+   "homeScore": 18,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": -3,
+     "chance": 54.3
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-nyg-sea",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "NYG",
+   "home": "SEA",
+   "awayScore": 10,
+   "homeScore": 38,
+   "lines": {
+    "spread": -9.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": 9.5,
+     "chance": 54.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-la-sf",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "LA",
+   "home": "SF",
+   "awayScore": 12,
+   "homeScore": 27,
+   "lines": {
+    "spread": -4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SF",
+     "line": -4.5,
+     "chance": 50.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-buf-gb",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "BUF",
+   "home": "GB",
+   "awayScore": 40,
+   "homeScore": 37,
+   "lines": {
+    "spread": 2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "BUF",
+     "line": -2.5,
+     "chance": 53.5
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w14-pit-jax",
+   "league": "nfl",
+   "event": "Week 14",
+   "away": "PIT",
+   "home": "JAX",
+   "awayScore": 9,
+   "homeScore": 27,
+   "lines": {
+    "spread": -5.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "JAX",
+     "line": -5.5,
+     "chance": 51.1
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-sf-lac",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "SF",
+   "home": "LAC",
+   "awayScore": 31,
+   "homeScore": 21,
+   "lines": {
+    "spread": 9.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SF",
+     "line": -9.5,
+     "chance": 50.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-sea-phi",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "SEA",
+   "home": "PHI",
+   "awayScore": 25,
+   "homeScore": 17,
+   "lines": {
+    "spread": 11.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PHI",
+     "line": 11.5,
+     "chance": 53.3
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-chi-buf",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "CHI",
+   "home": "BUF",
+   "awayScore": 28,
+   "homeScore": 34,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "BUF",
+     "line": -3,
+     "chance": 50.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-cin-car",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "CIN",
+   "home": "CAR",
+   "awayScore": 20,
+   "homeScore": 45,
+   "lines": {
+    "spread": 3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CAR",
+     "line": 3.5,
+     "chance": 50.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-mia-gb",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "MIA",
+   "home": "GB",
+   "awayScore": 7,
+   "homeScore": 28,
+   "lines": {
+    "spread": -13.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 13.5,
+     "chance": 54.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-jax-hou",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "JAX",
+   "home": "HOU",
+   "awayScore": 16,
+   "homeScore": 10,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "JAX",
+     "line": 3.5,
+     "chance": 56.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-cle-nyg",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "CLE",
+   "home": "NYG",
+   "awayScore": 13,
+   "homeScore": 21,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": -2.5,
+     "chance": 50.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-bal-pit",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "BAL",
+   "home": "PIT",
+   "awayScore": 13,
+   "homeScore": 13,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PIT",
+     "line": -2.5,
+     "chance": 55.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-no-tb",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "NO",
+   "home": "TB",
+   "awayScore": 32,
+   "homeScore": 20,
+   "lines": {
+    "spread": -6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NO",
+     "line": 6.5,
+     "chance": 50.3
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-ind-ten",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "IND",
+   "home": "TEN",
+   "awayScore": 14,
+   "homeScore": 20,
+   "lines": {
+    "spread": -1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "IND",
+     "line": 1.5,
+     "chance": 50.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-atl-was",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "ATL",
+   "home": "WAS",
+   "awayScore": 22,
+   "homeScore": 21,
+   "lines": {
+    "spread": -5.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "WAS",
+     "line": -5.5,
+     "chance": 50.4
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-nyj-ari",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "NYJ",
+   "home": "ARI",
+   "awayScore": 35,
+   "homeScore": 14,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 4.5,
+     "chance": 50.9
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-dal-la",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "DAL",
+   "home": "LA",
+   "awayScore": 23,
+   "homeScore": 30,
+   "lines": {
+    "spread": -4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "DAL",
+     "line": 4.5,
+     "chance": 50.1
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-den-lv",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "DEN",
+   "home": "LV",
+   "awayScore": 31,
+   "homeScore": 30,
+   "lines": {
+    "spread": 6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": 6.5,
+     "chance": 51.9
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-det-min",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "DET",
+   "home": "MIN",
+   "awayScore": 27,
+   "homeScore": 24,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "DET",
+     "line": 3.5,
+     "chance": 52.8
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w15-ne-kc",
+   "league": "nfl",
+   "event": "Week 15",
+   "away": "NE",
+   "home": "KC",
+   "awayScore": 23,
+   "homeScore": 20,
+   "lines": {
+    "spread": -10.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NE",
+     "line": 10.5,
+     "chance": 55.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-hou-phi",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "HOU",
+   "home": "PHI",
+   "awayScore": 17,
+   "homeScore": 13,
+   "lines": {
+    "spread": 6.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PHI",
+     "line": 6.5,
+     "chance": 51.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-gb-chi",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "GB",
+   "home": "CHI",
+   "awayScore": 19,
+   "homeScore": 21,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CHI",
+     "line": -3.5,
+     "chance": 51.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-buf-den",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "BUF",
+   "home": "DEN",
+   "awayScore": 24,
+   "homeScore": 20,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "BUF",
+     "line": -3,
+     "chance": 50.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-la-sea",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "LA",
+   "home": "SEA",
+   "awayScore": 13,
+   "homeScore": 20,
+   "lines": {
+    "spread": -3.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SEA",
+     "line": -3.5,
+     "chance": 50.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-cin-ind",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "CIN",
+   "home": "IND",
+   "awayScore": 41,
+   "homeScore": 23,
+   "lines": {
+    "spread": 9.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "IND",
+     "line": 9.5,
+     "chance": 54.5
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-was-min",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "WAS",
+   "home": "MIN",
+   "awayScore": 17,
+   "homeScore": 10,
+   "lines": {
+    "spread": -7
+   },
+   "model": {
+    "spreadPick": {
+     "team": "WAS",
+     "line": 7,
+     "chance": 52.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-tb-atl",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "TB",
+   "home": "ATL",
+   "awayScore": 26,
+   "homeScore": 9,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "TB",
+     "line": -3,
+     "chance": 51.2
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-cle-bal",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "CLE",
+   "home": "BAL",
+   "awayScore": 20,
+   "homeScore": 23,
+   "lines": {
+    "spread": -3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "CLE",
+     "line": 3,
+     "chance": 52.3
+    }
+   },
+   "grade": {
+    "spread": "P"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-lac-mia",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "LAC",
+   "home": "MIA",
+   "awayScore": 22,
+   "homeScore": 20,
+   "lines": {
+    "spread": 4.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "MIA",
+     "line": 4.5,
+     "chance": 53.4
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-ari-no",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "ARI",
+   "home": "NO",
+   "awayScore": 16,
+   "homeScore": 41,
+   "lines": {
+    "spread": -7.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "ARI",
+     "line": 7.5,
+     "chance": 52.7
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-ne-nyj",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "NE",
+   "home": "NYJ",
+   "awayScore": 0,
+   "homeScore": 34,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NE",
+     "line": 2.5,
+     "chance": 50.2
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-car-pit",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "CAR",
+   "home": "PIT",
+   "awayScore": 16,
+   "homeScore": 6,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "PIT",
+     "line": 3,
+     "chance": 52.5
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-ten-lv",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "TEN",
+   "home": "LV",
+   "awayScore": 10,
+   "homeScore": 16,
+   "lines": {
+    "spread": -2.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "LV",
+     "line": -2.5,
+     "chance": 52.6
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-sf-kc",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "SF",
+   "home": "KC",
+   "awayScore": 9,
+   "homeScore": 20,
+   "lines": {
+    "spread": 1.5
+   },
+   "model": {
+    "spreadPick": {
+     "team": "SF",
+     "line": -1.5,
+     "chance": 51.3
+    }
+   },
+   "grade": {
+    "spread": "L"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-jax-dal",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "JAX",
+   "home": "DAL",
+   "awayScore": 30,
+   "homeScore": 24,
+   "lines": {
+    "spread": 3
+   },
+   "model": {
+    "spreadPick": {
+     "team": "JAX",
+     "line": -3,
+     "chance": 53.7
+    }
+   },
+   "grade": {
+    "spread": "W"
+   }
+  },
+  {
+   "id": "nfl-2026-w16-nyg-det",
+   "league": "nfl",
+   "event": "Week 16",
+   "away": "NYG",
+   "home": "DET",
+   "awayScore": 10,
+   "homeScore": 17,
+   "lines": {
+    "spread": -7
+   },
+   "model": {
+    "spreadPick": {
+     "team": "NYG",
+     "line": 7,
+     "chance": 51.3
+    }
+   },
+   "grade": {
+    "spread": "P"
+   }
+  }
+ ]
+}
