@@ -3,24 +3,23 @@ import { useLeagues, updatedText } from './lib/data';
 import { Today } from './pages/Today';
 import { LeaguePage } from './pages/LeaguePage';
 import { StyleGuide } from './pages/StyleGuide';
+import { Live } from './pages/Live';
+import { Record } from './pages/Record';
 
-// Tabs. Live and Record link to the current pages until steps 3–4 rebuild them here.
-const LIVE_URL = 'https://brilisek.github.io/beat-the-line/halftime.html';
-const RECORD_URL = 'https://brilisek.github.io/beat-the-line/';
-type Route = 'today' | 'nfl' | 'cfb' | 'design';
-const TABS: { id: Route | 'live' | 'record'; label: string; icon: string; href?: string }[] = [
+type Route = 'today' | 'nfl' | 'cfb' | 'live' | 'record' | 'design';
+const TABS: { id: Route; label: string; icon: string }[] = [
   { id: 'today', label: 'Today', icon: '★' },
   { id: 'nfl', label: 'NFL', icon: '🏈' },
   { id: 'cfb', label: 'College', icon: '🎓' },
-  { id: 'live', label: 'Live', icon: '⏱', href: LIVE_URL },
-  { id: 'record', label: 'Record', icon: '📈', href: RECORD_URL },
+  { id: 'live', label: 'Live', icon: '⏱' },
+  { id: 'record', label: 'Record', icon: '📈' },
 ];
 
 function useRoute(): Route {
   const read = () => (location.hash.replace(/^#\/?/, '') || 'today') as Route;
   const [r, set] = useState<Route>(read);
   useEffect(() => { const f = () => { set(read()); window.scrollTo(0, 0); }; addEventListener('hashchange', f); return () => removeEventListener('hashchange', f); }, []);
-  return ['today', 'nfl', 'cfb', 'design'].includes(r) ? r : 'today';
+  return ['today', 'nfl', 'cfb', 'live', 'record', 'design'].includes(r) ? r : 'today';
 }
 
 export function App() {
@@ -42,13 +41,15 @@ export function App() {
         {route === 'today' && <Today nfl={nfl} cfb={cfb} />}
         {route === 'nfl' && <LeaguePage key="nfl" file={nfl} />}
         {route === 'cfb' && <LeaguePage key="cfb" file={cfb} />}
+        {route === 'live' && <Live nfl={nfl} cfb={cfb} />}
+        {route === 'record' && <Record nfl={nfl} cfb={cfb} />}
         <p className="foot small mute">Projections are estimates, not guarantees. Bet only what you can afford to lose. Florida help: 888-ADMIT-IT.</p>
       </main>
       <nav className="tabbar" aria-label="Sections">
         {TABS.map(t => {
           const here = t.id === route;
           return (
-            <a key={t.id} href={t.href ?? `#/${t.id}`} className={here ? 'on' : ''} aria-current={here ? 'page' : undefined} {...(t.href ? { target: '_blank', rel: 'noopener' } : {})}>
+            <a key={t.id} href={`#/${t.id}`} className={here ? 'on' : ''} aria-current={here ? 'page' : undefined}>
               <span className="tab-ic" aria-hidden>{t.icon}</span><span>{t.label}</span>
             </a>
           );

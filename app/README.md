@@ -1,7 +1,7 @@
 # Beat the line — app (v2, in progress)
 
 The new app for phones and desktop: React + Vite + TypeScript, to be hosted on Cloudflare Pages.
-Done so far: **step 1**, the shared data format and the design system (open `#/design`), and **step 2**, the Today, NFL and College screens.
+Done so far: **step 1** (shared data format and design system, `#/design`), **step 2** (Today, NFL, College) and **step 3** (Live, Record).
 The current site (the HTML pages one folder up) keeps running unchanged until the new app replaces it.
 
 ```
@@ -40,4 +40,8 @@ Conventions that matter:
 
 - **Today** (`#/today`): every game on the Eastern calendar day, NFL and college together, strongest pick first. Games with no 55% pick and games already started fold away underneath. If nothing is left today it shows the next day with games.
 - **NFL** (`#/nfl`) and **College** (`#/cfb`): one page fed by either league file — Games (sort by best pick or kickoff), Props, Line moves (biggest first, with the read), Playoff title odds (college), Results.
-- **Live** and **Record** link to the current site's pages until they are rebuilt here.
+
+## Live and Record (step 3)
+
+- **Live** (`#/live`): today's games from ESPN's public scoreboard, refreshed every minute while games are on. For the chosen game: score, my projected final and total (with the score-only version), win chance, how the pregame lines look now, a table to type Hard Rock's live odds (break-even vs my chance, rated on the app's one scale and only above Pass if the score-alone projection agrees), team stats, board props and player stats. Math in `src/lib/live.ts`, feed in `src/lib/espn.ts`. Where ESPN can't be reached (inside Claude's preview), the page asks for the score instead.
+- **Record** (`#/record`): the model's graded picks for either league or both — spreads, 55%+ picks, totals, win rate by how sure the model was, NFL by week, and the latest results.
