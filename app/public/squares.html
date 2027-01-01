@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d4d2b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Squares">
+<title>Squares · Beat the line</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08120c);--ink:light-dark(#0c1810,#ecf3ee);--mute:light-dark(#4f6157,#9fb3a7);--field:#0d4d2b;--field2:light-dark(#e7f1ea,#10241a);--line:light-dark(#d5e2d9,#1f3a2b);--acc:#ff6a13;--acc2:light-dark(#c24a00,#ff8a45);--chalk:#f6fbf7;--mine:light-dark(#ffe2cf,#4a2a12);--win:#ffd23f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+header{background:var(--field);color:var(--chalk);padding:20px 0 22px;background-image:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),rgba(255,255,255,.09) calc(10% - 2px) 10%)}
+header h1{font-size:42px}header a{color:var(--chalk);font-weight:600}
+header p{margin:6px 0 0;opacity:.9}
+section{padding:20px 0;border-bottom:1px solid var(--line)}
+h2{font-size:30px;margin-bottom:8px}
+button,input,select{font:inherit}
+button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 14px;font-weight:600;cursor:pointer}
+button.pri{background:var(--field);color:var(--chalk);border-color:var(--field)}
+button.warn{color:var(--acc2)}
+input,select{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--bg);color:var(--ink);width:100%}
+label{display:block;font-size:13px;color:var(--mute);font-weight:600;margin:8px 0 3px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px;display:flex;justify-content:space-between;gap:10px;align-items:center;cursor:pointer}
+.card small{color:var(--mute);display:block}
+.pill{font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;background:var(--field2)}
+.pill.open{background:var(--field);color:var(--chalk)}.pill.final{background:var(--acc);color:#fff}
+.note{color:var(--mute);font-size:14px}
+.err{color:var(--acc2);font-weight:600;min-height:1.4em}
+.gridwrap{overflow-x:auto;margin:8px -4px}
+table.g{border-collapse:separate;border-spacing:2px;margin:0 auto;table-layout:fixed}
+.g td,.g th{width:clamp(28px,8.2vw,74px);height:clamp(28px,8.2vw,58px);text-align:center;font-size:clamp(9px,1.9vw,13px);border-radius:6px;padding:1px;overflow:hidden;word-break:break-word;line-height:1.1}
+.g th{background:var(--field);color:var(--chalk);font-family:"Barlow Condensed",sans-serif;font-size:clamp(14px,3vw,22px)}
+.g th.corner{background:transparent}
+.g td{background:var(--field2);cursor:pointer}
+.g td.taken{background:light-dark(#cfe0d4,#1b3627)}
+.g td.mine{background:var(--mine);font-weight:700}
+.g td.sel{outline:3px solid var(--acc)}
+.g td.win{background:var(--win);color:#1a1200;font-weight:700}
+.g td.lead{outline:3px dashed var(--acc)}
+.axis{font-family:"Barlow Condensed",sans-serif;font-size:20px;font-weight:700;color:var(--field)}
+.vlabel{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center}
+.box{border:2px solid var(--field);border-radius:16px;padding:14px;background:var(--field2);margin:10px 0}
+.pays{width:100%;border-collapse:collapse;font-size:14.5px}.pays td,.pays th{padding:6px 6px;border-bottom:1px solid var(--line);text-align:start}
+.pays th{font-size:12px;color:var(--mute)}
+.payline{display:grid;grid-template-columns:1.4fr 1fr .8fr auto;gap:6px;margin-bottom:6px}
+.bar{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0;display:none}
+.bar.on{display:block}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <p style="margin:0 0 6px"><a href="index.html">← Beat the line</a></p>
+  <h1>Squares</h1>
+  <p id="hi">Loading…</p>
+</div></header>
+<main class="wrap">
+
+<section id="nameSec" class="hide">
+  <h2>What should we call you?</h2>
+  <p class="note">This name shows on the squares you claim.</p>
+  <div class="row"><input id="nameIn" maxlength="24" placeholder="e.g. Brian L"><button class="pri" onclick="saveName()">Save</button></div>
+  <p class="err" id="nameErr"></p>
+</section>
+
+<section id="listSec">
+  <h2>Boards</h2>
+  <div id="boards"><p class="note">Loading…</p></div>
+  <div id="newWrap" class="hide"><button class="pri" onclick="toggleNew()">+ New board</button></div>
+  <div id="newSec" class="hide box">
+    <h3>New board</h3>
+    <div class="row">
+      <div><label>Away team</label><input id="nAway" placeholder="49ers"></div>
+      <div><label>Home team</label><input id="nHome" placeholder="Chargers"></div>
+    </div>
+    <div class="row">
+      <div><label>League</label><select id="nLg"><option value="nfl">NFL</option><option value="cfb">College</option></select></div>
+      <div><label>Kickoff (your time)</label><input id="nKo" type="datetime-local"></div>
+    </div>
+    <div class="row">
+      <div><label>Price per square ($, tracked only)</label><input id="nPrice" type="number" min="0" step="1" value="10"></div>
+      <div><label>Max squares per person (0 = no limit)</label><input id="nMax" type="number" min="0" step="1" value="0"></div>
+    </div>
+    <label>Title (optional)</label><input id="nTitle" placeholder="Week 16 Sunday night">
+    <label>Payouts (must add up to 100%)</label>
+    <div id="nPays"></div>
+    <button onclick="addPay()">+ Add payout</button>
+    <p class="note" style="margin:8px 0 0">Quick picks: <button onclick="preset('q')">Each quarter 20/20/20/40</button> <button onclick="preset('h')">Half 40 / Final 60</button> <button onclick="preset('f')">Final only</button></p>
+    <label>ESPN game ID (optional; found automatically from the teams and kickoff date)</label><input id="nEspn" placeholder="leave blank">
+    <p class="err" id="newErr"></p>
+    <button class="pri" onclick="createBoard()">Create board</button> <button onclick="toggleNew()">Cancel</button>
+  </div>
+</section>
+
+<section id="boardSec" class="hide">
+  <p style="margin:0 0 8px"><button onclick="showList()">← All boards</button></p>
+  <h2 id="bTitle"></h2>
+  <p class="note" id="bSub"></p>
+  <div id="bLive"></div>
+  <p class="note" id="bHelp"></p>
+  <div class="gridwrap"><table class="g" id="grid"></table></div>
+  <p class="err" id="bErr"></p>
+  <div class="box"><h3>Payouts</h3><div id="bPays"></div></div>
+  <div class="box"><h3>Who's in</h3><div id="bWho"></div><p class="note" style="margin:8px 0 0">Money is settled between you, outside this app. It only keeps track of squares.</p></div>
+  <div id="admin" class="box hide">
+    <h3>Commissioner</h3>
+    <p class="note" style="margin:0 0 8px">Tap any square while "Assign mode" is on to give it to someone or clear it.</p>
+    <p><label style="display:inline"><input type="checkbox" id="assignMode" style="width:auto"> Assign mode</label></p>
+    <p id="lockBtns"></p>
+    <div id="scoreForm">
+      <div class="row">
+        <div><label>Period</label><select id="sPer"><option>Q1</option><option>HALF</option><option>Q3</option><option>FINAL</option></select></div>
+        <div class="row"><div><label id="sALab">Away</label><input id="sA" type="number" min="0"></div><div><label id="sHLab">Home</label><input id="sH" type="number" min="0"></div></div>
+      </div>
+      <p><button onclick="saveScore()">Save score</button> <button onclick="syncNow()">Pull live score from ESPN</button></p>
+    </div>
+    <p><button class="warn" onclick="delBoard()">Delete board</button></p>
+  </div>
+</section>
+
+<section style="border-bottom:0"><p class="note">For friends 21+. Squares is a game of chance; nothing here is betting advice. If betting stops being fun, the Florida problem-gambling helpline is 888-ADMIT-IT.</p></section>
+</main>
+<div class="bar" id="bar"><div class="wrap" style="display:flex;gap:10px;align-items:center;justify-content:space-between"><span id="barTxt"></span><span><button onclick="clearSel()">Clear</button> <button class="pri" onclick="claimSel()">Claim</button></span></div></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'$'+(Math.round(n*100)/100).toLocaleString(undefined,{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});
+const PL={Q1:'1st quarter',HALF:'Halftime',Q3:'3rd quarter',FINAL:'Final'};
+let ME=null,B=null,SEL=new Set(),timer=null;
+async function api(path,body){const r=await fetch('/api/'+path,body?{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'});
+  const j=await r.json().catch(()=>({error:'Server error'}));if(!r.ok)throw new Error(j.error||'Error');return j}
+
+async function start(){
+  try{ME=await api('me')}catch(e){$('hi').textContent=e.message;$('boards').innerHTML='';return}
+  $('hi').textContent=ME.name?`Signed in as ${ME.name}${ME.admin?' · commissioner':''}`:`Signed in as ${ME.email}`;
+  if(!ME.name){$('nameSec').classList.remove('hide')}
+  if(ME.admin)$('newWrap').classList.remove('hide');
+  const id=new URLSearchParams(location.search).get('b');id?openBoard(id):loadList();
+}
+async function saveName(){try{ME=await api('me',{name:$('nameIn').value});$('nameSec').classList.add('hide');$('hi').textContent=`Signed in as ${ME.name}${ME.admin?' · commissioner':''}`;if(B)openBoard(B.id)}catch(e){$('nameErr').textContent=e.message}}
+
+async function loadList(){
+  const {boards}=await api('boards');
+  $('boards').innerHTML=boards.length?boards.map(b=>`<div class="card" onclick="openBoard('${b.id}')"><div><b>${esc(b.title)}</b><small>${esc(b.away)} at ${esc(b.home)} · ${b.kickoff?new Date(b.kickoff).toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'time TBD'} · ${money(b.price)} a square</small></div><div style="text-align:end"><span class="pill ${b.status}">${b.status==='open'?'Open':b.status==='locked'?'Locked':'Final'}</span><small>${b.taken}/100 taken</small></div></div>`).join(''):'<p class="note">No boards yet.'+(ME.admin?' Start one below.':' The commissioner will post one soon.')+'</p>';
+}
+function showList(){$('boardSec').classList.add('hide');$('listSec').classList.remove('hide');history.replaceState(null,'',location.pathname);B=null;clearInterval(timer);clearSel();loadList()}
+function toggleNew(){$('newSec').classList.toggle('hide');if(!$('nPays').children.length)preset('q')}
+function payRow(l,p,pct){const d=document.createElement('div');d.className='payline';d.innerHTML=`<input value="${esc(l)}" placeholder="Label"><select>${Object.keys(PL).map(k=>`<option value="${k}" ${k===p?'selected':''}>${PL[k]}</option>`).join('')}</select><input type="number" min="0" max="100" step="0.5" value="${pct}" placeholder="%"><button onclick="this.parentNode.remove()">✕</button>`;$('nPays').appendChild(d)}
+function addPay(){payRow('','FINAL',0)}
+function preset(k){$('nPays').innerHTML='';({q:[['1st quarter','Q1',20],['Halftime','HALF',20],['3rd quarter','Q3',20],['Final','FINAL',40]],h:[['Halftime','HALF',40],['Final','FINAL',60]],f:[['Final','FINAL',100]]})[k].forEach(r=>payRow(...r))}
+async function createBoard(){
+  const pays=[...$('nPays').children].map(d=>{const [l,s,p]=d.querySelectorAll('input,select');return{label:l.value,period:s.value,pct:Number(p.value)}});
+  const ko=$('nKo').value?new Date($('nKo').value).toISOString():'';
+  try{const r=await api('boards',{away:$('nAway').value.trim(),home:$('nHome').value.trim(),league:$('nLg').value,kickoff:ko,price:$('nPrice').value,max_per:$('nMax').value,title:$('nTitle').value.trim(),espn:$('nEspn').value.trim(),payouts:pays});
+    $('newSec').classList.add('hide');openBoard(r.id)}catch(e){$('newErr').textContent=e.message}
+}
+
+async function openBoard(id){
+  try{const r=await api('boards/'+id);B=r.board}catch(e){alertErr(e);return}
+  $('listSec').classList.add('hide');$('boardSec').classList.remove('hide');history.replaceState(null,'','?b='+id);draw();
+  clearInterval(timer);timer=setInterval(async()=>{if(document.hidden||!B)return;try{const r=await api('boards/'+B.id);B=r.board;draw()}catch(e){}},30000);
+}
+function alertErr(e){$('bErr').textContent=e.message}
+function winners(){ // per payout: winning cell for that period's score
+  const out=[];if(!B.cols)return out;
+  for(const p of B.payouts){const s=B.scores.find(x=>x.period===p.period);if(!s){out.push({p,cell:null});continue}
+    const c=B.cols.indexOf(s.away%10),r=B.rws.indexOf(s.home%10);out.push({p,s,cell:r*10+c})}
+  return out}
+function draw(){
+  const taken=new Map(B.squares.map(s=>[s.cell,s])),n=B.squares.length,pot=n*B.price;
+  $('bTitle').textContent=B.title;
+  $('bSub').textContent=`${B.away} (columns) at ${B.home} (rows) · ${B.kickoff?new Date(B.kickoff).toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'time TBD'} · ${money(B.price)} a square${B.max_per?` · max ${B.max_per} each`:''} · ${n}/100 taken`;
+  $('bHelp').textContent=B.status==='open'?'Tap open squares to pick them, then Claim. Tap one of yours to give it back. Numbers are drawn at random when the commissioner locks the board.':B.status==='locked'?'Board locked and numbers drawn. Each square wins when the last digit of each team\'s score matches its row and column.':'Final.';
+  const L=B.live;$('bLive').innerHTML=L&&L.state?`<div class="box" style="text-align:center"><b style="font-family:'Barlow Condensed';font-size:28px">${esc(B.away)} ${L.away} – ${L.home} ${esc(B.home)}</b><div class="note">${esc(L.detail)}</div></div>`:'';
+  const W=winners(),wc=new Set(W.filter(w=>w.cell!=null).map(w=>w.cell));
+  let lead=null;if(B.cols&&L&&L.state==='in'){lead=B.rws.indexOf(L.home%10)*10+B.cols.indexOf(L.away%10)}
+  let h=`<tr><th class="corner"></th><th class="corner" colspan="10"><span class="axis">${esc(B.away)} →</span></th></tr><tr><th class="corner vlabel" rowspan="11"><span class="axis">${esc(B.home)} →</span></th><th class="corner"></th>`;
+  for(let c=0;c<10;c++)h+=`<th>${B.cols?B.cols[c]:'?'}</th>`;h+='</tr>';
+  for(let r=0;r<10;r++){h+=`<tr><th>${B.rws?B.rws[r]:'?'}</th>`;
+    for(let c=0;c<10;c++){const i=r*10+c,s=taken.get(i);const cls=[s?'taken':'',s&&s.email===ME.email?'mine':'',SEL.has(i)?'sel':'',wc.has(i)?'win':'',lead===i?'lead':''].join(' ');
+      h+=`<td class="${cls}" onclick="tap(${i})" title="${s?esc(s.name):'open'}">${s?esc(s.name):''}</td>`}
+    h+='</tr>'}
+  $('grid').innerHTML=h;
+  $('bPays').innerHTML=`<table class="pays"><tr><th>Payout</th><th>Share</th><th>Amount</th><th>Score</th><th>Winner</th></tr>${W.length?W.map(w=>`<tr><td>${esc(w.p.label)}</td><td>${w.p.pct}%</td><td>${money(pot*w.p.pct/100)}</td><td>${w.s?`${w.s.away}–${w.s.home}`:'–'}</td><td>${w.cell!=null?(taken.get(w.cell)?'<b>'+esc(taken.get(w.cell).name)+'</b>':'(open square)'):'–'}</td></tr>`).join(''):B.payouts.map(p=>`<tr><td>${esc(p.label)}</td><td>${p.pct}%</td><td>${money(pot*p.pct/100)}</td><td>–</td><td>after the draw</td></tr>`).join('')}</table><p class="note" style="margin:6px 0 0">Pot so far: ${money(pot)} (${n} squares × ${money(B.price)}). Scores ${B.espn?'update from ESPN about every minute during the game':'are entered by the commissioner or pulled from ESPN'}.</p>`;
+  const by={};B.squares.forEach(s=>{(by[s.name]=by[s.name]||[]).push(s)});
+  const won={};W.forEach(w=>{const s=w.cell!=null&&taken.get(w.cell);if(s)won[s.name]=(won[s.name]||0)+pot*w.p.pct/100});
+  $('bWho').innerHTML=Object.keys(by).length?`<table class="pays"><tr><th>Name</th><th>Squares</th><th>Owes</th><th>Won</th></tr>${Object.entries(by).sort((a,b)=>b[1].length-a[1].length).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${v.length}</td><td>${money(v.length*B.price)}</td><td>${won[k]?money(won[k]):'–'}</td></tr>`).join('')}</table>`:'<p class="note">Nobody yet.</p>';
+  $('admin').classList.toggle('hide',!ME.admin);
+  if(ME.admin){$('lockBtns').innerHTML=B.status==='open'?`<button class="pri" onclick="lockB()">Lock board & draw numbers</button>`:`<button class="warn" onclick="reopen()">Reopen (clears the numbers and scores)</button>`;$('sALab').textContent=B.away;$('sHLab').textContent=B.home}
+  updBar();
+}
+function tap(i){
+  $('bErr').textContent='';const s=B.squares.find(x=>x.cell===i);
+  if(ME.admin&&$('assignMode').checked){const nm=prompt(s?`Square taken by ${s.name}. Type a new name, or leave blank to clear it:`:'Give this square to (name):',s?s.name:'');if(nm===null)return;
+    (nm.trim()?api(`boards/${B.id}/assign`,{cell:i,name:nm.trim()}):api(`boards/${B.id}/release`,{cell:i})).then(()=>openBoard(B.id)).catch(alertErr);return}
+  if(B.status!=='open')return;
+  if(!ME.name){$('nameSec').classList.remove('hide');$('nameIn').focus();return}
+  if(s){if(s.email===ME.email&&confirm('Give this square back?'))api(`boards/${B.id}/release`,{cell:i}).then(()=>openBoard(B.id)).catch(alertErr);return}
+  SEL.has(i)?SEL.delete(i):SEL.add(i);draw();
+}
+function updBar(){$('bar').classList.toggle('on',SEL.size>0);$('barTxt').textContent=`${SEL.size} square${SEL.size===1?'':'s'} · ${money(SEL.size*B.price)}`}
+function clearSel(){SEL.clear();if(B)draw();else updBar()}
+async function claimSel(){try{const r=await api(`boards/${B.id}/claim`,{cells:[...SEL]});SEL.clear();if(r.missed.length)$('bErr').textContent=`${r.missed.length} square(s) were taken by someone else first.`;openBoard(B.id)}catch(e){alertErr(e)}}
+async function lockB(){if(!confirm(`Lock the board and draw numbers? ${100-B.squares.length} squares are still open; nobody can claim after this.`))return;try{await api(`boards/${B.id}/lock`,{});openBoard(B.id)}catch(e){alertErr(e)}}
+async function reopen(){if(!confirm('Reopen the board? This clears the drawn numbers and scores.'))return;try{await api(`boards/${B.id}/reopen`,{});openBoard(B.id)}catch(e){alertErr(e)}}
+async function saveScore(){try{await api(`boards/${B.id}/score`,{period:$('sPer').value,away:$('sA').value,home:$('sH').value});openBoard(B.id)}catch(e){alertErr(e)}}
+async function syncNow(){try{const r=await api(`boards/${B.id}/sync`,{});B=r.board;draw();if(!B.espn)$('bErr').textContent='Couldn\'t find this game on ESPN yet; check the team names and kickoff, or enter scores by hand.'}catch(e){alertErr(e)}}
+async function delBoard(){if(!confirm('Delete this board for everyone? This can\'t be undone.'))return;try{await api(`boards/${B.id}/delete`,{});showList()}catch(e){alertErr(e)}}
+start();
+</script>
+</body>
+</html>

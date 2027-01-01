@@ -3,8 +3,8 @@
  "league": "cfb",
  "season": 2026,
  "label": "Bowls & Playoff",
- "updated": "2027-01-01T20:30:00.000Z",
- "sources": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): Cotton in progress, not graded yet; Rose Bowl postponed to Sat Jan 2, 4 PM ET (CBS Sports, ESPN, NBC Sports, SI), total 43.5 -> 50.5 with Texas -3.5 held (ESPN/DraftKings); Peach total 49.5 -> 50 (FOX Sports 50.5). Jan 1 1:20 PM ET check (scheduled 1:13 PM run): Cotton in progress; Peach held Georgia -17.5 / 49.5 (Covers 8:05 AM ET, TheSpread 50); Rose total 44 -> 43.5, Texas -3.5 held (Covers 8:07 AM ET, Particle); Pasadena rain/flood watch, game on (SI).",
+ "updated": "2027-01-01T23:20:00.000Z",
+ "sources": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): graded Cotton Bowl quarterfinal, Notre Dame 34, Iowa 21 (ESPN, Daily Herald/AP); Notre Dame plays Utah in the Sugar Bowl semifinal Jan 15 (ESPN: Notre Dame opened -7). Peach in progress (graded next run).",
  "teams": {
   "ARMY": {
    "code": "ARMY",
@@ -712,152 +712,6 @@
  },
  "games": [
   {
-   "id": "cfb-2026-cotton",
-   "league": "cfb",
-   "event": "Cotton Bowl",
-   "round": "Quarterfinal",
-   "kickoff": "2027-01-01T17:00:00Z",
-   "venue": "AT&T Stadium, Arlington, TX",
-   "tv": "TNT/truTV/HBO Max",
-   "away": "IOWA",
-   "home": "ND",
-   "neutral": true,
-   "lines": {
-    "spread": -10.5,
-    "total": 44,
-    "spreadOpen": -10.5,
-    "totalOpen": 43.5,
-    "source": "Jan 1 3:30 PM ET check: in progress (kicked noon ET), graded next run"
-   },
-   "model": {
-    "margin": 9.8,
-    "total": 43.5,
-    "coverHome": 48.6,
-    "over": 48.6,
-    "spreadPick": {
-     "team": "IOWA",
-     "line": 10.5,
-     "chance": 51.4
-    },
-    "totalPick": {
-     "side": "under",
-     "line": 44,
-     "chance": 51.4
-    },
-    "gap": 2.6
-   },
-   "weather": {
-    "dome": true,
-    "tempF": 72,
-    "windMph": 0,
-    "precipPct": 0,
-    "precipType": "rain",
-    "text": "Indoors (AT&T Stadium retractable roof, typically closed)"
-   },
-   "rest": {
-    "away": 13,
-    "home": 34
-   },
-   "availability": {
-    "away": [
-     {
-      "player": "Kamari Moulton",
-      "pos": "RB",
-      "note": "upper body, season-ending",
-      "status": "Out",
-      "cost": 0,
-      "side": "off"
-     },
-     {
-      "player": "KJ Parker",
-      "pos": "WR",
-      "note": "out on 12/19 report",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "off"
-     },
-     {
-      "player": "Tyler Brown",
-      "pos": "DB",
-      "note": "out on 12/19 report",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "def"
-     },
-     {
-      "player": "Bodey McCaslin",
-      "pos": "OL",
-      "note": "CFP availability report 12/29",
-      "status": "Questionable",
-      "cost": 0.2,
-      "side": "off"
-     },
-     {
-      "player": "Joseph Anderson",
-      "pos": "DE",
-      "note": "CFP availability report 12/29",
-      "status": "Questionable",
-      "cost": 0.2,
-      "side": "def"
-     }
-    ],
-    "home": [
-     {
-      "player": "Madden Faraimo",
-      "pos": "LB",
-      "note": "shoulder",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "def"
-     },
-     {
-      "player": "Cam Herron",
-      "pos": "OL",
-      "note": "shoulder",
-      "status": "Out",
-      "cost": 0.3,
-      "side": "off"
-     },
-     {
-      "player": "Owen Strebig",
-      "pos": "OL",
-      "note": "knee",
-      "status": "Out",
-      "cost": 0.3,
-      "side": "off"
-     },
-     {
-      "player": "Ty Washington",
-      "pos": "TE",
-      "note": "knee",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "off"
-     },
-     {
-      "player": "Luke Talich",
-      "pos": "S",
-      "note": "right Achilles, season-ending",
-      "status": "Out",
-      "cost": 0,
-      "side": "def"
-     },
-     {
-      "player": "Brayden Robinson",
-      "pos": "WR",
-      "note": "undisclosed, CFP availability report 12/29",
-      "status": "Questionable",
-      "cost": 0.1,
-      "side": "off"
-     }
-    ]
-   },
-   "story": "Notre Dame (11-1) has been off since a 52-17 win over Syracuse on Nov 28, more than a month off. QB CJ Carr (2,966 yds, 27 TD, 4 INT) leads an offense paired with the nation's No. 1 yardage defense and an FBS-best +18 turnover margin. Iowa (11-2) won its first-ever playoff game 25-24 at Tennessee on a late Hank Brown 17-yard TD run after blowing a 16-0 lead; its defense allows an FBS-low 12.7 ppg. First meeting since 1968 and Iowa's first Cotton Bowl.",
-   "moveRead": "Line dropped a half to a full point toward Iowa despite ~80% of tickets and nearly all DK handle on Notre Dame - a reverse move suggesting respected money on the double-digit dog in a low-total, defense-first game. No injury news drove it; ND actually got healthier (Bowen, McKinney and others back).",
-   "betting": "DraftKings splits 12/20: Notre Dame 80% of spread bets and 98% of handle, yet line moved toward Iowa (-10.5 to -9.5/-10). ML: ND 71% bets/52% money.",
-   "next": "Fiesta Bowl winner (Utah/Miami) in the Allstate Sugar Bowl semifinal, Fri Jan 15, 2027, 7:30 PM ET, New Orleans (ABC/ESPN)"
-  },
-  {
    "id": "cfb-2026-peach",
    "league": "cfb",
    "event": "Peach Bowl",
@@ -873,7 +727,7 @@
     "total": 50,
     "spreadOpen": -16.5,
     "totalOpen": 48.5,
-    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): FOX Sports odds Georgia -17.5 / 50.5 (under -126); prior TheSpread 50; set -17.5 / 50 (from 49.5)"
+    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): in progress (kicked 4 PM ET), graded next run"
    },
    "model": {
     "margin": 16.7,
@@ -1006,28 +860,28 @@
    "home": "WISCONSIN",
    "neutral": true,
    "lines": {
-    "spread": 2.5,
+    "spread": 2,
     "total": 38.5,
     "spreadOpen": 5.5,
     "totalOpen": 37.5,
-    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): quick check: Covers/Kalshi moneyline prices consistent with current line; held"
+    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): FanDuel via CBS Sports Jan 1 9:22 AM ET Oklahoma -1.5 / 37.5; TeamRankings Oklahoma -2; DraftKings via ESPN Dec 31 -2.5 / 38.5; set -2 (from -2.5), total held 38.5"
    },
    "model": {
-    "margin": -0.7,
+    "margin": -0.3,
     "total": 36.6,
-    "coverHome": 54.2,
+    "coverHome": 53.9,
     "over": 44.9,
     "spreadPick": {
      "team": "WISCONSIN",
-     "line": 2.5,
-     "chance": 54.2
+     "line": 2,
+     "chance": 53.9
     },
     "totalPick": {
      "side": "under",
      "line": 38.5,
      "chance": 55.1
     },
-    "gap": 7.3
+    "gap": 6.8
    },
    "weather": {
     "dome": false,
@@ -1158,28 +1012,28 @@
    "home": "LOUISIANA-TECH",
    "neutral": true,
    "lines": {
-    "spread": 10.5,
+    "spread": 11.5,
     "total": 55.5,
     "spreadOpen": -2.5,
     "totalOpen": 58.5,
-    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): quick check: Covers/Kalshi moneyline prices consistent with current line; held"
+    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): FanDuel via CBS Sports Jan 1 9:22 AM ET Memphis -11.5 / 54.5; TeamRankings Memphis -11.5; set -11.5 (from -10.5), total held 55.5 (DraftKings via ESPN 55.5)"
    },
    "model": {
-    "margin": -10.2,
+    "margin": -10.9,
     "total": 56.8,
-    "coverHome": 50.3,
+    "coverHome": 51,
     "over": 53.6,
     "spreadPick": {
      "team": "LOUISIANA-TECH",
-     "line": 10.5,
-     "chance": 50.3
+     "line": 11.5,
+     "chance": 51
     },
     "totalPick": {
      "side": "over",
      "line": 55.5,
      "chance": 53.6
     },
-    "gap": 1.2
+    "gap": 2.2
    },
    "weather": {
     "dome": false,
@@ -1351,16 +1205,16 @@
    "neutral": true,
    "lines": {
     "spread": 3.5,
-    "total": 50.5,
+    "total": 49.5,
     "spreadOpen": 3.5,
     "totalOpen": 51.5,
-    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): ESPN (David Purdum, Jan 1 2:25 PM ET): after the postponement Texas held -3.5 at DraftKings and other books, total rose 45 -> 50.5; Kalshi 12:35 PM ET Texas -3.5 at 48c, over 46.5 at 47c; s…"
+    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): Covers Jan 1 4:10 PM ET: Texas -3.5 unchanged at most books, total 49.5 at FanDuel, DraftKings and BetMGM; CBS Sports Jan 1 2:07 PM ET -3.5 / 49.5 (ML -167/+142); TeamRankings shows Texas -…"
    },
    "model": {
     "margin": -1.4,
-    "total": 50.4,
+    "total": 49.5,
     "coverHome": 54.3,
-    "over": 49.7,
+    "over": 49.9,
     "spreadPick": {
      "team": "WAKE",
      "line": 3.5,
@@ -1368,8 +1222,8 @@
     },
     "totalPick": {
      "side": "under",
-     "line": 50.5,
-     "chance": 50.3
+     "line": 49.5,
+     "chance": 50.1
     },
     "gap": 8.2
    },
@@ -1377,9 +1231,9 @@
     "dome": false,
     "tempF": 58,
     "windMph": 8,
-    "precipPct": 35,
+    "precipPct": 30,
     "precipType": "rain",
-    "text": "Postponed from Fri night to Sat 1 PM PT over flooding and stadium safety (Rose Bowl/ESPN/CBS, Jan 1). Flood watch ran through 4 AM Sat; no confirmed Sat-afternoon forecast found - lingering showers possible and the field will be soaked after Friday's storm."
+    "text": "Postponed from Fri night to Sat 1 PM PT over flooding and stadium safety (Rose Bowl/ESPN/CBS, Jan 1). Sat forecast mostly clear, ~30% chance of showers (Covers Jan 1 4:10 PM ET); field will be soaked after Friday's storm."
    },
    "rest": {
     "away": 15,
@@ -1472,7 +1326,7 @@
     ]
    },
    "story": "Wake Forest (12-1), the ACC champion and No. 4 seed with the nation's top scoring offense (42.6 ppg), lost coach Jake Dickert to Michigan on Dec 11; assistant head coach Justin Kramer is interim, with OC Rob Ezell and DC Scottie Hazelton staying through the CFP before most of the staff follows Dickert. Heisman finalist QB Gio Lopez (3,123 yds, 25 TD, 2 INT) missed a Dec 22 practice for a death in the family but is listed as the starter (PFF Dec 30). Texas (11-3) routed Boise State 44-18 as Arch Manning (248 yds, 3 TD) said his shoulder/arm (sling after SEC title game) felt fine; Ryan Wingo had 3 TD catches. Return to the site of Texas's 2006 title win. A historic rainstorm flooded the Pasadena area on New Year's Day, and the game was postponed to Saturday, Jan 2 at 1 PM PT (4 PM ET) over field conditions and safety; a second storm band was due at the original kickoff window.",
-   "moveRead": "The Friday-night storm game is gone: the Rose Bowl was pushed to Saturday afternoon, and books jumped the total from 43.5-45 back to 50.5, close to the 51.5 opener, as the heaviest rain should pass first. Texas held at -3.5 through the move despite most DraftKings handle on Wake. Check the Saturday forecast before kickoff; the field will still be wet.",
+   "moveRead": "The Friday-night storm game is gone: the Rose Bowl was pushed to Saturday afternoon, and books jumped the total from 43.5-45 back to 50.5 and it has settled at 49.5, close to the 51.5 opener, as the heaviest rain should pass first. Texas held at -3.5 through the move despite most DraftKings handle on Wake. Check the Saturday forecast before kickoff; the field will still be wet.",
    "betting": "DraftKings splits 12/20: Wake Forest 59% of spread bets and 87% of handle; ML Texas 69% of bets but Wake 79% of ML money - big-money tickets on Wake.",
    "next": "Peach Bowl winner (Georgia/BYU) in the Capital One Orange Bowl semifinal, Thu Jan 14, 2027, 7:30 PM ET, Hard Rock Stadium, Miami Gardens (TNT/truTV/HBO Max)"
   },
@@ -1491,7 +1345,7 @@
     "total": 44.5,
     "spreadOpen": -9.5,
     "totalOpen": 43.5,
-    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): quick check: Covers/Kalshi moneyline prices consistent with current line; held"
+    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): FanDuel via CBS Sports Jan 1 9:22 AM ET NDSU -10 / 43.5; TeamRankings -9.5; DraftKings via ESPN -10 / 44.5; held"
    },
    "model": {
     "margin": 10.7,
@@ -1590,28 +1444,28 @@
    "home": "LSU",
    "neutral": true,
    "lines": {
-    "spread": -6.5,
+    "spread": -7,
     "total": 52.5,
     "spreadOpen": -6.5,
     "totalOpen": 52.5,
-    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): quick check: Covers/Kalshi moneyline prices consistent with current line; held"
+    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): FanDuel via CBS Sports Jan 1 9:22 AM ET LSU -7 / 52.5; TeamRankings LSU -7; DraftKings via ESPN LSU -7 / 52.5; set -7 (from -6.5), total held"
    },
    "model": {
-    "margin": 9.7,
+    "margin": 10,
     "total": 52.7,
-    "coverHome": 59,
+    "coverHome": 58.9,
     "over": 50.4,
     "spreadPick": {
      "team": "LSU",
-     "line": -6.5,
-     "chance": 59
+     "line": -7,
+     "chance": 58.9
     },
     "totalPick": {
      "side": "over",
      "line": 52.5,
      "chance": 50.4
     },
-    "gap": 12.7
+    "gap": 12.2
    },
    "weather": {
     "dome": false,
@@ -2914,43 +2768,71 @@
     "spread": "W",
     "total": "L"
    }
+  },
+  {
+   "id": "cfb-2026-cotton",
+   "league": "cfb",
+   "event": "Cotton Bowl",
+   "round": "Quarterfinal",
+   "kickoff": "2027-01-01T17:00:00Z",
+   "away": "IOWA",
+   "home": "ND",
+   "awayScore": 21,
+   "homeScore": 34,
+   "lines": {
+    "spread": -10.5,
+    "total": 44
+   },
+   "model": {
+    "margin": 9.8,
+    "total": 43.5,
+    "spreadPick": {
+     "team": "IOWA",
+     "line": 10.5,
+     "chance": 51.4
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 44,
+     "chance": 51.4
+    }
+   },
+   "grade": {
+    "spread": "L",
+    "total": "L"
+   }
   }
  ],
  "futures": {
-  "TEX": {
-   "semi": 53.5,
-   "final": 17.7,
-   "champ": 7.6
+  "WAKE": {
+   "semi": 46.7,
+   "final": 20.8,
+   "champ": 10.8
   },
   "UGA": {
-   "semi": 86,
-   "final": 56.8,
-   "champ": 36.7
+   "semi": 85.9,
+   "final": 56.5,
+   "champ": 35
   },
   "ND": {
-   "semi": 73.5,
-   "final": 46.5,
-   "champ": 23.2
+   "semi": 100,
+   "final": 62.9,
+   "champ": 31.7
   },
   "UTAH": {
    "semi": 100,
-   "final": 42,
-   "champ": 16
+   "final": 37.1,
+   "champ": 13.8
   },
-  "WAKE": {
-   "semi": 46.5,
-   "final": 20.6,
-   "champ": 11.3
-  },
-  "IOWA": {
-   "semi": 26.5,
-   "final": 11.5,
-   "champ": 3.6
+  "TEX": {
+   "semi": 53.3,
+   "final": 17.8,
+   "champ": 7.2
   },
   "BYU": {
-   "semi": 14,
+   "semi": 14.1,
    "final": 4.9,
-   "champ": 1.6
+   "champ": 1.5
   }
  }
 }
