@@ -3,8 +3,8 @@
  "league": "cfb",
  "season": 2026,
  "label": "Bowls & Playoff",
- "updated": "2027-01-01T18:20:00.000Z",
- "sources": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): Cotton in progress; Peach held Georgia -17.5 / 49.5 (Covers 8:05 AM ET, TheSpread 50); Rose total 44 -> 43.5, Texas -3.5 held (Covers 8:07 AM ET, Particle); Pasadena rain/flood watch, game on (SI). Jan 1 10:20 AM ET check (scheduled 10:13 AM run): no games final since last run (Cotton kicks noon ET); lines held on a quick check (freddywills 7:14 AM ET consensus; FOX Sports Peach -17.5 / 50.5); no new QB or availability news (Hawk Central, Yahoo viewer's guide); Rose Bowl rain forecast firmed to 100% (SI), game on as scheduled.",
+ "updated": "2027-01-01T20:30:00.000Z",
+ "sources": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): Cotton in progress, not graded yet; Rose Bowl postponed to Sat Jan 2, 4 PM ET (CBS Sports, ESPN, NBC Sports, SI), total 43.5 -> 50.5 with Texas -3.5 held (ESPN/DraftKings); Peach total 49.5 -> 50 (FOX Sports 50.5). Jan 1 1:20 PM ET check (scheduled 1:13 PM run): Cotton in progress; Peach held Georgia -17.5 / 49.5 (Covers 8:05 AM ET, TheSpread 50); Rose total 44 -> 43.5, Texas -3.5 held (Covers 8:07 AM ET, Particle); Pasadena rain/flood watch, game on (SI).",
  "teams": {
   "ARMY": {
    "code": "ARMY",
@@ -727,7 +727,7 @@
     "total": 44,
     "spreadOpen": -10.5,
     "totalOpen": 43.5,
-    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): in progress (kicked noon ET); graded next run"
+    "source": "Jan 1 3:30 PM ET check: in progress (kicked noon ET), graded next run"
    },
    "model": {
     "margin": 9.8,
@@ -870,25 +870,25 @@
    "neutral": false,
    "lines": {
     "spread": -17.5,
-    "total": 49.5,
+    "total": 50,
     "spreadOpen": -16.5,
     "totalOpen": 48.5,
-    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): Covers Jan 1 8:05 AM ET Georgia -17.5 / 49.5; TheSpread Jan 1 Georgia -17.5 / 50 (opened -17 / 48.5); held -17.5 / 49.5; Covers lists DL Schoonover Doubtful (ruled out per Provo.com Dec 31,…"
+    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): FOX Sports odds Georgia -17.5 / 50.5 (under -126); prior TheSpread 50; set -17.5 / 50 (from 49.5)"
    },
    "model": {
     "margin": 16.7,
-    "total": 49.4,
-    "coverHome": 47.8,
-    "over": 49.8,
+    "total": 50.2,
+    "coverHome": 47.9,
+    "over": 50.6,
     "spreadPick": {
      "team": "BYU",
      "line": 17.5,
-     "chance": 52.2
+     "chance": 52.1
     },
     "totalPick": {
-     "side": "under",
-     "line": 49.5,
-     "chance": 50.2
+     "side": "over",
+     "line": 50,
+     "chance": 50.6
     },
     "gap": 3.3
    },
@@ -991,147 +991,9 @@
     ]
    },
    "story": "No. 1 Georgia (12-1) beat Texas 34-17 in the SEC title game and has been idle 27 days; QB Gunner Stockton (2,878 yds, 27 TD, 4 INT) and a defense allowing 13.1 ppg (2nd) lead the way. BYU (11-2) ousted defending champ Indiana 31-21 behind QB Bear Bachmeier (3 TD passes, 73 rush yds) and a 100-yard pick-six by Faletau Satuala, but lost freshman RT Bott Mulitalo, now ruled out, during the game; WR Legend Glasker, also hurt, is not on the availability report. Kalani Sitake turned down Penn State to stay.",
-   "moveRead": "Georgia -16.5 to -17.5 moved against majority spread tickets and money on BYU, pointing to respect for Georgia and BYU's injuries (RT Mulitalo, DE Schoonover, TE Saleapaga all ruled out) rather than public flow. Georgia is close to full strength: Frazier, Bobo and Bowens are off the availability report. Total has climbed a point to 49.5.",
+   "moveRead": "Georgia -16.5 to -17.5 moved against majority spread tickets and money on BYU, pointing to respect for Georgia and BYU's injuries (RT Mulitalo, DE Schoonover, TE Saleapaga all ruled out) rather than public flow. Georgia is close to full strength: Frazier, Bobo and Bowens are off the availability report. Total has climbed from 48.5 to 50-50.5.",
    "betting": "DraftKings splits 12/20: BYU 67% of spread bets/71% of handle, yet line rose 16.5 -> 17.5; ML Georgia 89%/93%. Early Over action moved total 48.5 -> 49.5 (DK) and 50 (Circa).",
    "next": "Rose Bowl winner (Texas/Wake Forest) in the Capital One Orange Bowl semifinal, Thu Jan 14, 2027, 7:30 PM ET, Hard Rock Stadium, Miami Gardens (TNT/truTV/HBO Max)"
-  },
-  {
-   "id": "cfb-2026-rose",
-   "league": "cfb",
-   "event": "Rose Bowl",
-   "round": "Quarterfinal",
-   "kickoff": "2027-01-02T01:00:00Z",
-   "venue": "Rose Bowl, Pasadena, CA",
-   "tv": "ESPN",
-   "away": "TEX",
-   "home": "WAKE",
-   "neutral": true,
-   "lines": {
-    "spread": 3.5,
-    "total": 43.5,
-    "spreadOpen": 3.5,
-    "totalOpen": 51.5,
-    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): Covers Jan 1 8:07 AM ET Texas -3.5 / 43.5; Particle (rain story) Texas -3 to -3.5 / ~43.5; set -3.5 / 43.5 (from 44). Weather: Covers 86% precipitation, flood watch and wind advisory; SI: g…"
-   },
-   "model": {
-    "margin": -1.5,
-    "total": 44.1,
-    "coverHome": 54.6,
-    "over": 51.5,
-    "spreadPick": {
-     "team": "WAKE",
-     "line": 3.5,
-     "chance": 54.6
-    },
-    "totalPick": {
-     "side": "over",
-     "line": 43.5,
-     "chance": 51.5
-    },
-    "gap": 7.9
-   },
-   "weather": {
-    "dome": false,
-    "tempF": 54,
-    "windMph": 13,
-    "precipPct": 90,
-    "precipType": "rain",
-    "text": "Forecast (SI Dec 31 8 PM ET, Yahoo/AP Dec 31): 100% rain chance all day and night (2-3 in. daytime, under 1 in. at night), 30-50% thunderstorm chance into the evening, gusty wind, flood watch. Field tarped; Tournament of Roses says game on as scheduled (parade moved to Saturday)"
-   },
-   "rest": {
-    "away": 14,
-    "home": 28
-   },
-   "availability": {
-    "away": [
-     {
-      "player": "Trevor Goosby",
-      "pos": "LT",
-      "note": "knee",
-      "status": "Out",
-      "cost": 0.3,
-      "side": "off"
-     },
-     {
-      "player": "Hollywood Smothers",
-      "pos": "RB",
-      "note": "knee",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "off"
-     },
-     {
-      "player": "Hero Kanu",
-      "pos": "DT",
-      "note": "arm, season-ending",
-      "status": "Out",
-      "cost": 0,
-      "side": "def"
-     },
-     {
-      "player": "Kobe Black",
-      "pos": "S",
-      "note": "knee",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "def"
-     },
-     {
-      "player": "Nick Townsend",
-      "pos": "TE",
-      "note": "knee",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "off"
-     },
-     {
-      "player": "Andre Cojoe",
-      "pos": "OT",
-      "note": "CFP availability report",
-      "status": "Out",
-      "cost": 0.3,
-      "side": "off"
-     }
-    ],
-    "home": [
-     {
-      "player": "Ty Clark III",
-      "pos": "RB",
-      "note": "season-ending injury vs Georgia Tech",
-      "status": "Out",
-      "cost": 0,
-      "side": "off"
-     },
-     {
-      "player": "Rushaun Tongue",
-      "pos": "S",
-      "note": "CFP availability report",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "def"
-     },
-     {
-      "player": "Devin Cook",
-      "pos": "CB",
-      "note": "CFP availability report",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "def"
-     },
-     {
-      "player": "Isaac Nelson",
-      "pos": "LB",
-      "note": "doubtful 12/29, out on Thursday report",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "def"
-     }
-    ]
-   },
-   "story": "Wake Forest (12-1), the ACC champion and No. 4 seed with the nation's top scoring offense (42.6 ppg), lost coach Jake Dickert to Michigan on Dec 11; assistant head coach Justin Kramer is interim, with OC Rob Ezell and DC Scottie Hazelton staying through the CFP before most of the staff follows Dickert. Heisman finalist QB Gio Lopez (3,123 yds, 25 TD, 2 INT) missed a Dec 22 practice for a death in the family but is listed as the starter (PFF Dec 30). Texas (11-3) routed Boise State 44-18 as Arch Manning (248 yds, 3 TD) said his shoulder/arm (sling after SEC title game) felt fine; Ryan Wingo had 3 TD catches. Return to the site of Texas's 2006 title win. A historic rainstorm is forecast for Pasadena, with steady rain expected at kickoff.",
-   "moveRead": "The total has collapsed from 51.5 to 44 as Pasadena braces for a big storm (flood watch, rain likely throughout even if the heaviest falls before kickoff). The spread has held at Texas -3.5 despite most DraftKings handle on Wake. Gio Lopez is not on the availability report and is expected to start; Wake is thinner in the secondary (Tongue, Cook out) and at linebacker (Nelson out).",
-   "betting": "DraftKings splits 12/20: Wake Forest 59% of spread bets and 87% of handle; ML Texas 69% of bets but Wake 79% of ML money - big-money tickets on Wake.",
-   "next": "Peach Bowl winner (Georgia/BYU) in the Capital One Orange Bowl semifinal, Thu Jan 14, 2027, 7:30 PM ET, Hard Rock Stadium, Miami Gardens (TNT/truTV/HBO Max)"
   },
   {
    "id": "cfb-2026-citrus",
@@ -1148,7 +1010,7 @@
     "total": 38.5,
     "spreadOpen": 5.5,
     "totalOpen": 37.5,
-    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): quick check: Covers/Kalshi prices consistent with current line; held"
+    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): quick check: Covers/Kalshi moneyline prices consistent with current line; held"
    },
    "model": {
     "margin": -0.7,
@@ -1300,7 +1162,7 @@
     "total": 55.5,
     "spreadOpen": -2.5,
     "totalOpen": 58.5,
-    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): quick check: Covers/Kalshi prices consistent with current line; held"
+    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): quick check: Covers/Kalshi moneyline prices consistent with current line; held"
    },
    "model": {
     "margin": -10.2,
@@ -1477,6 +1339,144 @@
    "moveRead": "Swung about 13 points from Louisiana Tech -2.5 to Memphis -10.5, crossing 7 and 10, after Louisiana Tech lost both quarterbacks, its coach and a dozen-plus players. Books have disagreed on this one all week, so treat the number with care."
   },
   {
+   "id": "cfb-2026-rose",
+   "league": "cfb",
+   "event": "Rose Bowl",
+   "round": "Quarterfinal (postponed to Sat)",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "venue": "Rose Bowl, Pasadena, CA",
+   "tv": "ESPN",
+   "away": "TEX",
+   "home": "WAKE",
+   "neutral": true,
+   "lines": {
+    "spread": 3.5,
+    "total": 50.5,
+    "spreadOpen": 3.5,
+    "totalOpen": 51.5,
+    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): ESPN (David Purdum, Jan 1 2:25 PM ET): after the postponement Texas held -3.5 at DraftKings and other books, total rose 45 -> 50.5; Kalshi 12:35 PM ET Texas -3.5 at 48c, over 46.5 at 47c; s…"
+   },
+   "model": {
+    "margin": -1.4,
+    "total": 50.4,
+    "coverHome": 54.3,
+    "over": 49.7,
+    "spreadPick": {
+     "team": "WAKE",
+     "line": 3.5,
+     "chance": 54.3
+    },
+    "totalPick": {
+     "side": "under",
+     "line": 50.5,
+     "chance": 50.3
+    },
+    "gap": 8.2
+   },
+   "weather": {
+    "dome": false,
+    "tempF": 58,
+    "windMph": 8,
+    "precipPct": 35,
+    "precipType": "rain",
+    "text": "Postponed from Fri night to Sat 1 PM PT over flooding and stadium safety (Rose Bowl/ESPN/CBS, Jan 1). Flood watch ran through 4 AM Sat; no confirmed Sat-afternoon forecast found - lingering showers possible and the field will be soaked after Friday's storm."
+   },
+   "rest": {
+    "away": 15,
+    "home": 29
+   },
+   "availability": {
+    "away": [
+     {
+      "player": "Trevor Goosby",
+      "pos": "LT",
+      "note": "knee",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     },
+     {
+      "player": "Hollywood Smothers",
+      "pos": "RB",
+      "note": "knee",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "off"
+     },
+     {
+      "player": "Hero Kanu",
+      "pos": "DT",
+      "note": "arm, season-ending",
+      "status": "Out",
+      "cost": 0,
+      "side": "def"
+     },
+     {
+      "player": "Kobe Black",
+      "pos": "S",
+      "note": "knee",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Nick Townsend",
+      "pos": "TE",
+      "note": "knee",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "off"
+     },
+     {
+      "player": "Andre Cojoe",
+      "pos": "OT",
+      "note": "CFP availability report",
+      "status": "Out",
+      "cost": 0.3,
+      "side": "off"
+     }
+    ],
+    "home": [
+     {
+      "player": "Ty Clark III",
+      "pos": "RB",
+      "note": "season-ending injury vs Georgia Tech",
+      "status": "Out",
+      "cost": 0,
+      "side": "off"
+     },
+     {
+      "player": "Rushaun Tongue",
+      "pos": "S",
+      "note": "CFP availability report",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Devin Cook",
+      "pos": "CB",
+      "note": "CFP availability report",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     },
+     {
+      "player": "Isaac Nelson",
+      "pos": "LB",
+      "note": "doubtful 12/29, out on Thursday report",
+      "status": "Out",
+      "cost": 0.2,
+      "side": "def"
+     }
+    ]
+   },
+   "story": "Wake Forest (12-1), the ACC champion and No. 4 seed with the nation's top scoring offense (42.6 ppg), lost coach Jake Dickert to Michigan on Dec 11; assistant head coach Justin Kramer is interim, with OC Rob Ezell and DC Scottie Hazelton staying through the CFP before most of the staff follows Dickert. Heisman finalist QB Gio Lopez (3,123 yds, 25 TD, 2 INT) missed a Dec 22 practice for a death in the family but is listed as the starter (PFF Dec 30). Texas (11-3) routed Boise State 44-18 as Arch Manning (248 yds, 3 TD) said his shoulder/arm (sling after SEC title game) felt fine; Ryan Wingo had 3 TD catches. Return to the site of Texas's 2006 title win. A historic rainstorm flooded the Pasadena area on New Year's Day, and the game was postponed to Saturday, Jan 2 at 1 PM PT (4 PM ET) over field conditions and safety; a second storm band was due at the original kickoff window.",
+   "moveRead": "The Friday-night storm game is gone: the Rose Bowl was pushed to Saturday afternoon, and books jumped the total from 43.5-45 back to 50.5, close to the 51.5 opener, as the heaviest rain should pass first. Texas held at -3.5 through the move despite most DraftKings handle on Wake. Check the Saturday forecast before kickoff; the field will still be wet.",
+   "betting": "DraftKings splits 12/20: Wake Forest 59% of spread bets and 87% of handle; ML Texas 69% of bets but Wake 79% of ML money - big-money tickets on Wake.",
+   "next": "Peach Bowl winner (Georgia/BYU) in the Capital One Orange Bowl semifinal, Thu Jan 14, 2027, 7:30 PM ET, Hard Rock Stadium, Miami Gardens (TNT/truTV/HBO Max)"
+  },
+  {
    "id": "cfb-2026-arizona",
    "league": "cfb",
    "event": "Arizona Bowl",
@@ -1491,7 +1491,7 @@
     "total": 44.5,
     "spreadOpen": -9.5,
     "totalOpen": 43.5,
-    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): quick check: Covers/Kalshi prices consistent with current line; held"
+    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): quick check: Covers/Kalshi moneyline prices consistent with current line; held"
    },
    "model": {
     "margin": 10.7,
@@ -1594,7 +1594,7 @@
     "total": 52.5,
     "spreadOpen": -6.5,
     "totalOpen": 52.5,
-    "source": "Jan 1 1:20 PM ET check (scheduled 1:13 PM run): quick check: Covers/Kalshi prices consistent with current line; held"
+    "source": "Jan 1 3:30 PM ET check (scheduled 3:22 PM run): quick check: Covers/Kalshi moneyline prices consistent with current line; held"
    },
    "model": {
     "margin": 9.7,
@@ -2918,8 +2918,8 @@
  ],
  "futures": {
   "TEX": {
-   "semi": 53.8,
-   "final": 17.8,
+   "semi": 53.5,
+   "final": 17.7,
    "champ": 7.6
   },
   "UGA": {
@@ -2938,9 +2938,9 @@
    "champ": 16
   },
   "WAKE": {
-   "semi": 46.2,
-   "final": 20.5,
-   "champ": 11.2
+   "semi": 46.5,
+   "final": 20.6,
+   "champ": 11.3
   },
   "IOWA": {
    "semi": 26.5,

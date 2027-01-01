@@ -1,7 +1,7 @@
 # Beat the line — app (v2, in progress)
 
 The new app for phones and desktop: React + Vite + TypeScript, to be hosted on Cloudflare Pages.
-This folder is step 1 of the rebuild: **the shared data format and the design system**.
+Done so far: **step 1**, the shared data format and the design system (open `#/design`), and **step 2**, the Today, NFL and College screens.
 The current site (the HTML pages one folder up) keeps running unchanged until the new app replaces it.
 
 ```
@@ -35,3 +35,9 @@ Conventions that matter:
 - **Components** (`src/components`): `GameCard`, `PropRow`, `ResultRow`, and the small parts they share (`LeagueBadge`, `RatingTag`, `ChanceBar`, `LineMove`, `WeatherChip`, `AvailabilityList`, `StatTile`). NFL and college use the same ones; the league badge is the only visual difference.
 - **Ratings** (`src/lib/format.ts`): one scale for every bet, set by the chance the pick hits — Strong 60%+, Solid 57%+, Lean 55%+, otherwise Pass (break-even at −110 is 52.4%). Change `RATING_CUTOFFS` and every screen follows.
 - **Type**: Barlow Condensed for headings and numbers, Inter for reading, both bundled with the app so it works offline.
+
+## Screens (step 2)
+
+- **Today** (`#/today`): every game on the Eastern calendar day, NFL and college together, strongest pick first. Games with no 55% pick and games already started fold away underneath. If nothing is left today it shows the next day with games.
+- **NFL** (`#/nfl`) and **College** (`#/cfb`): one page fed by either league file — Games (sort by best pick or kickoff), Props, Line moves (biggest first, with the read), Playoff title odds (college), Results.
+- **Live** and **Record** link to the current site's pages until they are rebuilt here.
