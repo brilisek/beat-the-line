@@ -76,6 +76,9 @@ table.g{border-collapse:separate;border-spacing:2px;margin:0 auto;table-layout:f
   <div id="newWrap" class="hide"><button class="pri" onclick="toggleNew()">+ New board</button></div>
   <div id="newSec" class="hide box">
     <h3>New board</h3>
+    <label>Pick an upcoming game</label>
+    <select id="nGame" onchange="pickGame()"><option value="">Loading games…</option></select>
+    <p class="note" style="margin:4px 0 8px">Fills in the teams, league, kickoff and title. Or leave it on "Other game" and type them in.</p>
     <div class="row">
       <div><label>Away team</label><input id="nAway" placeholder="49ers"></div>
       <div><label>Home team</label><input id="nHome" placeholder="Chargers"></div>
@@ -152,7 +155,27 @@ async function loadList(){
   $('boards').innerHTML=boards.length?boards.map(b=>`<div class="card" onclick="openBoard('${b.id}')"><div><b>${esc(b.title)}</b><small>${esc(b.away)} at ${esc(b.home)} · ${b.kickoff?new Date(b.kickoff).toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'time TBD'} · ${money(b.price)} a square</small></div><div style="text-align:end"><span class="pill ${b.status}">${b.status==='open'?'Open':b.status==='locked'?'Locked':'Final'}</span><small>${b.taken}/100 taken</small></div></div>`).join(''):'<p class="note">No boards yet.'+(ME.admin?' Start one below.':' The commissioner will post one soon.')+'</p>';
 }
 function showList(){$('boardSec').classList.add('hide');$('listSec').classList.remove('hide');history.replaceState(null,'',location.pathname);B=null;clearInterval(timer);clearSel();loadList()}
-function toggleNew(){$('newSec').classList.toggle('hide');if(!$('nPays').children.length)preset('q')}
+function toggleNew(){$('newSec').classList.toggle('hide');if(!$('nPays').children.length)preset('q');if(!GAMES)loadGames()}
+// Upcoming games come from the app's own data files (refreshed with the boards), NFL and college.
+let GAMES=null;
+async function loadGames(){
+  const get=f=>fetch('data/'+f,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const [nfl,cfb]=await Promise.all([get('nfl.json'),get('cfb.json')]);
+  GAMES=[];
+  for(const f of [nfl,cfb]){if(!f)continue;
+    for(const g of f.games||[]){if(Date.parse(g.kickoff)<=Date.now())continue;
+      const A=f.teams[g.away]||{short:g.away},H=f.teams[g.home]||{short:g.home};
+      GAMES.push({id:g.id,league:f.league,kickoff:g.kickoff,away:A.short,home:H.short,event:g.round?g.event+' · '+g.round:g.event,neutral:g.neutral})}}
+  GAMES.sort((a,b)=>a.kickoff.localeCompare(b.kickoff));
+  const when=k=>new Date(k).toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  $('nGame').innerHTML='<option value="">Other game (type it in)</option>'+GAMES.map((g,i)=>`<option value="${i}">${esc(when(g.kickoff))} · ${esc(g.away)} ${g.neutral?'vs':'at'} ${esc(g.home)} · ${g.league==='nfl'?'NFL':esc(g.event)}</option>`).join('');
+}
+function pickGame(){
+  const g=GAMES&&GAMES[$('nGame').value];if(!g)return;
+  $('nAway').value=g.away;$('nHome').value=g.home;$('nLg').value=g.league;
+  const d=new Date(g.kickoff);$('nKo').value=new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,16);
+  $('nTitle').value=g.league==='nfl'?`${g.event}: ${g.away} at ${g.home}`:`${g.event}: ${g.away} vs ${g.home}`;
+}
 function payRow(l,p,pct){const d=document.createElement('div');d.className='payline';d.innerHTML=`<input value="${esc(l)}" placeholder="Label"><select>${Object.keys(PL).map(k=>`<option value="${k}" ${k===p?'selected':''}>${PL[k]}</option>`).join('')}</select><input type="number" min="0" max="100" step="0.5" value="${pct}" placeholder="%"><button onclick="this.parentNode.remove()">✕</button>`;$('nPays').appendChild(d)}
 function addPay(){payRow('','FINAL',0)}
 function preset(k){$('nPays').innerHTML='';({q:[['1st quarter','Q1',20],['Halftime','HALF',20],['3rd quarter','Q3',20],['Final','FINAL',40]],h:[['Halftime','HALF',40],['Final','FINAL',60]],f:[['Final','FINAL',100]]})[k].forEach(r=>payRow(...r))}
