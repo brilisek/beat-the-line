@@ -93,3 +93,20 @@ a.gc.pool, .gc.pool { display: grid; gap: 4px; padding: var(--s3) var(--s4); tex
 .pk-tb-row { display: flex; gap: var(--s2); }
 .pk-tb-row input { max-width: 160px; }
 .tbl tr.pk-me td { background: var(--surface-2); }
+
+/* Prop sheet */
+.pr-q { display: grid; gap: var(--s2); padding: var(--s3) var(--s4); border-left-color: var(--line); }
+.pr-text { font-weight: 600; }
+.pr-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.pr-opt { min-height: 40px; padding: 0 14px; border-radius: var(--radius-pill); background: var(--bg); font-weight: 600; }
+.pr-opt.on { background: var(--field); color: var(--field-ink); border-color: var(--field); }
+.pr-opt.right { border: 2px solid var(--good); }
+.pr-opt.on.wrong { background: var(--bad); border-color: var(--bad); }
+.pr-opt:disabled { cursor: default; }
+.pr-opt:disabled:not(.on) { color: var(--ink); }
+.pr-grade { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.pr-grade button { min-height: 32px; padding: 0 10px; font-size: var(--t-sm); }
+.pr-grade button[aria-pressed="true"] { background: var(--good); color: var(--bg); }
+.pr-admin-row { display: flex; justify-content: space-between; align-items: center; gap: var(--s2); border-bottom: 1px solid var(--line); padding: 4px 0; }
+.pr-admin-row button { min-height: 32px; padding: 0 10px; margin-left: 4px; font-size: var(--t-sm); }
+.pr-opt.on .mute { color: inherit; opacity: .8; }

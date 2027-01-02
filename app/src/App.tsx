@@ -7,8 +7,9 @@ import { Live } from './pages/Live';
 import { Record } from './pages/Record';
 import { Pools } from './pages/Pools';
 import { Pickem } from './pages/Pickem';
+import { Props } from './pages/Props';
 
-type Route = 'today' | 'nfl' | 'cfb' | 'live' | 'record' | 'pools' | 'pickem' | 'design';
+type Route = 'today' | 'nfl' | 'cfb' | 'live' | 'record' | 'pools' | 'pickem' | 'props' | 'design';
 const TABS: { id: Route; label: string; icon: string }[] = [
   { id: 'today', label: 'Today', icon: '★' },
   { id: 'nfl', label: 'NFL', icon: '🏈' },
@@ -21,7 +22,7 @@ function useRoute(): Route {
   const read = () => (location.hash.replace(/^#\/?/, '') || 'today') as Route;
   const [r, set] = useState<Route>(read);
   useEffect(() => { const f = () => { set(read()); window.scrollTo(0, 0); }; addEventListener('hashchange', f); return () => removeEventListener('hashchange', f); }, []);
-  return ['today', 'nfl', 'cfb', 'live', 'record', 'pools', 'pickem', 'design'].includes(r) ? r : 'today';
+  return ['today', 'nfl', 'cfb', 'live', 'record', 'pools', 'pickem', 'props', 'design'].includes(r) ? r : 'today';
 }
 
 export function App() {
@@ -50,6 +51,7 @@ export function App() {
         {route === 'record' && <Record nfl={nfl} cfb={cfb} />}
         {route === 'pools' && <Pools />}
         {route === 'pickem' && <Pickem />}
+        {route === 'props' && <Props />}
         <p className="foot small mute">Projections are estimates, not guarantees. Bet only what you can afford to lose. Florida help: 888-ADMIT-IT.</p>
       </main>
       <nav className="tabbar" aria-label="Sections">

@@ -3,6 +3,7 @@
 // No money moves through this app: it only records who has which square.
 // /api/pickem/* (playoff pick'em) is handled in pickem.js and shares the sign-in and player names.
 import { pickem } from './pickem.js';
+import { props } from './props.js';
 
 const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS boards (id TEXT PRIMARY KEY, title TEXT, league TEXT, away TEXT, home TEXT, kickoff TEXT,
@@ -114,6 +115,10 @@ export async function onRequest({ request, env, params }) {
   if (route[0] === 'pickem') {
     const names = Object.fromEntries((await db.prepare('SELECT email, name FROM players').all()).results.map(r => [r.email, r.name]));
     return pickem({ request, env, db, me, route, body, m, names });
+  }
+  if (route[0] === 'props') {
+    const names = Object.fromEntries((await db.prepare('SELECT email, name FROM players').all()).results.map(r => [r.email, r.name]));
+    return props({ db, me, route, body, m, names });
   }
   if (route[0] !== 'boards') return err('Not found', 404);
 
