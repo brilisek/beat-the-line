@@ -2,7 +2,7 @@
 // The API is written as a Pages Function (functions/api/[[route]].js); this adapts the call.
 //
 // Open link with a cap: Cloudflare Access lets anyone with an email sign in (policy "Everyone",
-// one-time PIN). This gate then admits the first MAX_MEMBERS people (default 25) and remembers them;
+// one-time PIN). This gate then admits the first MAX_MEMBERS people (default 50) and remembers them;
 // after that, new people see a "full" page. Commissioners (ADMIN_EMAILS) always get in and can
 // remove members from the Pools page to free a spot.
 import { onRequest } from './functions/api/[[route]].js';
@@ -25,7 +25,7 @@ export async function admit(email, env) {
   const db = env.DB;
   if (!tableReady) { await db.prepare(MEMBERS_SQL).run(); tableReady = true; }
   if (await db.prepare('SELECT 1 FROM members WHERE email=?').bind(email).first()) { known.set(email, Date.now()); return { ok: true }; }
-  const cap = Math.max(1, parseInt(env.MAX_MEMBERS) || 25);
+  const cap = Math.max(1, parseInt(env.MAX_MEMBERS) || 50);
   const n = (await db.prepare('SELECT COUNT(*) n FROM members').first()).n;
   if (n >= cap) return { ok: false, cap };
   await db.prepare('INSERT OR IGNORE INTO members (email, joined_at) VALUES (?, ?)').bind(email, new Date().toISOString()).run();
