@@ -125,7 +125,7 @@ export async function onRequest({ request, env, params }) {
       return json({ ok: true });
     }
     const rows = (await db.prepare('SELECT m.email, m.joined_at, p.name FROM members m LEFT JOIN players p ON p.email=m.email ORDER BY m.joined_at').all()).results;
-    return json({ cap: Math.max(1, parseInt(env.MAX_MEMBERS) || 50), members: rows });
+    return json({ cap: Math.max(1, parseInt(env.MAX_MEMBERS) || 45), members: rows });
   }
   if (route[0] === 'props') {
     const names = Object.fromEntries((await db.prepare('SELECT email, name FROM players').all()).results.map(r => [r.email, r.name]));
