@@ -116,6 +116,17 @@ export async function onRequest({ request, env, params }) {
     const names = Object.fromEntries((await db.prepare('SELECT email, name FROM players').all()).results.map(r => [r.email, r.name]));
     return pickem({ request, env, db, me, route, body, m, names });
   }
+  if (route[0] === 'members') {
+    // Who has a spot under the open-link cap (see worker.js). Commissioner only.
+    if (!me.admin) return err('Only the commissioner can see the member list.', 403);
+    await db.prepare('CREATE TABLE IF NOT EXISTS members (email TEXT PRIMARY KEY, joined_at TEXT)').run();
+    if (m === 'POST' && route[1] === 'remove') {
+      await db.prepare('DELETE FROM members WHERE email=?').bind(String(body.email || '').toLowerCase()).run();
+      return json({ ok: true });
+    }
+    const rows = (await db.prepare('SELECT m.email, m.joined_at, p.name FROM members m LEFT JOIN players p ON p.email=m.email ORDER BY m.joined_at').all()).results;
+    return json({ cap: Math.max(1, parseInt(env.MAX_MEMBERS) || 25), members: rows });
+  }
   if (route[0] === 'props') {
     const names = Object.fromEntries((await db.prepare('SELECT email, name FROM players').all()).results.map(r => [r.email, r.name]));
     return props({ db, me, route, body, m, names });
