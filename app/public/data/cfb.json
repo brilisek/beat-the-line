@@ -3,8 +3,8 @@
  "league": "cfb",
  "season": 2026,
  "label": "Bowls & Playoff",
- "updated": "2027-01-01T23:20:00.000Z",
- "sources": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): graded Cotton Bowl quarterfinal, Notre Dame 34, Iowa 21 (ESPN, Daily Herald/AP); Notre Dame plays Utah in the Sugar Bowl semifinal Jan 15 (ESPN: Notre Dame opened -7). Peach in progress (graded next run).",
+ "updated": "2027-01-02T13:30:00.000Z",
+ "sources": "Jan 2 8:30 AM ET check (scheduled 8:22 AM run): no games final since last run; lines held (Covers/Kalshi, Oddspedia). Jan 2 7:35 AM ET refresh (scheduled 7:13 AM run): graded Peach Bowl, Georgia 31, BYU 15 (DAZN, NewsBreak/AJC); Rose Bowl held Texas -3.5 / 49.5 (DraftKings, theScore), Sat forecast sunny 59°F (SportsBettingDime).",
  "teams": {
   "ARMY": {
    "code": "ARMY",
@@ -712,144 +712,6 @@
  },
  "games": [
   {
-   "id": "cfb-2026-peach",
-   "league": "cfb",
-   "event": "Peach Bowl",
-   "round": "Quarterfinal",
-   "kickoff": "2027-01-01T21:00:00Z",
-   "venue": "Mercedes-Benz Stadium, Atlanta, GA",
-   "tv": "ABC/ESPN",
-   "away": "BYU",
-   "home": "UGA",
-   "neutral": false,
-   "lines": {
-    "spread": -17.5,
-    "total": 50,
-    "spreadOpen": -16.5,
-    "totalOpen": 48.5,
-    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): in progress (kicked 4 PM ET), graded next run"
-   },
-   "model": {
-    "margin": 16.7,
-    "total": 50.2,
-    "coverHome": 47.9,
-    "over": 50.6,
-    "spreadPick": {
-     "team": "BYU",
-     "line": 17.5,
-     "chance": 52.1
-    },
-    "totalPick": {
-     "side": "over",
-     "line": 50,
-     "chance": 50.6
-    },
-    "gap": 3.3
-   },
-   "weather": {
-    "dome": true,
-    "tempF": 72,
-    "windMph": 0,
-    "precipPct": 0,
-    "precipType": "rain",
-    "text": "Indoors (Mercedes-Benz Stadium retractable roof, typically closed)"
-   },
-   "rest": {
-    "away": 14,
-    "home": 27
-   },
-   "availability": {
-    "away": [
-     {
-      "player": "Bott Mulitalo",
-      "pos": "RT",
-      "note": "injury vs Indiana; ruled out on CFP availability report",
-      "status": "Out",
-      "cost": 0.3,
-      "side": "off"
-     },
-     {
-      "player": "Bodie Schoonover",
-      "pos": "DL",
-      "note": "leg; ruled out Dec 31 (Provo.com)",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "def"
-     },
-     {
-      "player": "Roger Saleapaga II",
-      "pos": "TE",
-      "note": "ruled out Dec 31 (Provo.com)",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "off"
-     },
-     {
-      "player": "Sione Moa",
-      "pos": "RB",
-      "note": "out on 12/18 report",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "off"
-     },
-     {
-      "player": "Vincent Tautua",
-      "pos": "DE",
-      "note": "out on 12/18 report",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "def"
-     },
-     {
-      "player": "Reggie Frischknecht",
-      "pos": "WR",
-      "note": "injury, CFP availability report",
-      "status": "Out",
-      "cost": 0.1,
-      "side": "off"
-     }
-    ],
-    "home": [
-     {
-      "player": "Amaris Williams",
-      "pos": "DL",
-      "note": "knee; questionable on CFP availability report 12/29",
-      "status": "Questionable",
-      "cost": 0.2,
-      "side": "def"
-     },
-     {
-      "player": "AJ Kruah",
-      "pos": "DL",
-      "note": "lower leg (12/3 report)",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "def"
-     },
-     {
-      "player": "Kyron Jones",
-      "pos": "DB",
-      "note": "foot (12/3 report)",
-      "status": "Out",
-      "cost": 0.2,
-      "side": "def"
-     },
-     {
-      "player": "Dante Dowdell",
-      "pos": "RB",
-      "note": "retired (offseason ATV accident)",
-      "status": "Out",
-      "cost": 0,
-      "side": "off"
-     }
-    ]
-   },
-   "story": "No. 1 Georgia (12-1) beat Texas 34-17 in the SEC title game and has been idle 27 days; QB Gunner Stockton (2,878 yds, 27 TD, 4 INT) and a defense allowing 13.1 ppg (2nd) lead the way. BYU (11-2) ousted defending champ Indiana 31-21 behind QB Bear Bachmeier (3 TD passes, 73 rush yds) and a 100-yard pick-six by Faletau Satuala, but lost freshman RT Bott Mulitalo, now ruled out, during the game; WR Legend Glasker, also hurt, is not on the availability report. Kalani Sitake turned down Penn State to stay.",
-   "moveRead": "Georgia -16.5 to -17.5 moved against majority spread tickets and money on BYU, pointing to respect for Georgia and BYU's injuries (RT Mulitalo, DE Schoonover, TE Saleapaga all ruled out) rather than public flow. Georgia is close to full strength: Frazier, Bobo and Bowens are off the availability report. Total has climbed from 48.5 to 50-50.5.",
-   "betting": "DraftKings splits 12/20: BYU 67% of spread bets/71% of handle, yet line rose 16.5 -> 17.5; ML Georgia 89%/93%. Early Over action moved total 48.5 -> 49.5 (DK) and 50 (Circa).",
-   "next": "Rose Bowl winner (Texas/Wake Forest) in the Capital One Orange Bowl semifinal, Thu Jan 14, 2027, 7:30 PM ET, Hard Rock Stadium, Miami Gardens (TNT/truTV/HBO Max)"
-  },
-  {
    "id": "cfb-2026-citrus",
    "league": "cfb",
    "event": "Citrus Bowl",
@@ -860,28 +722,28 @@
    "home": "WISCONSIN",
    "neutral": true,
    "lines": {
-    "spread": 2,
+    "spread": 1.5,
     "total": 38.5,
     "spreadOpen": 5.5,
     "totalOpen": 37.5,
-    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): FanDuel via CBS Sports Jan 1 9:22 AM ET Oklahoma -1.5 / 37.5; TeamRankings Oklahoma -2; DraftKings via ESPN Dec 31 -2.5 / 38.5; set -2 (from -2.5), total held 38.5"
+    "source": "Jan 2 8:30 AM ET check (scheduled 8:22 AM run): quick check: Covers/Kalshi prices (Oklahoma 62%, Memphis 75%, NDSU 79%, LSU 69%) consistent with current lines, Oddspedia Rose Texas -3.5 / 49.5; held"
    },
    "model": {
-    "margin": -0.3,
-    "total": 36.6,
-    "coverHome": 53.9,
-    "over": 44.9,
+    "margin": 0.5,
+    "total": 36.8,
+    "coverHome": 54.7,
+    "over": 45.4,
     "spreadPick": {
      "team": "WISCONSIN",
-     "line": 2,
-     "chance": 53.9
+     "line": 1.5,
+     "chance": 54.7
     },
     "totalPick": {
      "side": "under",
      "line": 38.5,
-     "chance": 55.1
+     "chance": 54.6
     },
-    "gap": 6.8
+    "gap": 8.2
    },
    "weather": {
     "dome": false,
@@ -960,6 +822,46 @@
       "status": "Out",
       "cost": 0.3,
       "side": "off"
+     },
+     {
+      "player": "Peyton Bowen",
+      "pos": "S",
+      "note": "NFL draft opt-out",
+      "status": "Out",
+      "cost": 0.45,
+      "side": "def"
+     },
+     {
+      "player": "Owen Heinecke",
+      "pos": "LB",
+      "note": "leading tackler; not playing",
+      "status": "Out",
+      "cost": 0.45,
+      "side": "def"
+     },
+     {
+      "player": "Kip Lewis",
+      "pos": "LB",
+      "note": "opt-out",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Isaiah Sategna III",
+      "pos": "WR",
+      "note": "leading receiver; opted out",
+      "status": "Out",
+      "cost": 0.45,
+      "side": "off"
+     },
+     {
+      "player": "Courtland Guillory",
+      "pos": "CB",
+      "note": "injured in car accident; unlikely",
+      "status": "Doubtful",
+      "cost": 0.25,
+      "side": "def"
      }
     ],
     "home": [
@@ -1016,13 +918,13 @@
     "total": 55.5,
     "spreadOpen": -2.5,
     "totalOpen": 58.5,
-    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): FanDuel via CBS Sports Jan 1 9:22 AM ET Memphis -11.5 / 54.5; TeamRankings Memphis -11.5; set -11.5 (from -10.5), total held 55.5 (DraftKings via ESPN 55.5)"
+    "source": "Jan 2 8:30 AM ET check (scheduled 8:22 AM run): quick check: Covers/Kalshi prices (Oklahoma 62%, Memphis 75%, NDSU 79%, LSU 69%) consistent with current lines, Oddspedia Rose Texas -3.5 / 49.5; held"
    },
    "model": {
     "margin": -10.9,
     "total": 56.8,
     "coverHome": 51,
-    "over": 53.6,
+    "over": 53.4,
     "spreadPick": {
      "team": "LOUISIANA-TECH",
      "line": 11.5,
@@ -1031,7 +933,7 @@
     "totalPick": {
      "side": "over",
      "line": 55.5,
-     "chance": 53.6
+     "chance": 53.4
     },
     "gap": 2.2
    },
@@ -1208,32 +1110,32 @@
     "total": 49.5,
     "spreadOpen": 3.5,
     "totalOpen": 51.5,
-    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): Covers Jan 1 4:10 PM ET: Texas -3.5 unchanged at most books, total 49.5 at FanDuel, DraftKings and BetMGM; CBS Sports Jan 1 2:07 PM ET -3.5 / 49.5 (ML -167/+142); TeamRankings shows Texas -…"
+    "source": "Jan 2 8:30 AM ET check (scheduled 8:22 AM run): quick check: Covers/Kalshi prices (Oklahoma 62%, Memphis 75%, NDSU 79%, LSU 69%) consistent with current lines, Oddspedia Rose Texas -3.5 / 49.5; held"
    },
    "model": {
     "margin": -1.4,
     "total": 49.5,
-    "coverHome": 54.3,
-    "over": 49.9,
+    "coverHome": 54.4,
+    "over": 50,
     "spreadPick": {
      "team": "WAKE",
      "line": 3.5,
-     "chance": 54.3
+     "chance": 54.4
     },
     "totalPick": {
-     "side": "under",
+     "side": "over",
      "line": 49.5,
-     "chance": 50.1
+     "chance": 50
     },
-    "gap": 8.2
+    "gap": 8.3
    },
    "weather": {
     "dome": false,
-    "tempF": 58,
-    "windMph": 8,
-    "precipPct": 30,
+    "tempF": 59,
+    "windMph": 5,
+    "precipPct": 1,
     "precipType": "rain",
-    "text": "Postponed from Fri night to Sat 1 PM PT over flooding and stadium safety (Rose Bowl/ESPN/CBS, Jan 1). Sat forecast mostly clear, ~30% chance of showers (Covers Jan 1 4:10 PM ET); field will be soaked after Friday's storm."
+    "text": "Postponed from Fri night to Sat 1 PM PT over flooding and stadium safety (Rose Bowl/ESPN/CBS, Jan 1). Sat forecast sunny, 59°F, WNW ~5 mph, 1% rain at kickoff (SportsBettingDime Jan 1 7:19 PM ET); field may still be soft after Friday's storm."
    },
    "rest": {
     "away": 15,
@@ -1342,35 +1244,35 @@
    "neutral": true,
    "lines": {
     "spread": -10,
-    "total": 44.5,
+    "total": 43.5,
     "spreadOpen": -9.5,
     "totalOpen": 43.5,
-    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): FanDuel via CBS Sports Jan 1 9:22 AM ET NDSU -10 / 43.5; TeamRankings -9.5; DraftKings via ESPN -10 / 44.5; held"
+    "source": "Jan 2 8:30 AM ET check (scheduled 8:22 AM run): quick check: Covers/Kalshi prices (Oklahoma 62%, Memphis 75%, NDSU 79%, LSU 69%) consistent with current lines, Oddspedia Rose Texas -3.5 / 49.5; held"
    },
    "model": {
-    "margin": 10.7,
-    "total": 44.9,
-    "coverHome": 52.6,
-    "over": 51.2,
+    "margin": 10.6,
+    "total": 43.9,
+    "coverHome": 52.2,
+    "over": 51,
     "spreadPick": {
      "team": "NORTH-DAKOTA-STATE",
      "line": -10,
-     "chance": 52.6
+     "chance": 52.2
     },
     "totalPick": {
      "side": "over",
-     "line": 44.5,
-     "chance": 51.2
+     "line": 43.5,
+     "chance": 51
     },
-    "gap": 2.9
+    "gap": 2.3
    },
    "weather": {
     "dome": false,
-    "tempF": 66,
-    "windMph": 6,
-    "precipPct": 0,
+    "tempF": 58,
+    "windMph": 11,
+    "precipPct": 40,
     "precipType": "rain",
-    "text": "Extended forecast: 66°F at 2:30 PM MST, SW 6 mph, mostly sunny"
+    "text": "Covers Jan 1: wet, upper 50s, 11 mph wind, 40% rain at kickoff in Tucson"
    },
    "rest": {
     "away": 35,
@@ -1427,6 +1329,14 @@
       "status": "Out",
       "cost": 0.25,
       "side": "def"
+     },
+     {
+      "player": "Matthew Stenbroten",
+      "pos": "EDGE",
+      "note": "transfer portal",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
      }
     ]
    },
@@ -1445,27 +1355,27 @@
    "neutral": true,
    "lines": {
     "spread": -7,
-    "total": 52.5,
+    "total": 53,
     "spreadOpen": -6.5,
     "totalOpen": 52.5,
-    "source": "Jan 1 6:20 PM ET check (scheduled 6:13 PM run): FanDuel via CBS Sports Jan 1 9:22 AM ET LSU -7 / 52.5; TeamRankings LSU -7; DraftKings via ESPN LSU -7 / 52.5; set -7 (from -6.5), total held"
+    "source": "Jan 2 8:30 AM ET check (scheduled 8:22 AM run): quick check: Covers/Kalshi prices (Oklahoma 62%, Memphis 75%, NDSU 79%, LSU 69%) consistent with current lines, Oddspedia Rose Texas -3.5 / 49.5; held"
    },
    "model": {
-    "margin": 10,
-    "total": 52.7,
-    "coverHome": 58.9,
-    "over": 50.4,
+    "margin": 9.7,
+    "total": 53.1,
+    "coverHome": 58,
+    "over": 50.3,
     "spreadPick": {
      "team": "LSU",
      "line": -7,
-     "chance": 58.9
+     "chance": 58
     },
     "totalPick": {
      "side": "over",
-     "line": 52.5,
-     "chance": 50.4
+     "line": 53,
+     "chance": 50.3
     },
-    "gap": 12.2
+    "gap": 10.8
    },
    "weather": {
     "dome": false,
@@ -1578,6 +1488,38 @@
       "status": "Out",
       "cost": 0.1,
       "side": "off"
+     },
+     {
+      "player": "Jackson Harris",
+      "pos": "WR",
+      "note": "out (NFL draft)",
+      "status": "Out",
+      "cost": 0.45,
+      "side": "off"
+     },
+     {
+      "player": "Princewill Umanmielen",
+      "pos": "EDGE",
+      "note": "NFL draft opt-out",
+      "status": "Out",
+      "cost": 0.45,
+      "side": "def"
+     },
+     {
+      "player": "TJ Dottery",
+      "pos": "LB",
+      "note": "NFL draft opt-out",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
+     },
+     {
+      "player": "Dashawn Spears",
+      "pos": "S",
+      "note": "injury",
+      "status": "Out",
+      "cost": 0.25,
+      "side": "def"
      }
     ]
    },
@@ -2801,38 +2743,66 @@
     "spread": "L",
     "total": "L"
    }
+  },
+  {
+   "id": "cfb-2026-peach",
+   "league": "cfb",
+   "event": "Peach Bowl",
+   "round": "Quarterfinal",
+   "kickoff": "2027-01-01T21:00:00Z",
+   "away": "BYU",
+   "home": "UGA",
+   "awayScore": 15,
+   "homeScore": 31,
+   "lines": {
+    "spread": -17.5,
+    "total": 50
+   },
+   "model": {
+    "margin": 16.7,
+    "total": 50.2,
+    "spreadPick": {
+     "team": "BYU",
+     "line": 17.5,
+     "chance": 52.1
+    },
+    "totalPick": {
+     "side": "over",
+     "line": 50,
+     "chance": 50.6
+    }
+   },
+   "grade": {
+    "spread": "W",
+    "total": "L"
+   }
   }
  ],
  "futures": {
-  "WAKE": {
-   "semi": 46.7,
-   "final": 20.8,
-   "champ": 10.8
+  "TEX": {
+   "semi": 53.6,
+   "final": 15.4,
+   "champ": 6.1
   },
   "UGA": {
-   "semi": 85.9,
-   "final": 56.5,
-   "champ": 35
+   "semi": 100,
+   "final": 66,
+   "champ": 40.8
   },
   "ND": {
    "semi": 100,
-   "final": 62.9,
-   "champ": 31.7
+   "final": 62.8,
+   "champ": 30.2
   },
   "UTAH": {
    "semi": 100,
-   "final": 37.1,
-   "champ": 13.8
+   "final": 37.2,
+   "champ": 13.3
   },
-  "TEX": {
-   "semi": 53.3,
-   "final": 17.8,
-   "champ": 7.2
-  },
-  "BYU": {
-   "semi": 14.1,
-   "final": 4.9,
-   "champ": 1.5
+  "WAKE": {
+   "semi": 46.4,
+   "final": 18.6,
+   "champ": 9.6
   }
  }
 }

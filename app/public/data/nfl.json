@@ -3,8 +3,8 @@
  "league": "nfl",
  "season": 2026,
  "label": "Week 17",
- "updated": "2027-01-01T23:53:00.000Z",
- "sources": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri). Props: Bleacher Nation (Wed) for Commanders-Jaguars only; other props not found.",
+ "updated": "2027-01-02T14:10:00.000Z",
+ "sources": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri). Props: Bleacher Nation (Wed) for Commanders-Jaguars only; other props not found.",
  "teams": {
   "SF": {
    "code": "SF",
@@ -310,7 +310,7 @@
     "spreadOpen": -7.5,
     "totalOpen": 46.5,
     "spreadEarly": -7.5,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 11.1,
@@ -328,7 +328,7 @@
      "chance": 53.6
     },
     "gap": 4.6,
-    "note": "Jacksonville is without WR Brian Thomas Jr. and G Wyatt Milum, with CB Travis Hunter and S Jessie Bates questionable; Washington is without Terry McLaurin, Treylon Burks and safeties Quan Martin and Percy Butler, and Stefon Diggs (illness) is questionable. Sports Betting Dime reports sharp money on Washington below 7, which cuts against the Jacksonville side."
+    "note": "Jacksonville is without WR Brian Thomas Jr. and G Wyatt Milum; CB Travis Hunter (questionable) is reportedly expected to play, S Jessie Bates is questionable, and the Jaguars added CB Keith Taylor and WR Austin Trammell Saturday. Washington is without Terry McLaurin, Treylon Burks and safeties Quan Martin and Percy Butler, and Stefon Diggs (illness) is questionable. Sports Betting Dime reports sharp money on Washington below 7, which cuts against the Jacksonville side. Inactives post about 3 p.m. ET."
    },
    "weather": {
     "dome": false,
@@ -438,7 +438,7 @@
      }
     ]
    },
-   "story": "Saturday 4:30 p.m. ET. Jacksonville (11-4) has won the AFC South and is tied with Denver at 11-4 for the No. 2 seed, but WR Brian Thomas Jr. (hamstring) and G Wyatt Milum are out and CB Travis Hunter and S Jessie Bates are questionable. Washington (7-7-1) needs a win and a Giants loss to stay alive in the NFC East; Terry McLaurin and Treylon Burks are out, both starting safeties are out and Stefon Diggs (illness) is questionable. Clear and low 60s.",
+   "story": "Saturday 4:30 p.m. ET. Jacksonville (11-4) has won the AFC South and is tied with Denver at 11-4 for the No. 2 seed, but WR Brian Thomas Jr. (hamstring) and G Wyatt Milum are out; CB Travis Hunter (questionable) is reportedly expected to play and S Jessie Bates is questionable. Washington (7-7-1) needs a win and a Giants loss to stay alive in the NFC East; Terry McLaurin and Treylon Burks are out, both starting safeties are out and Stefon Diggs (illness) is questionable. Clear and low 60s.",
    "moveRead": "Jacksonville has held at -6.5 after dropping from -7.5 through the key number 7; Sports Betting Dime attributes that to sharp money on Washington, and the total is down 3 to 43.5 on injuries. The spread move went away from our projection (JAX by 11.1).",
    "qbs": "Jayden Daniels vs Trevor Lawrence"
   },
@@ -456,7 +456,7 @@
     "spreadOpen": 7.5,
     "totalOpen": 45.5,
     "spreadEarly": 7.5,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -5,
@@ -577,7 +577,7 @@
     "spreadOpen": 2.5,
     "totalOpen": 44.5,
     "spreadEarly": -1,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 1.6,
@@ -657,7 +657,7 @@
     "spreadOpen": 3.5,
     "totalOpen": 46.5,
     "spreadEarly": 3.5,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -4.1,
@@ -760,7 +760,7 @@
     "spreadOpen": -6,
     "totalOpen": 40.5,
     "spreadEarly": -5,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 3.9,
@@ -845,7 +845,7 @@
     "spreadOpen": -2.5,
     "totalOpen": 52.5,
     "spreadEarly": -2,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 3.4,
@@ -990,7 +990,7 @@
     "spreadOpen": 15.5,
     "totalOpen": 46.5,
     "spreadEarly": 15.5,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -13.2,
@@ -1100,7 +1100,7 @@
     "spreadOpen": 4.5,
     "totalOpen": 39.5,
     "spreadEarly": 3.5,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -2.3,
@@ -1197,7 +1197,7 @@
     "spreadOpen": 3.5,
     "totalOpen": 40.5,
     "spreadEarly": 4.5,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -2,
@@ -1324,7 +1324,7 @@
     "spreadOpen": 2.5,
     "totalOpen": 38.5,
     "spreadEarly": 1.5,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -3,
@@ -1415,7 +1415,7 @@
     "spreadOpen": 4.5,
     "totalOpen": 46.5,
     "spreadEarly": 3,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -1.1,
@@ -1531,7 +1531,7 @@
     "spreadOpen": -3.5,
     "totalOpen": 51.5,
     "spreadEarly": -3.5,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 2.8,
@@ -1648,17 +1648,17 @@
    "neutral": false,
    "lines": {
     "spread": -15.5,
-    "total": 38.5,
+    "total": 37.5,
     "spreadOpen": -17.5,
     "totalOpen": 46.5,
     "spreadEarly": -16.5,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 14.3,
     "total": 45.5,
     "coverHome": 46,
-    "over": 69.7,
+    "over": 72.2,
     "spreadPick": {
      "team": "PHI",
      "line": 15.5,
@@ -1666,18 +1666,18 @@
     },
     "totalPick": {
      "side": "over",
-     "line": 38.5,
-     "chance": 69.7
+     "line": 37.5,
+     "chance": 72.2
     },
     "gap": 1.2
    },
    "weather": {
     "dome": false,
-    "tempF": 55,
-    "windMph": 3,
-    "precipPct": 35,
+    "tempF": 56,
+    "windMph": 7,
+    "precipPct": 63,
     "precipType": "rain",
-    "text": "Cloudy, mid-50s, 35% chance of rain"
+    "text": "Rain likely (63%), mid-50s, NW wind 7 mph, gusts to 14 (nflweather, Fri night)"
    },
    "rest": {
     "away": 10,
@@ -1785,8 +1785,8 @@
      }
     ]
    },
-   "story": "San Francisco (13-2) leads Chicago and Detroit by a game for the NFC's No. 1 seed but ruled out Christian McCaffrey (kidney), Mike Evans, Deebo Samuel, G Dominick Puni and DE Mykel Williams. Philadelphia (4-11) is eliminated and starts Tanner McKee; WR DeVonta Smith, LT Jordan Mailata and CBs Quinyon Mitchell and Kenny Moore are out and DT Jalen Carter is doubtful. 35% chance of rain, mid-50s.",
-   "moveRead": "San Francisco slipped a point to -15.5 and the total crashed from 41.5 to 38.5 (46.5 at open) after the 49ers ruled out Christian McCaffrey, Mike Evans and Deebo Samuel; Sports Betting Dime reports sharp Under money. The spread move is toward our projection (SF by 14.3); the total moved away from ours (45.5).",
+   "story": "San Francisco (13-2) leads Chicago and Detroit by a game for the NFC's No. 1 seed but ruled out Christian McCaffrey (kidney), Mike Evans, Deebo Samuel, G Dominick Puni and DE Mykel Williams. Philadelphia (4-11) is eliminated and starts Tanner McKee; WR DeVonta Smith, LT Jordan Mailata and CBs Quinyon Mitchell and Kenny Moore are out and DT Jalen Carter is doubtful. Rain is likely at kickoff (63%), mid-50s, with a 7 mph wind.",
+   "moveRead": "San Francisco is steady at -15.5 (some books -16.5), down from the -17.5 opener as Philadelphia confirmed Tanner McKee and the 49ers lost Christian McCaffrey, Mike Evans and Deebo Samuel. The total has fallen another point to 37.5, 9 under the opener, on the absences and a rain-likely forecast; that move is away from our projection (45.5).",
    "qbs": "Tanner McKee vs Brock Purdy"
   },
   {
@@ -1803,7 +1803,7 @@
     "spreadOpen": 3.5,
     "totalOpen": 38.5,
     "spreadEarly": 3,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -2.6,
@@ -1906,7 +1906,7 @@
     "spreadOpen": -4.5,
     "totalOpen": 45.5,
     "spreadEarly": -4.5,
-    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
+    "source": "Spreads and totals: Covers odds board (Sat Jan 2, 8:51 AM ET) and nflverse games.csv (Sat morning), cross-checked with DraftKings via ScoresAndOdds (Sat) and VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 1.2,

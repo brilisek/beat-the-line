@@ -1,6 +1,8 @@
 // Squares pool API for Beat the line (Cloudflare Pages Functions + D1).
 // Who's who comes from Cloudflare Access (Cf-Access-Authenticated-User-Email).
 // No money moves through this app: it only records who has which square.
+// /api/pickem/* (playoff pick'em) is handled in pickem.js and shares the sign-in and player names.
+import { pickem } from './pickem.js';
 
 const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS boards (id TEXT PRIMARY KEY, title TEXT, league TEXT, away TEXT, home TEXT, kickoff TEXT,
@@ -91,7 +93,7 @@ async function sync(db, b, force) {
 }
 
 export async function onRequest({ request, env, params }) {
-  if (!env.DB) return err('Squares database not connected yet: add the D1 binding named DB.', 500);
+  if (!env.DB) return err('Database not connected yet: add the D1 binding named DB.', 500);
   const db = env.DB; await init(db);
   const me = who(request, env);
   if (!me.email) return err('Not signed in. This page must sit behind Cloudflare Access.', 401);
@@ -108,6 +110,10 @@ export async function onRequest({ request, env, params }) {
     }
     const p = await db.prepare('SELECT name FROM players WHERE email=?').bind(me.email).first();
     return json({ email: me.email, admin: me.admin, name: p?.name || '' });
+  }
+  if (route[0] === 'pickem') {
+    const names = Object.fromEntries((await db.prepare('SELECT email, name FROM players').all()).results.map(r => [r.email, r.name]));
+    return pickem({ request, env, db, me, route, body, m, names });
   }
   if (route[0] !== 'boards') return err('Not found', 404);
 
