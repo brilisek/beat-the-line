@@ -3,8 +3,8 @@
  "league": "nfl",
  "season": 2026,
  "label": "Week 17",
- "updated": "2026-12-31T23:54:00.000Z",
- "sources": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed). Props: FanDuel via Yahoo Sports (Wed) for Thursday night; other props not posted.",
+ "updated": "2027-01-01T23:53:00.000Z",
+ "sources": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri). Props: Bleacher Nation (Wed) for Commanders-Jaguars only; other props not found.",
  "teams": {
   "SF": {
    "code": "SF",
@@ -64,7 +64,7 @@
    "code": "CIN",
    "name": "Cincinnati Bengals",
    "short": "Bengals",
-   "record": "10-5",
+   "record": "11-5",
    "conf": "AFC",
    "seed": 4,
    "eliminated": false
@@ -136,7 +136,7 @@
    "code": "BAL",
    "name": "Baltimore Ravens",
    "short": "Ravens",
-   "record": "5-9-1",
+   "record": "5-10-1",
    "conf": "AFC",
    "seed": 11,
    "eliminated": true
@@ -297,133 +297,6 @@
  },
  "games": [
   {
-   "id": "nfl-2026-w17-bal-cin",
-   "league": "nfl",
-   "event": "Week 17",
-   "kickoff": "2027-01-01T01:15:00Z",
-   "away": "BAL",
-   "home": "CIN",
-   "neutral": false,
-   "lines": {
-    "spread": -10.5,
-    "total": 51.5,
-    "spreadOpen": -7,
-    "totalOpen": 50.5,
-    "spreadEarly": -7,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
-   },
-   "model": {
-    "margin": 9.9,
-    "total": 52,
-    "coverHome": 47,
-    "over": 51.4,
-    "spreadPick": {
-     "team": "BAL",
-     "line": 10.5,
-     "chance": 53
-    },
-    "totalPick": {
-     "side": "over",
-     "line": 51.5,
-     "chance": 51.4
-    },
-    "gap": 0.6
-   },
-   "weather": {
-    "dome": false,
-    "tempF": 32,
-    "windMph": 3,
-    "precipPct": 10,
-    "precipType": "rain",
-    "text": "Cloudy, low 30s, light wind (footballdb, Thu 3:20 p.m.)"
-   },
-   "rest": {
-    "away": 4,
-    "home": 5
-   },
-   "availability": {
-    "away": [
-     {
-      "player": "Kyle Hamilton",
-      "pos": "S",
-      "status": "Out",
-      "cost": 0.8
-     },
-     {
-      "player": "Marlon Humphrey",
-      "pos": "CB",
-      "status": "Out",
-      "cost": 0.5
-     },
-     {
-      "player": "Ronnie Stanley",
-      "pos": "OT",
-      "status": "Out",
-      "cost": 0.5
-     },
-     {
-      "player": "Chidobe Awuzie",
-      "pos": "CB",
-      "status": "Out",
-      "cost": 0.3
-     }
-    ],
-    "home": [
-     {
-      "player": "Dax Hill",
-      "pos": "CB",
-      "status": "Out",
-      "cost": 0.4
-     },
-     {
-      "player": "Dalton Risner",
-      "pos": "G",
-      "status": "Out",
-      "cost": 0.3
-     },
-     {
-      "player": "Shemar Stewart",
-      "pos": "DE",
-      "status": "Out",
-      "cost": 0.2
-     },
-     {
-      "player": "Cedric Johnson",
-      "pos": "DE",
-      "status": "Out",
-      "cost": 0.1
-     },
-     {
-      "player": "Swayze Bozeman",
-      "pos": "LB",
-      "status": "Out",
-      "cost": 0.1
-     },
-     {
-      "player": "Erick All",
-      "pos": "TE",
-      "status": "Out",
-      "cost": 0.2
-     },
-     {
-      "player": "Brian Parker II",
-      "pos": "G",
-      "status": "Out",
-      "cost": 0.1
-     },
-     {
-      "player": "Landon Robinson",
-      "pos": "DT",
-      "status": "Out",
-      "cost": 0.1
-     }
-    ]
-   },
-   "story": "Thursday night (New Year's Eve). Cincinnati (10-5) clinches the AFC North with a win over Baltimore; Joe Burrow and RB Chase Brown are cleared, while CB Dax Hill, G Dalton Risner and DEs Shemar Stewart and Cedric Johnson are among the Bengals' inactives. Baltimore (5-9-1) is eliminated, Jacoby Brissett starts for Lamar Jackson, and S Kyle Hamilton, CBs Marlon Humphrey and Chidobe Awuzie and LT Ronnie Stanley are out. The Bengals won the first meeting 35-13; cloudy and low 30s at kickoff.",
-   "moveRead": "Cincinnati has held at -10.5 into kickoff after climbing from -7, well past the key number 7, on Baltimore's long injury list (Hamilton, Humphrey, Awuzie, Stanley) and Lamar Jackson's absence. About 65% of bets and 71% of money are on the Bengals, so this looks like injury news plus public money; it sits just past our projection (CIN by 9.9).",
-   "qbs": "Jacoby Brissett vs Joe Burrow"
-  },
-  {
    "id": "nfl-2026-w17-was-jax",
    "league": "nfl",
    "event": "Week 17",
@@ -437,7 +310,7 @@
     "spreadOpen": -7.5,
     "totalOpen": 46.5,
     "spreadEarly": -7.5,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 11.1,
@@ -455,15 +328,15 @@
      "chance": 53.6
     },
     "gap": 4.6,
-    "note": "Jacksonville ruled out WR Brian Thomas Jr. (hamstring) and G Wyatt Milum, with CB Travis Hunter and S Jessie Bates questionable; Washington is without Terry McLaurin and Treylon Burks, and both starting safeties (Percy Butler, Quan Martin) are out. The Thomas news cuts against the Jacksonville side."
+    "note": "Jacksonville is without WR Brian Thomas Jr. and G Wyatt Milum, with CB Travis Hunter and S Jessie Bates questionable; Washington is without Terry McLaurin, Treylon Burks and safeties Quan Martin and Percy Butler, and Stefon Diggs (illness) is questionable. Sports Betting Dime reports sharp money on Washington below 7, which cuts against the Jacksonville side."
    },
    "weather": {
     "dome": false,
     "tempF": 62,
-    "windMph": 4,
+    "windMph": 5,
     "precipPct": 0,
     "precipType": "rain",
-    "text": "Clear, low 60s, light wind"
+    "text": "Clear, low 60s, west wind 5 mph (footballdb, Fri 3:20 p.m.)"
    },
    "rest": {
     "away": 7,
@@ -484,12 +357,6 @@
       "cost": 0.2
      },
      {
-      "player": "Stefon Diggs",
-      "pos": "WR",
-      "status": "Questionable",
-      "cost": 0.4
-     },
-     {
       "player": "Quan Martin",
       "pos": "S",
       "status": "Out",
@@ -500,6 +367,30 @@
       "pos": "S",
       "status": "Out",
       "cost": 0.2
+     },
+     {
+      "player": "Stefon Diggs",
+      "pos": "WR",
+      "status": "Questionable",
+      "cost": 0.4
+     },
+     {
+      "player": "Brandon Coleman",
+      "pos": "OT",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "Charles Omenihu",
+      "pos": "DE",
+      "status": "Questionable",
+      "cost": 0.2
+     },
+     {
+      "player": "Lucas Patrick",
+      "pos": "C",
+      "status": "Questionable",
+      "cost": 0.1
      }
     ],
     "home": [
@@ -516,6 +407,12 @@
       "cost": 0.3
      },
      {
+      "player": "Zach Durfee",
+      "pos": "DE",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
       "player": "Travis Hunter",
       "pos": "CB",
       "status": "Questionable",
@@ -526,11 +423,23 @@
       "pos": "S",
       "status": "Questionable",
       "cost": 0.5
+     },
+     {
+      "player": "LeQuint Allen Jr.",
+      "pos": "RB",
+      "status": "Questionable",
+      "cost": 0.1
+     },
+     {
+      "player": "Ventrell Miller",
+      "pos": "LB",
+      "status": "Questionable",
+      "cost": 0.2
      }
     ]
    },
-   "story": "Saturday 4:30 p.m. ET. Jacksonville (11-4) has won the AFC South and is tied with Denver at 11-4 in the race for the No. 2 seed, but WR Brian Thomas Jr. (hamstring) is out. Washington (7-7-1) needs a win and a Giants loss to stay alive in the NFC East; Terry McLaurin is out for the season, Treylon Burks won't play and both starting safeties are out.",
-   "moveRead": "Jacksonville came down from -7.5 through 7 to -6.5 and has held there; the total has fallen 3 points from 46.5 to 43.5, likely reflecting Washington's thin receiving corps without Terry McLaurin. The spread move went away from our projection (JAX by 11.1).",
+   "story": "Saturday 4:30 p.m. ET. Jacksonville (11-4) has won the AFC South and is tied with Denver at 11-4 for the No. 2 seed, but WR Brian Thomas Jr. (hamstring) and G Wyatt Milum are out and CB Travis Hunter and S Jessie Bates are questionable. Washington (7-7-1) needs a win and a Giants loss to stay alive in the NFC East; Terry McLaurin and Treylon Burks are out, both starting safeties are out and Stefon Diggs (illness) is questionable. Clear and low 60s.",
+   "moveRead": "Jacksonville has held at -6.5 after dropping from -7.5 through the key number 7; Sports Betting Dime attributes that to sharp money on Washington, and the total is down 3 to 43.5 on injuries. The spread move went away from our projection (JAX by 11.1).",
    "qbs": "Jayden Daniels vs Trevor Lawrence"
   },
   {
@@ -547,7 +456,7 @@
     "spreadOpen": 7.5,
     "totalOpen": 45.5,
     "spreadEarly": 7.5,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -5,
@@ -587,31 +496,43 @@
       "cost": 0.4
      },
      {
-      "player": "L'Jarius Sneed",
+      "player": "Harrison Butker",
+      "pos": "K",
+      "status": "Out",
+      "cost": 0.5
+     },
+     {
+      "player": "Bryson Eason",
+      "pos": "DT",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Jadon Canady",
       "pos": "CB",
-      "status": "Questionable",
-      "cost": 0.3
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Felix Anudike-Uzomah",
+      "pos": "DE",
+      "status": "Out",
+      "cost": 0.1
      },
      {
       "player": "Omarr Norman-Lott",
       "pos": "DT",
       "status": "Out",
       "cost": 0.1
+     },
+     {
+      "player": "L'Jarius Sneed",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.3
      }
     ],
     "home": [
-     {
-      "player": "David Njoku",
-      "pos": "TE",
-      "status": "Questionable",
-      "cost": 0.3
-     },
-     {
-      "player": "Tre' Harris",
-      "pos": "WR",
-      "status": "Questionable",
-      "cost": 0.2
-     },
      {
       "player": "Isaiah World",
       "pos": "OT",
@@ -623,11 +544,23 @@
       "pos": "LB",
       "status": "Out",
       "cost": 0.4
+     },
+     {
+      "player": "Tre' Harris",
+      "pos": "WR",
+      "status": "Questionable",
+      "cost": 0.2
+     },
+     {
+      "player": "Deane Leonard",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.2
      }
     ]
    },
-   "story": "Saturday 8 p.m. ET, indoors at SoFi. Kansas City (10-5) clinches a playoff spot with a win and trails Denver (11-4) by a game in the AFC West; WR Xavier Worthy has been ruled out. The Chargers (3-12) are eliminated and will be without OT Isaiah World and LB Daiyan Henley.",
-   "moveRead": "The spread is back at the 7.5 opener after Borgata reported respected money on the Chargers at +8. The total fell 2 points to 43.5, toward our projection (39.7). Our projection: KC by 5.0.",
+   "story": "Saturday 8 p.m. ET, indoors at SoFi. Kansas City (10-5) clinches a playoff spot with a win and trails Denver (11-4) by a game in the AFC West; a Chiefs loss gives the Broncos the division. K Harrison Butker and DT Bryson Eason are out for personal reasons, along with WR Xavier Worthy. The Chargers (3-12) are eliminated and without OT Isaiah World and LB Daiyan Henley.",
+   "moveRead": "Kansas City is at -7.5 at most books (some -7) after respected money on the Chargers at +8; the total fell 2 to 43.5 with Harrison Butker and Xavier Worthy out. The total move is toward our projection (39.7).",
    "qbs": "Patrick Mahomes vs Justin Herbert"
   },
   {
@@ -644,7 +577,7 @@
     "spreadOpen": 2.5,
     "totalOpen": 44.5,
     "spreadEarly": -1,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 1.6,
@@ -662,7 +595,7 @@
      "chance": 51.3
     },
     "gap": 4.1,
-    "note": "Drake London was upgraded to a full practice Thursday and Bijan Robinson practiced fully again, so Atlanta looks close to full strength; Kyle Pitts (foot) was limited. Spencer Rattler starts for New Orleans. The line has ticked from NO -3 to -2.5."
+    "note": "Spencer Rattler starts for New Orleans with Tyler Shough on IR. Bijan Robinson and Drake London practiced fully Friday and carry no designation; Kyle Pitts (foot) was limited but also has none. Atlanta's DL Zach Harrison is out. Line steady at NO -2.5."
    },
    "weather": {
     "dome": true,
@@ -677,24 +610,37 @@
     "home": 7
    },
    "availability": {
-    "away": [],
+    "away": [
+     {
+      "player": "Audric Estimé",
+      "pos": "RB",
+      "status": "Questionable",
+      "cost": 0.1
+     }
+    ],
     "home": [
      {
-      "player": "Drake London",
-      "pos": "WR",
-      "status": "Questionable",
-      "cost": 1
+      "player": "Zach Harrison",
+      "pos": "DL",
+      "status": "Out",
+      "cost": 0.2
      },
      {
-      "player": "Kyle Pitts",
-      "pos": "TE",
+      "player": "Gervon Dexter",
+      "pos": "DT",
       "status": "Questionable",
-      "cost": 0.4
+      "cost": 0.3
+     },
+     {
+      "player": "Corey Levin",
+      "pos": "C",
+      "status": "Questionable",
+      "cost": 0.2
      }
     ]
    },
-   "story": "NFC South rivals, both eliminated. New Orleans (5-10) will be without QB Tyler Shough (shoulder), so Spencer Rattler starts. Atlanta (4-11) got Bijan Robinson back to full practice, and Drake London was upgraded to full on Thursday after his concussion.",
-   "moveRead": "New Orleans has slipped from -3 back to -2.5, off the key number 3, and the total rose a point to 45.5 as Drake London was upgraded to a full practice and Bijan Robinson stayed full. Atlanta's health likely explains it; the move is toward our projection (ATL by 1.6).",
+   "story": "NFC South rivals, both eliminated. New Orleans (5-10) starts Spencer Rattler with Tyler Shough on IR. Atlanta (4-11) has Bijan Robinson and Drake London back at full practice with no designation; DL Zach Harrison is out.",
+   "moveRead": "Steady at New Orleans -2.5, off the key number 3, with the total up a point to 45.5 as Atlanta's Bijan Robinson and Drake London are cleared. About 65% of bets are on the Saints but 59% of money is on Atlanta, which usually points to bigger bettors on the Falcons; that's toward our projection (ATL by 1.6).",
    "qbs": "Spencer Rattler vs Daniel Jones"
   },
   {
@@ -711,7 +657,7 @@
     "spreadOpen": 3.5,
     "totalOpen": 46.5,
     "spreadEarly": 3.5,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -4.1,
@@ -732,11 +678,11 @@
    },
    "weather": {
     "dome": false,
-    "tempF": 47,
-    "windMph": 3,
+    "tempF": 45,
+    "windMph": 4,
     "precipPct": 0,
     "precipType": "rain",
-    "text": "Clear, upper 40s, light wind"
+    "text": "Clear, mid-40s, light wind"
    },
    "rest": {
     "away": 9,
@@ -745,10 +691,28 @@
    "availability": {
     "away": [
      {
-      "player": "Zach Charbonnet",
-      "pos": "RB",
-      "status": "Questionable",
+      "player": "DeMarcus Lawrence",
+      "pos": "LB",
+      "status": "Out",
+      "cost": 0.4
+     },
+     {
+      "player": "Josh Jobe",
+      "pos": "CB",
+      "status": "Out",
       "cost": 0.3
+     },
+     {
+      "player": "Julian Neal",
+      "pos": "CB",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "George Holani",
+      "pos": "RB",
+      "status": "Out",
+      "cost": 0.1
      }
     ],
     "home": [
@@ -761,13 +725,25 @@
      {
       "player": "Darren Waller",
       "pos": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "cost": 0.2
+     },
+     {
+      "player": "Torricelli Simpkins III",
+      "pos": "G",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Jaycee Horn",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.5
      }
     ]
    },
-   "story": "Seattle (10-5) holds the NFC's No. 7 seed and clinches a playoff spot with a win; San Francisco (13-2) has already won the NFC West. Carolina (9-6) has already won the NFC South and holds the NFC's No. 3 seed after the Giants lost. Seahawks RB Zach Charbonnet (concussion) is hoping to return.",
-   "moveRead": "Seattle is back up to -3.5 after touching -3, so books didn't want to sit on the key number; that usually means some Seahawks money at -3. The bounce moved toward our projection (SEA by 4.1). Sunny, light wind forecast.",
+   "story": "Seattle (10-5) holds the NFC's No. 7 seed and clinches a playoff spot with a win; LB DeMarcus Lawrence and CB Josh Jobe are out, while RB Zach Charbonnet carries no designation after his concussion. Carolina (9-6) has won the NFC South and holds the No. 3 seed; TE Darren Waller and G Damien Lewis are out and CB Jaycee Horn is questionable.",
+   "moveRead": "No change at Seattle -3.5; books have kept it just above the key number 3. The total is a point under the opener. Our projection: SEA by 4.1.",
    "qbs": "Sam Darnold vs Bryce Young"
   },
   {
@@ -784,7 +760,7 @@
     "spreadOpen": -6,
     "totalOpen": 40.5,
     "spreadEarly": -5,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 3.9,
@@ -805,11 +781,11 @@
    },
    "weather": {
     "dome": false,
-    "tempF": 38,
-    "windMph": 5,
+    "tempF": 37,
+    "windMph": 3,
     "precipPct": 0,
     "precipType": "rain",
-    "text": "Clear to partly cloudy, upper 30s, light wind"
+    "text": "Clear, upper 30s, light wind"
    },
    "rest": {
     "away": 8,
@@ -836,11 +812,23 @@
       "pos": "CB",
       "status": "Out",
       "cost": 0.4
+     },
+     {
+      "player": "Grant Delpit",
+      "pos": "S",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "Blake Whiteheart",
+      "pos": "TE",
+      "status": "Questionable",
+      "cost": 0.1
      }
     ]
    },
-   "story": "Cleveland (8-7) sits one spot out of the AFC playoffs, behind New England on a tiebreaker, and likely needs to win out; CB Tyson Campbell is the only Brown expected to miss the game. Indianapolis (4-11) is eliminated and lost LT Bernhard Raimann (hip) for the season; Anthony Richardson is expected to play through elbow and pectoral injuries. Clear and upper 30s in Cleveland.",
-   "moveRead": "Cleveland has swung back from -4.5 to -6.5, past its -6 opener, with roughly 71% of bets and 77% of money on the Browns. The Browns' injury report cleared up (only CB Tyson Campbell expected out) and Indianapolis lost LT Bernhard Raimann, which likely explains the rebound; it moved away from our projection (CLE by 3.9).",
+   "story": "Cleveland (8-7) sits one spot out of the AFC playoffs, behind New England on a tiebreaker; a Browns loss plus a Patriots win clinches New England a spot. CB Tyson Campbell is out and S Grant Delpit is questionable. Indianapolis (4-11) is eliminated and without LT Bernhard Raimann and WR Alec Pierce. Clear and upper 30s.",
+   "moveRead": "Cleveland has held at -6.5 with about 70% of bets and 84% of money on the Browns, likely public money plus Indianapolis losing LT Bernhard Raimann. It sits away from our projection (CLE by 3.9).",
    "qbs": "Anthony Richardson vs Shedeur Sanders"
   },
   {
@@ -857,7 +845,7 @@
     "spreadOpen": -2.5,
     "totalOpen": 52.5,
     "spreadEarly": -2,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 3.4,
@@ -897,17 +885,47 @@
       "cost": 3
      },
      {
-      "player": "Darnell Mooney",
-      "pos": "WR",
+      "player": "Francis Mauigoa",
+      "pos": "OL",
+      "status": "Out",
+      "cost": 0.4
+     },
+     {
+      "player": "Korie Black",
+      "pos": "CB",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Dawuane Smoot",
+      "pos": "DL",
+      "status": "Doubtful",
+      "cost": 0.2
+     },
+     {
+      "player": "Elijah Campbell",
+      "pos": "S",
+      "status": "Doubtful",
+      "cost": 0.1
+     },
+     {
+      "player": "Greg Newsome II",
+      "pos": "CB",
       "status": "Questionable",
       "cost": 0.3
+     },
+     {
+      "player": "Deonte Banks",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.2
      }
     ],
     "home": [
      {
       "player": "CeeDee Lamb",
       "pos": "WR",
-      "status": "Questionable",
+      "status": "Doubtful",
       "cost": 1.1
      },
      {
@@ -915,6 +933,12 @@
       "pos": "TE",
       "status": "Out",
       "cost": 0.5
+     },
+     {
+      "player": "Otito Ogbonnia",
+      "pos": "DT",
+      "status": "Out",
+      "cost": 0.2
      },
      {
       "player": "Luke Schoonmaker",
@@ -933,11 +957,23 @@
       "pos": "CB",
       "status": "Out",
       "cost": 0.2
+     },
+     {
+      "player": "Tyler Guyton",
+      "pos": "OT",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "Ameer Speed",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.1
      }
     ]
    },
-   "story": "The Giants (8-6-1) hold the NFC's No. 4 seed; a win plus a Washington loss clinches the NFC East. J.J. McCarthy (fractured right thumb) did not practice, so Jameis Winston starts. Dallas (5-10) is eliminated; CeeDee Lamb (concussion) did not practice Thursday, and TEs Jake Ferguson and Luke Schoonmaker and WR Jonathan Mingo are on IR.",
-   "moveRead": "Dallas went from -2.5 to -3.5 on J.J. McCarthy's fractured thumb and has now settled back on the key number 3, likely some Giants money at +3.5 with CeeDee Lamb still in concussion protocol. Our projection (DAL by 3.4) sits right around the current number.",
+   "story": "The Giants (8-6-1) hold the NFC's No. 4 seed; a win plus a Washington loss clinches the NFC East. J.J. McCarthy (fractured thumb) is out, so Jameis Winston starts, and OL Francis Mauigoa is out. Dallas (5-10) is eliminated; CeeDee Lamb (concussion) is doubtful and TE Jake Ferguson is on IR.",
+   "moveRead": "Dallas is on the key number 3 after touching -3.5 on J.J. McCarthy's injury; CeeDee Lamb is now doubtful, which may keep it from rising. Our projection (DAL by 3.4) sits right at the number.",
    "qbs": "Jameis Winston vs Dak Prescott"
   },
   {
@@ -949,37 +985,38 @@
    "home": "MIA",
    "neutral": false,
    "lines": {
-    "spread": 15.5,
-    "total": 43.5,
+    "spread": 16.5,
+    "total": 44.5,
     "spreadOpen": 15.5,
     "totalOpen": 46.5,
     "spreadEarly": 15.5,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -13.2,
     "total": 47.7,
-    "coverHome": 57.2,
-    "over": 62.2,
+    "coverHome": 60,
+    "over": 59.4,
     "spreadPick": {
      "team": "MIA",
-     "line": 15.5,
-     "chance": 57.2
+     "line": 16.5,
+     "chance": 60
     },
     "totalPick": {
      "side": "over",
-     "line": 43.5,
-     "chance": 62.2
+     "line": 44.5,
+     "chance": 59.4
     },
-    "gap": 2.3
+    "gap": 3.3,
+    "note": "Buffalo ruled out WR DJ Moore and TE Dawson Knox, and Dalton Kincaid is questionable; Kyle McCord starts for Miami, with OT Jarrett Kingston out. Buffalo moved back up to -16.5, away from our projection."
    },
    "weather": {
     "dome": false,
     "tempF": 72,
-    "windMph": 5,
+    "windMph": 4,
     "precipPct": 0,
     "precipType": "rain",
-    "text": "Clear to partly cloudy, low 70s"
+    "text": "Clear, low 70s"
    },
    "rest": {
     "away": 9,
@@ -990,14 +1027,20 @@
      {
       "player": "DJ Moore",
       "pos": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "cost": 0.4
      },
      {
-      "player": "Dalton Kincaid",
+      "player": "Dawson Knox",
       "pos": "TE",
-      "status": "Questionable",
-      "cost": 0.4
+      "status": "Out",
+      "cost": 0.2
+     },
+     {
+      "player": "Keleki Latu",
+      "pos": "TE",
+      "status": "Out",
+      "cost": 0.1
      },
      {
       "player": "Joshua Palmer",
@@ -1006,10 +1049,10 @@
       "cost": 0.2
      },
      {
-      "player": "Dawson Knox",
+      "player": "Dalton Kincaid",
       "pos": "TE",
       "status": "Questionable",
-      "cost": 0.2
+      "cost": 0.4
      }
     ],
     "home": [
@@ -1024,11 +1067,23 @@
       "pos": "WR",
       "status": "Out",
       "cost": 0.3
+     },
+     {
+      "player": "Jarrett Kingston",
+      "pos": "OT",
+      "status": "Out",
+      "cost": 0.3
+     },
+     {
+      "player": "Michael Taaffe",
+      "pos": "S",
+      "status": "Doubtful",
+      "cost": 0.2
      }
     ]
    },
-   "story": "Buffalo (13-2) clinches the AFC's No. 1 seed and a first-round bye with a win. WR DJ Moore and TEs Dalton Kincaid and Dawson Knox did not practice Thursday. Miami (1-14) turns to Kyle McCord after Malik Willis's season-ending core muscle surgery; De'Von Achane is out for the season.",
-   "moveRead": "Buffalo has come back down from -16.5 to -15.5 at DraftKings (some books still -17) as WR DJ Moore and TEs Dalton Kincaid and Dawson Knox missed Thursday's practice. The dip moved toward our projection (BUF by 13.2).",
+   "story": "Buffalo (13-2) clinches the AFC's No. 1 seed and a first-round bye with a win. WR DJ Moore and TE Dawson Knox are out and TE Dalton Kincaid is questionable. Miami (1-14) starts Kyle McCord with Malik Willis and De'Von Achane out for the season. Clear, low 70s.",
+   "moveRead": "Buffalo went back up from -15.5 to -16.5 even after DJ Moore and Dawson Knox were ruled out, with about 72% of money on the Bills; the total ticked up a point to 44.5. The spread move went away from our projection (BUF by 13.2).",
    "qbs": "Josh Allen vs Kyle McCord"
   },
   {
@@ -1040,37 +1095,37 @@
    "home": "NYJ",
    "neutral": false,
    "lines": {
-    "spread": 4.5,
+    "spread": 3.5,
     "total": 38.5,
     "spreadOpen": 4.5,
     "totalOpen": 39.5,
     "spreadEarly": 3.5,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -2.3,
     "total": 38.5,
-    "coverHome": 56.6,
+    "coverHome": 53.5,
     "over": 49.9,
     "spreadPick": {
      "team": "NYJ",
-     "line": 4.5,
-     "chance": 56.6
+     "line": 3.5,
+     "chance": 53.5
     },
     "totalPick": {
      "side": "under",
      "line": 38.5,
      "chance": 50.1
     },
-    "gap": 2.2
+    "gap": 1.2
    },
    "weather": {
     "dome": false,
-    "tempF": 37,
+    "tempF": 35,
     "windMph": 9,
     "precipPct": 0,
     "precipType": "rain",
-    "text": "Clear, upper 30s, north wind 9 mph"
+    "text": "Clear, mid-30s (feels like 27), north wind 9 mph"
    },
    "rest": {
     "away": 8,
@@ -1079,14 +1134,26 @@
    "availability": {
     "away": [
      {
+      "player": "Kyle Van Noy",
+      "pos": "OLB",
+      "status": "Out",
+      "cost": 0.2
+     },
+     {
       "player": "Gavin Bartholomew",
       "pos": "TE",
       "status": "Out",
       "cost": 0.1
      },
      {
-      "player": "Kyle Van Noy",
-      "pos": "OLB",
+      "player": "Christian Darrisaw",
+      "pos": "OT",
+      "status": "Questionable",
+      "cost": 0.5
+     },
+     {
+      "player": "Josh Oliver",
+      "pos": "TE",
       "status": "Questionable",
       "cost": 0.2
      }
@@ -1097,11 +1164,23 @@
       "pos": "QB",
       "status": "Questionable",
       "cost": 2
+     },
+     {
+      "player": "Dylan Parham",
+      "pos": "G",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "Tyler Baron",
+      "pos": "DL",
+      "status": "Questionable",
+      "cost": 0.1
      }
     ]
    },
-   "story": "Minnesota (10-5) clinches a playoff spot with a win; the Vikings waived veteran QB Carson Wentz on Thursday. The Jets (6-9) say Geno Smith (low-grade MCL sprain) starts if healthy; he was limited Wednesday and Thursday, and rookie Cade Klubnik is next up. Clear and upper 30s forecast.",
-   "moveRead": "The spread is steady at the 4.5 opener; the total dipped from 39.5 to 37.5 and has ticked back to 38.5 with Geno Smith limited at practice. Our projection: MIN by 2.3, total 38.5.",
+   "story": "Minnesota (10-5) clinches a playoff spot with a win; OLB Kyle Van Noy is out and LT Christian Darrisaw is questionable. The Jets (6-9) list Geno Smith (low-grade MCL sprain) as questionable after limited practices all week; Aaron Glenn won't name a starter until game time, and rookie Cade Klubnik is next up. Clear, mid-30s, 9 mph wind.",
+   "moveRead": "Minnesota dropped from -4.5 to -3.5, toward the key number 3, as Geno Smith stayed questionable and the Jets kept the QB decision open. The move is toward our projection (MIN by 2.3); if Smith is ruled in, it could drop further.",
    "qbs": "Kirk Cousins vs Cade Klubnik"
   },
   {
@@ -1118,7 +1197,7 @@
     "spreadOpen": 3.5,
     "totalOpen": 40.5,
     "spreadEarly": 4.5,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -2,
@@ -1139,11 +1218,11 @@
    },
    "weather": {
     "dome": false,
-    "tempF": 69,
-    "windMph": 7,
+    "tempF": 68,
+    "windMph": 5,
     "precipPct": 0,
     "precipType": "rain",
-    "text": "Clear to partly cloudy, near 70"
+    "text": "Clear, upper 60s, light wind"
    },
    "rest": {
     "away": 9,
@@ -1154,7 +1233,7 @@
      {
       "player": "Davante Adams",
       "pos": "WR",
-      "status": "Doubtful",
+      "status": "Out",
       "cost": 0.8
      },
      {
@@ -1164,24 +1243,42 @@
       "cost": 1
      },
      {
-      "player": "Terrance Ferguson",
-      "pos": "TE",
+      "player": "Myles Garrett",
+      "pos": "OLB",
+      "status": "Out",
+      "cost": 1
+     },
+     {
+      "player": "Omar Speights",
+      "pos": "LB",
       "status": "Out",
       "cost": 0.2
      },
      {
-      "player": "Emmanuel Forbes",
-      "pos": "CB",
-      "status": "Questionable",
-      "cost": 0.3
+      "player": "Terrance Ferguson",
+      "pos": "TE",
+      "status": "Out",
+      "cost": 0.2
      }
     ],
     "home": [
      {
       "player": "Bucky Irving",
       "pos": "RB",
-      "status": "Doubtful",
+      "status": "Out",
       "cost": 0.5
+     },
+     {
+      "player": "Graham Barton",
+      "pos": "C",
+      "status": "Out",
+      "cost": 0.4
+     },
+     {
+      "player": "Jacob Parrish",
+      "pos": "CB",
+      "status": "Out",
+      "cost": 0.3
      },
      {
       "player": "Antoine Winfield Jr.",
@@ -1194,11 +1291,23 @@
       "pos": "LB",
       "status": "Out",
       "cost": 0.2
+     },
+     {
+      "player": "Cody Mauch",
+      "pos": "G",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "A'Shawn Robinson",
+      "pos": "DL",
+      "status": "Questionable",
+      "cost": 0.2
      }
     ]
    },
-   "story": "The Rams (8-7) lost 20-13 at Seattle and are a long shot for a wild card. Davante Adams (hamstring) is unlikely to play and Puka Nacua is on IR. Tampa Bay (6-9) is eliminated, expects to be without RB Bucky Irving and put S Antoine Winfield Jr. and LB Josiah Trotter on injured reserve.",
-   "moveRead": "No change from the 3.5 opener at most books (BetMGM touched -4). Davante Adams being unlikely and Bucky Irving doubtful roughly offset. Our projection: LA by 2.0.",
+   "story": "The Rams (8-7) are a long shot for a wild card and will be without Davante Adams, Puka Nacua and OLB Myles Garrett. Tampa Bay (6-9) is eliminated and without RB Bucky Irving, C Graham Barton, CB Jacob Parrish and S Antoine Winfield Jr. Clear, upper 60s.",
+   "moveRead": "Still at the 3.5 opener; the Rams ruling out Davante Adams and Myles Garrett and Tampa Bay losing Bucky Irving and Graham Barton roughly offset. Our projection: LA by 2.0.",
    "qbs": "Matthew Stafford vs Baker Mayfield"
   },
   {
@@ -1215,7 +1324,7 @@
     "spreadOpen": 2.5,
     "totalOpen": 38.5,
     "spreadEarly": 1.5,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -3,
@@ -1236,11 +1345,11 @@
    },
    "weather": {
     "dome": false,
-    "tempF": 55,
-    "windMph": 8,
-    "precipPct": 10,
+    "tempF": 53,
+    "windMph": 5,
+    "precipPct": 0,
     "precipType": "rain",
-    "text": "Cloudy, mid-50s"
+    "text": "Cloudy, low 50s, light wind"
    },
    "rest": {
     "away": 7,
@@ -1249,8 +1358,14 @@
    "availability": {
     "away": [
      {
-      "player": "Pat Freiermuth",
-      "pos": "TE",
+      "player": "Jamel Dean",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "Mason McCormick",
+      "pos": "G",
       "status": "Questionable",
       "cost": 0.3
      }
@@ -1259,7 +1374,7 @@
      {
       "player": "Carnell Tate",
       "pos": "WR",
-      "status": "Doubtful",
+      "status": "Out",
       "cost": 0.4
      },
      {
@@ -1269,9 +1384,9 @@
       "cost": 0.4
      },
      {
-      "player": "Cordale Flott",
+      "player": "Cor'Dale Flott",
       "pos": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "cost": 0.3
      },
      {
@@ -1282,8 +1397,8 @@
      }
     ]
    },
-   "story": "Pittsburgh (8-6-1) holds the AFC's No. 6 seed and turns to rookie Drew Allar after Will Howard's four-interception day; Mason Rudolph (hamstring) is not practicing. Tennessee (3-12) is eliminated; WR Carnell Tate (ankle) and CB Cordale Flott (concussion) did not practice Thursday.",
-   "moveRead": "Pittsburgh dipped from -2.5 to -1.5 as the Drew Allar switch sank in, then went back to -2.5, likely as Titans WR Carnell Tate missed practice; the total is back at the 38.5 opener. The rebound moved toward our projection (PIT by 3.0).",
+   "story": "Pittsburgh (8-6-1) holds the AFC's No. 6 seed and clinches a playoff spot with a win plus a Patriots or Browns loss. Rookie Drew Allar starts; Mason Rudolph (hamstring) is out. Tennessee (3-12) is eliminated and ruled out WR Carnell Tate and CB Cor'Dale Flott.",
+   "moveRead": "Pittsburgh is at -2.5 (some books -3) after dipping to -1.5 on the Drew Allar news; Carnell Tate and Cor'Dale Flott being ruled out likely helped the rebound. Our projection (PIT by 3.0) is close to the number.",
    "qbs": "Drew Allar vs Cam Ward"
   },
   {
@@ -1295,30 +1410,30 @@
    "home": "ARI",
    "neutral": false,
    "lines": {
-    "spread": 5.5,
+    "spread": 4.5,
     "total": 46.5,
     "spreadOpen": 4.5,
     "totalOpen": 46.5,
     "spreadEarly": 3,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -1.1,
     "total": 50.5,
-    "coverHome": 62.6,
+    "coverHome": 60,
     "over": 61.5,
     "spreadPick": {
      "team": "ARI",
-     "line": 5.5,
-     "chance": 62.6
+     "line": 4.5,
+     "chance": 60
     },
     "totalPick": {
      "side": "over",
      "line": 46.5,
      "chance": 61.5
     },
-    "gap": 4.4,
-    "note": "Carson Beck stays at quarterback for Arizona; Las Vegas is drawing roughly three-quarters of spread bets (RotoWire/BetMGM). No new injury news found that explains the gap."
+    "gap": 3.4,
+    "note": "Carson Beck starts for Arizona (Kedon Slovis out, chest). Las Vegas has Maxx Crosby and S Jeremy Chinn questionable. The line came down from -5.5 to -4.5, toward our projection, even with about 82% of money on the Raiders."
    },
    "weather": {
     "dome": true,
@@ -1337,26 +1452,38 @@
      {
       "player": "Mike Washington Jr.",
       "pos": "RB",
-      "status": "Questionable",
+      "status": "Out",
       "cost": 0.2
      },
      {
       "player": "Ian Thomas",
       "pos": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "cost": 0.1
      },
      {
       "player": "Taron Johnson",
       "pos": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "cost": 0.3
      },
      {
-      "player": "Michael Mayer",
-      "pos": "TE",
-      "status": "Questionable",
+      "player": "Dont'e Thornton Jr.",
+      "pos": "WR",
+      "status": "Out",
       "cost": 0.2
+     },
+     {
+      "player": "Maxx Crosby",
+      "pos": "DE",
+      "status": "Questionable",
+      "cost": 1
+     },
+     {
+      "player": "Jeremy Chinn",
+      "pos": "S",
+      "status": "Questionable",
+      "cost": 0.3
      }
     ],
     "home": [
@@ -1365,11 +1492,29 @@
       "pos": "WR",
       "status": "Out",
       "cost": 0.4
+     },
+     {
+      "player": "Jedrick Wills",
+      "pos": "OT",
+      "status": "Out",
+      "cost": 0.3
+     },
+     {
+      "player": "Denzel Burke",
+      "pos": "CB",
+      "status": "Out",
+      "cost": 0.2
+     },
+     {
+      "player": "Josh Sweat",
+      "pos": "OLB",
+      "status": "Questionable",
+      "cost": 0.4
      }
     ]
    },
-   "story": "Both teams are eliminated. Las Vegas (6-9) beat Tennessee 16-10 behind rookie Fernando Mendoza; RB Mike Washington Jr. and TE Ian Thomas are in concussion protocol. Arizona (4-11) keeps Carson Beck at quarterback after a 41-16 loss at New Orleans.",
-   "moveRead": "Las Vegas went from -4.5 to -5.5 (some books -6) with about 74% of bets and 79% of money on the Raiders, so this looks like public money rather than news. The move went away from our projection (LV by 1.1).",
+   "story": "Both teams are eliminated. Las Vegas (6-9) starts rookie Fernando Mendoza, with Maxx Crosby questionable and RB Mike Washington Jr. and TE Ian Thomas out. Arizona (4-11) starts Carson Beck; backup Kedon Slovis (chest), OL Jedrick Wills and CB Denzel Burke are out.",
+   "moveRead": "Las Vegas came back down from -5.5 to -4.5 even with about 68% of bets and 82% of money on the Raiders, which usually signals some sharp money on Arizona. That's toward our projection (LV by 1.1).",
    "qbs": "Fernando Mendoza vs Carson Beck"
   },
   {
@@ -1386,7 +1531,7 @@
     "spreadOpen": -3.5,
     "totalOpen": 51.5,
     "spreadEarly": -3.5,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 2.8,
@@ -1407,11 +1552,11 @@
    },
    "weather": {
     "dome": false,
-    "tempF": 41,
-    "windMph": 12,
-    "precipPct": 15,
+    "tempF": 40,
+    "windMph": 13,
+    "precipPct": 0,
     "precipType": "rain",
-    "text": "Cloudy, about 40, SE wind 12 mph, gusts near 20"
+    "text": "Cloudy, about 40, SE wind 13 mph"
    },
    "rest": {
     "away": 6,
@@ -1422,26 +1567,38 @@
      {
       "player": "Brian Branch",
       "pos": "S",
-      "status": "Questionable",
+      "status": "Out",
       "cost": 0.5
      },
      {
       "player": "Kerby Joseph",
       "pos": "S",
-      "status": "Questionable",
+      "status": "Out",
       "cost": 0.4
      },
      {
       "player": "Kelvin Beachum",
       "pos": "OT",
-      "status": "Questionable",
+      "status": "Out",
       "cost": 0.2
      },
      {
-      "player": "Isiah Pacheco",
+      "player": "Thomas Harper",
+      "pos": "S",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Giovanni Manu",
+      "pos": "OT",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Jahmyr Gibbs",
       "pos": "RB",
       "status": "Questionable",
-      "cost": 0.1
+      "cost": 0.3
      }
     ],
     "home": [
@@ -1452,33 +1609,33 @@
       "cost": 0.3
      },
      {
-      "player": "Cole Kmet",
-      "pos": "TE",
-      "status": "Out",
-      "cost": 0.3
-     },
-     {
       "player": "Kyler Gordon",
       "pos": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "cost": 0.4
+     },
+     {
+      "player": "Buddy Johnson",
+      "pos": "LB",
+      "status": "Out",
+      "cost": 0.2
+     },
+     {
+      "player": "Sam Roush",
+      "pos": "TE",
+      "status": "Out",
+      "cost": 0.1
      },
      {
       "player": "Darnell Wright",
       "pos": "OT",
       "status": "Questionable",
       "cost": 0.4
-     },
-     {
-      "player": "Jonah Jackson",
-      "pos": "G",
-      "status": "Questionable",
-      "cost": 0.3
      }
     ]
    },
-   "story": "For the NFC North title: Detroit (12-3) and Chicago (12-3) are level, and the winner at Soldier Field clinches the division. Jahmyr Gibbs and Amon-Ra St. Brown are healthy for Detroit, while the Bears are without RB Kyle Monangai and had CB Kyler Gordon, OT Darnell Wright and G Jonah Jackson miss Thursday's practice. Cloudy and about 40 with a 12 mph wind.",
-   "moveRead": "Chicago has held at -5.5 after moving from -3.5, through 4 and off the key number 3, even though about 77% of bets and 80% of money are on Detroit; a move against lopsided public money usually signals sharp action on the Bears. Gibbs and St. Brown look fine, so injuries don't explain it. The move went away from our projection (CHI by 2.8).",
+   "story": "For the NFC North title: Detroit (12-3) and Chicago (12-3) are level, and the winner at Soldier Field clinches the division. The Lions ruled out safeties Brian Branch and Kerby Joseph and OT Kelvin Beachum; Jahmyr Gibbs is questionable but expected to play. The Bears ruled out CB Kyler Gordon and RB Kyle Monangai, with RT Darnell Wright questionable. Cloudy, about 40, 13 mph wind.",
+   "moveRead": "Chicago has held at -5.5 after moving from -3.5 through 4, even with about 83% of bets and 88% of money on Detroit; a move against lopsided public betting usually signals sharp money on the Bears. Detroit ruling out safeties Brian Branch and Kerby Joseph may also explain it. The move went away from our projection (CHI by 2.8).",
    "qbs": "Jared Goff vs Caleb Williams"
   },
   {
@@ -1490,37 +1647,37 @@
    "home": "SF",
    "neutral": false,
    "lines": {
-    "spread": -16.5,
-    "total": 41.5,
+    "spread": -15.5,
+    "total": 38.5,
     "spreadOpen": -17.5,
     "totalOpen": 46.5,
     "spreadEarly": -16.5,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 14.3,
     "total": 45.5,
-    "coverHome": 43.1,
-    "over": 61.6,
+    "coverHome": 46,
+    "over": 69.7,
     "spreadPick": {
      "team": "PHI",
-     "line": 16.5,
-     "chance": 56.9
+     "line": 15.5,
+     "chance": 54
     },
     "totalPick": {
      "side": "over",
-     "line": 41.5,
-     "chance": 61.6
+     "line": 38.5,
+     "chance": 69.7
     },
-    "gap": 2.2
+    "gap": 1.2
    },
    "weather": {
     "dome": false,
-    "tempF": 57,
-    "windMph": 6,
-    "precipPct": 55,
+    "tempF": 55,
+    "windMph": 3,
+    "precipPct": 35,
     "precipType": "rain",
-    "text": "Rain chance; Thu forecasts range from drizzle with light wind to steady rain"
+    "text": "Cloudy, mid-50s, 35% chance of rain"
    },
    "rest": {
     "away": 10,
@@ -1539,31 +1696,97 @@
       "pos": "RB",
       "status": "Out",
       "cost": 1
+     },
+     {
+      "player": "DeVonta Smith",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.8
+     },
+     {
+      "player": "Jordan Mailata",
+      "pos": "OT",
+      "status": "Out",
+      "cost": 0.5
+     },
+     {
+      "player": "Quinyon Mitchell",
+      "pos": "CB",
+      "status": "Out",
+      "cost": 0.5
+     },
+     {
+      "player": "Kenny Moore II",
+      "pos": "CB",
+      "status": "Out",
+      "cost": 0.3
+     },
+     {
+      "player": "Will Shipley",
+      "pos": "RB",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Jalen Carter",
+      "pos": "DT",
+      "status": "Doubtful",
+      "cost": 0.9
      }
     ],
     "home": [
      {
-      "player": "Deebo Samuel",
-      "pos": "WR",
-      "status": "Questionable",
-      "cost": 0.5
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "status": "Out",
+      "cost": 1.2
      },
      {
       "player": "Mike Evans",
       "pos": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "cost": 0.6
+     },
+     {
+      "player": "Deebo Samuel",
+      "pos": "WR",
+      "status": "Out",
+      "cost": 0.5
+     },
+     {
+      "player": "Dominick Puni",
+      "pos": "G",
+      "status": "Out",
+      "cost": 0.4
      },
      {
       "player": "Mykel Williams",
       "pos": "DE",
+      "status": "Out",
+      "cost": 0.3
+     },
+     {
+      "player": "Dre Greenlaw",
+      "pos": "LB",
       "status": "Questionable",
       "cost": 0.3
+     },
+     {
+      "player": "Ji'Ayir Brown",
+      "pos": "S",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "Upton Stout",
+      "pos": "CB",
+      "status": "Questionable",
+      "cost": 0.2
      }
     ]
    },
-   "story": "San Francisco (13-2) leads Chicago and Detroit by a game for the NFC's No. 1 seed. Philadelphia (4-11) is eliminated and put QB Joe Milton III and RB Saquon Barkley on injured reserve, so Tanner McKee starts. 49ers WRs Deebo Samuel (shoulder) and Mike Evans (Achilles) are questionable; rain is possible, though Thursday's forecasts disagree on how much.",
-   "moveRead": "The spread is steady at -16.5 after coming down from -17.5. The total ticked back up from 40.5 to 41.5, likely because Thursday's forecast softened from steady rain and gusty wind to possible drizzle; it's still 5 points under the 46.5 opener after Philadelphia's IR moves. The spread move is toward our projection (SF by 14.3).",
+   "story": "San Francisco (13-2) leads Chicago and Detroit by a game for the NFC's No. 1 seed but ruled out Christian McCaffrey (kidney), Mike Evans, Deebo Samuel, G Dominick Puni and DE Mykel Williams. Philadelphia (4-11) is eliminated and starts Tanner McKee; WR DeVonta Smith, LT Jordan Mailata and CBs Quinyon Mitchell and Kenny Moore are out and DT Jalen Carter is doubtful. 35% chance of rain, mid-50s.",
+   "moveRead": "San Francisco slipped a point to -15.5 and the total crashed from 41.5 to 38.5 (46.5 at open) after the 49ers ruled out Christian McCaffrey, Mike Evans and Deebo Samuel; Sports Betting Dime reports sharp Under money. The spread move is toward our projection (SF by 14.3); the total moved away from ours (45.5).",
    "qbs": "Tanner McKee vs Brock Purdy"
   },
   {
@@ -1580,7 +1803,7 @@
     "spreadOpen": 3.5,
     "totalOpen": 38.5,
     "spreadEarly": 3,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": -2.6,
@@ -1602,34 +1825,71 @@
    "weather": {
     "dome": false,
     "tempF": 29,
-    "windMph": 8,
+    "windMph": 10,
     "precipPct": 0,
     "precipType": "snow",
-    "text": "Clear and cold, upper 20s"
+    "text": "Clear and cold, 29 F (feels like 19), north wind 10 mph"
    },
    "rest": {
     "away": 9,
     "home": 7
    },
    "availability": {
-    "away": [],
-    "home": [
+    "away": [
      {
-      "player": "TreVeyon Henderson",
-      "pos": "RB",
-      "status": "Questionable",
+      "player": "Alex Singleton",
+      "pos": "LB",
+      "status": "Out",
       "cost": 0.4
      },
      {
-      "player": "DeMario Douglas",
-      "pos": "WR",
+      "player": "Nick Gargiulo",
+      "pos": "G",
+      "status": "Out",
+      "cost": 0.2
+     },
+     {
+      "player": "Frank Crum",
+      "pos": "OT",
+      "status": "Out",
+      "cost": 0.1
+     },
+     {
+      "player": "Jonathon Cooper",
+      "pos": "OLB",
+      "status": "Questionable",
+      "cost": 0.3
+     }
+    ],
+    "home": [
+     {
+      "player": "Tommy DeVito",
+      "pos": "QB",
+      "status": "Questionable",
+      "cost": 1
+     },
+     {
+      "player": "TreVeyon Henderson",
+      "pos": "RB",
+      "status": "Out",
+      "cost": 0.4
+     },
+     {
+      "player": "Rhamondre Stevenson",
+      "pos": "RB",
+      "status": "Questionable",
+      "cost": 0.3
+     },
+     {
+      "player": "Christian Elliss",
+      "pos": "LB",
       "status": "Questionable",
       "cost": 0.2
      }
     ]
    },
-   "story": "Sunday night. Denver (11-4) leads the AFC West by a game over Kansas City and is tied with Jacksonville for the No. 2 seed. New England (8-7) holds the AFC's No. 7 seed on a tiebreaker over Cleveland; Drake Maye (fibula) won't practice this week, so Tommy DeVito is expected to start. Clear and upper 20s forecast.",
-   "moveRead": "Denver has slipped from -3.5 to -2.5, off the key number 3, even with Tommy DeVito starting; New England has only 38% of bets but 54% of money, which usually means bigger bettors on the Patriots. That's toward our projection (DEN by 2.6).",
+   "story": "Sunday night. Denver (11-4) has clinched a playoff spot and leads Kansas City by a game in the AFC West; it is tied with Jacksonville for the No. 2 seed. New England (8-7) holds the No. 7 seed and clinches with a win plus a Cleveland loss. Tommy DeVito (chest) is questionable but expected to start with Drake Maye out. Clear, 29 F, 10 mph wind.",
+   "moveRead": "Denver has held at -2.5, off the key number 3, with bigger bettors on New England; Tommy DeVito (chest) being questionable hasn't moved it. That's toward our projection (DEN by 2.6).",
    "qbs": "Bo Nix vs Tommy DeVito"
   },
   {
@@ -1646,7 +1906,7 @@
     "spreadOpen": -4.5,
     "totalOpen": 45.5,
     "spreadEarly": -4.5,
-    "source": "Spreads and totals: VegasInsider Week 17 odds (DraftKings/consensus, Thu Dec 31, 11:40 AM ET), cross-checked with nflverse games.csv and RotoWire/BetMGM betting splits (Wed)."
+    "source": "Spreads and totals: nflverse games.csv (Fri Jan 1, 6:50 PM ET), cross-checked with VegasInsider Week 17 odds (DraftKings/consensus, updated Fri 11:07 AM ET) and Sports Betting Dime line-movement tracker (Fri 9:27 AM ET); betting splits: VegasInsider (Thu-Fri)."
    },
    "model": {
     "margin": 1.2,
@@ -1667,11 +1927,11 @@
    },
    "weather": {
     "dome": false,
-    "tempF": 40,
-    "windMph": 10,
-    "precipPct": 45,
+    "tempF": 43,
+    "windMph": 11,
+    "precipPct": 5,
     "precipType": "rain",
-    "text": "About 40, chance of rain, SE wind 8-12 mph"
+    "text": "Cloudy, low 40s, south wind 11 mph"
    },
    "rest": {
     "away": 11,
@@ -1713,42 +1973,102 @@
      }
     ]
    },
-   "story": "Monday night. Green Bay (8-7) is ninth in the NFC and needs wins plus help for a wild card; TE Tucker Kraft and WR Jayden Reed are out. Houston (6-9) is eliminated. Around 40 degrees with a chance of rain.",
-   "moveRead": "Green Bay came down from -4.5 to -3.5 and the total fell from 45.5 to 41.5, with books reporting little action so far. The spread move went toward our projection (GB by 1.2).",
+   "story": "Monday night. Green Bay (8-7) is ninth in the NFC and needs wins plus help for a wild card; TE Tucker Kraft and WR Jayden Reed are out. Houston (6-9) is eliminated. Cloudy, low 40s, 11 mph south wind.",
+   "moveRead": "Green Bay has held at -3.5 after coming down from -4.5, and the total has stayed at 41.5 after falling 4; books read this as a run-heavy game. The spread move went toward our projection (GB by 1.2).",
    "qbs": "C.J. Stroud vs Jordan Love"
   }
  ],
  "props": [
   {
-   "id": "nfl-2026-w17-justice-hill-rushing_yards",
+   "id": "nfl-2026-w17-jayden-daniels-passing_yards",
    "league": "nfl",
-   "gameId": "nfl-2026-w17-bal-cin",
-   "player": "Justice Hill",
-   "team": "BAL",
-   "market": "rushing_yards",
-   "line": 37.5,
-   "projection": 55.7,
-   "pick": "over",
-   "chance": 66.7,
-   "gap": 18.2,
-   "weatherAdj": 6.7,
-   "gamesUsed": 15,
-   "note": "Weather adds 7% to the projection for a cold (low 30s) night, which historically nudges rushing totals up. Baltimore's inactives include CBs Marlon Humphrey and Chidobe Awuzie and S Kyle Hamilton; LT Ronnie Stanley was ruled out and Jacoby Brissett starts for Lamar Jackson. No news found on a change in Hill's role. Line from FanDuel via Yahoo Sports (Wed)."
+   "gameId": "nfl-2026-w17-was-jax",
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "market": "passing_yards",
+   "line": 206.5,
+   "projection": 180.9,
+   "pick": "under",
+   "chance": 63.5,
+   "gap": 25.6,
+   "weatherAdj": 0,
+   "gamesUsed": 13,
+   "note": "Washington's receiving corps is thin: Terry McLaurin and Treylon Burks are out and Stefon Diggs (illness) is questionable, which supports the Under. Clear, 62 F and a 5 mph wind in Jacksonville, so no weather adjustment. Line from Bleacher Nation (Wed)."
   },
   {
-   "id": "nfl-2026-w17-tee-higgins-receiving_yards",
+   "id": "nfl-2026-w17-jacory-croskey-merritt-rushing_yards",
    "league": "nfl",
-   "gameId": "nfl-2026-w17-bal-cin",
-   "player": "Tee Higgins",
-   "team": "CIN",
-   "market": "receiving_yards",
-   "line": 67.5,
-   "projection": 66,
-   "pick": "under",
-   "chance": 51.3,
-   "gap": 1.5,
-   "weatherAdj": -4.9,
+   "gameId": "nfl-2026-w17-was-jax",
+   "player": "Jacory Croskey-Merritt",
+   "team": "WAS",
+   "market": "rushing_yards",
+   "line": 45.5,
+   "projection": 55.2,
+   "pick": "over",
+   "chance": 59.3,
+   "gap": 9.7,
+   "weatherAdj": 0,
+   "gamesUsed": 11
+  },
+  {
+   "id": "nfl-2026-w17-bhayshul-tuten-rushing_yards",
+   "league": "nfl",
+   "gameId": "nfl-2026-w17-was-jax",
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "market": "rushing_yards",
+   "line": 49.5,
+   "projection": 56.9,
+   "pick": "over",
+   "chance": 57.1,
+   "gap": 7.4,
+   "weatherAdj": 0,
    "gamesUsed": 13
+  },
+  {
+   "id": "nfl-2026-w17-trevor-lawrence-passing_yards",
+   "league": "nfl",
+   "gameId": "nfl-2026-w17-was-jax",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "market": "passing_yards",
+   "line": 233.5,
+   "projection": 242.9,
+   "pick": "over",
+   "chance": 54.3,
+   "gap": 9.4,
+   "weatherAdj": 0,
+   "gamesUsed": 14
+  },
+  {
+   "id": "nfl-2026-w17-jayden-daniels-rushing_yards",
+   "league": "nfl",
+   "gameId": "nfl-2026-w17-was-jax",
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "market": "rushing_yards",
+   "line": 29.5,
+   "projection": 27.6,
+   "pick": "under",
+   "chance": 52.8,
+   "gap": 1.9,
+   "weatherAdj": 0,
+   "gamesUsed": 13
+  },
+  {
+   "id": "nfl-2026-w17-trevor-lawrence-rushing_yards",
+   "league": "nfl",
+   "gameId": "nfl-2026-w17-was-jax",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "market": "rushing_yards",
+   "line": 12.5,
+   "projection": 14,
+   "pick": "over",
+   "chance": 52.7,
+   "gap": 1.5,
+   "weatherAdj": 0,
+   "gamesUsed": 14
   }
  ],
  "results": [
