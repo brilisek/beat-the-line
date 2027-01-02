@@ -33,7 +33,10 @@ export function App() {
       <header className="appbar">
         <div className="wrap appbar-in">
           <a href="#/today" className="brand">Beat the line</a>
-          {upd && <span className="small appbar-upd">Updated {updatedText(upd)}</span>}
+          <span className="appbar-right">
+            {upd && <span className="small appbar-upd">Updated {updatedText(upd)}</span>}
+            <a href="squares.html" className="appbar-link small">Squares</a>
+          </span>
         </div>
       </header>
       <main className="wrap screen">

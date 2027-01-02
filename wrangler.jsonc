@@ -7,7 +7,7 @@
   "build": { "command": "cd app && npm ci && npm run build" },
   "assets": { "directory": "app/dist", "binding": "ASSETS" },
   // Keep variables set in the dashboard (ADMIN_EMAILS) when deploying.
-  "keep_vars": true
-  // Squares database: add once it exists, e.g.
-  // "d1_databases": [{ "binding": "DB", "database_name": "btl-squares", "database_id": "<id from the dashboard>" }]
+  "keep_vars": true,
+  // Squares pool database (created in the dashboard Jan 2, 2027). Tables are created on first use.
+  "d1_databases": [{ "binding": "DB", "database_name": "btl-squares", "database_id": "6bbb348e-df19-47c2-91b7-9f369d451cc4" }]
 }

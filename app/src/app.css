@@ -66,3 +66,7 @@ input, select { background: var(--bg); border: 1px solid var(--line); border-rad
 .bar > div.good { background: var(--good); }
 .bar > i { position: absolute; top: -3px; width: 2px; height: 14px; background: var(--ink); opacity: .45; }
 .nw, .tbl td.num { white-space: nowrap; }
+
+.appbar-right { display: flex; align-items: center; gap: var(--s3); }
+.appbar-link { font-weight: 700; text-decoration: none; border: 1px solid rgb(255 255 255 / .4); border-radius: var(--radius-pill); padding: 4px 10px; }
+@media (max-width: 380px) { .appbar-upd { display: none; } }
